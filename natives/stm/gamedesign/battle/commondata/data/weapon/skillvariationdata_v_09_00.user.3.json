@@ -1,0 +1,300 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.SkillVariationData"
+    ],
+    "rsz": [
+      {
+        "_ParamList": {
+          "_ParamList": [
+            {
+              "_EnumValue": "STRONG_1",
+              "_VariationMessage": "883f7220-d0c8-4e28-aab6-776486eec0a3",
+              "_VariationList": [
+                {
+                  "_Variation": "HP_DMG",
+                  "_Param": 10
+                },
+                {
+                  "_Variation": "ST_DEC",
+                  "_Param": 5
+                }
+              ]
+            },
+            {
+              "_EnumValue": "STRONG_2",
+              "_VariationMessage": "a43917e5-597b-4b35-9d58-22f31fbd3c31",
+              "_VariationList": [
+                {
+                  "_Variation": "HP_DMG",
+                  "_Param": 20
+                },
+                {
+                  "_Variation": "ST_DEC",
+                  "_Param": 10
+                }
+              ]
+            },
+            {
+              "_EnumValue": "SHARP_1",
+              "_VariationMessage": "ac8932ac-d3f5-4f82-a5ba-61fa2e4e8df0",
+              "_VariationList": [
+                {
+                  "_Variation": "CRT_RATE",
+                  "_Param": 15
+                },
+                {
+                  "_Variation": "ST_DEC",
+                  "_Param": 5
+                }
+              ]
+            },
+            {
+              "_EnumValue": "SHARP_2",
+              "_VariationMessage": "a1bb41e9-f507-427d-a928-5ae0b06484b5",
+              "_VariationList": [
+                {
+                  "_Variation": "CRT_RATE",
+                  "_Param": 30
+                },
+                {
+                  "_Variation": "ST_DEC",
+                  "_Param": 10
+                }
+              ]
+            },
+            {
+              "_EnumValue": "SHARPNESS_1",
+              "_VariationMessage": "5b0e3a61-c79d-4224-9d73-181d8d757431",
+              "_VariationList": [
+                {
+                  "_Variation": "HP_DMG",
+                  "_Param": 10
+                },
+                {
+                  "_Variation": "ST_DMG",
+                  "_Param": -15
+                }
+              ]
+            },
+            {
+              "_EnumValue": "SHARPNESS_2",
+              "_VariationMessage": "a6a44ce0-cc32-4222-bedb-52d4c8a727eb",
+              "_VariationList": [
+                {
+                  "_Variation": "HP_DMG",
+                  "_Param": 20
+                },
+                {
+                  "_Variation": "ST_DMG",
+                  "_Param": -30
+                }
+              ]
+            },
+            {
+              "_EnumValue": "BREAK_1",
+              "_VariationMessage": "9ee00215-7082-4b61-bab4-bfaf5ca68954",
+              "_VariationList": [
+                {
+                  "_Variation": "ST_DMG",
+                  "_Param": 10
+                },
+                {
+                  "_Variation": "ST_DEC",
+                  "_Param": 5
+                }
+              ]
+            },
+            {
+              "_EnumValue": "BREAK_2",
+              "_VariationMessage": "8e61dad2-6559-47e0-a147-57d7081e245a",
+              "_VariationList": [
+                {
+                  "_Variation": "ST_DMG",
+                  "_Param": 20
+                },
+                {
+                  "_Variation": "ST_DEC",
+                  "_Param": 10
+                }
+              ]
+            },
+            {
+              "_EnumValue": "HEAVY_1",
+              "_VariationMessage": "b70bb303-3568-4a4e-ba34-7415758fc7b0",
+              "_VariationList": [
+                {
+                  "_Variation": "ST_DMG",
+                  "_Param": 15
+                },
+                {
+                  "_Variation": "HP_DMG",
+                  "_Param": -10
+                }
+              ]
+            },
+            {
+              "_EnumValue": "HEAVY_2",
+              "_VariationMessage": "a8752529-bd69-4d60-9e74-73aae86b889d",
+              "_VariationList": [
+                {
+                  "_Variation": "ST_DMG",
+                  "_Param": 30
+                },
+                {
+                  "_Variation": "HP_DMG",
+                  "_Param": -20
+                }
+              ]
+            },
+            {
+              "_EnumValue": "CHEAP_1",
+              "_VariationMessage": "6e335fac-a057-479e-95d6-bfea55d2abf5",
+              "_VariationList": [
+                {
+                  "_Variation": "ST_DEC",
+                  "_Param": -5
+                },
+                {
+                  "_Variation": "HP_DMG",
+                  "_Param": -10
+                }
+              ]
+            },
+            {
+              "_EnumValue": "CHEAP_2",
+              "_VariationMessage": "91d339ec-3372-4e2c-9879-8d98472453de",
+              "_VariationList": [
+                {
+                  "_Variation": "ST_DEC",
+                  "_Param": -10
+                },
+                {
+                  "_Variation": "HP_DMG",
+                  "_Param": -20
+                }
+              ]
+            },
+            {
+              "_EnumValue": "EXTENSION_1",
+              "_VariationMessage": "6de0bb8c-c514-4f9c-bab7-37f0be91607e",
+              "_VariationList": [
+                {
+                  "_Variation": "COND_TURN",
+                  "_Param": 1
+                },
+                {
+                  "_Variation": "ST_DEC",
+                  "_Param": 5
+                }
+              ]
+            },
+            {
+              "_EnumValue": "EXTENSION_2",
+              "_VariationMessage": "df1d8884-5294-48d2-b2c9-722347234365",
+              "_VariationList": [
+                {
+                  "_Variation": "COND_TURN",
+                  "_Param": 2
+                },
+                {
+                  "_Variation": "ST_DEC",
+                  "_Param": 10
+                }
+              ]
+            },
+            {
+              "_EnumValue": "HEAL_1",
+              "_VariationMessage": "b1162e07-c9e0-48dc-88ab-85758160b4c5",
+              "_VariationList": [
+                {
+                  "_Variation": "HEAL_ADD",
+                  "_Param": 10
+                },
+                {
+                  "_Variation": "ST_DEC",
+                  "_Param": 5
+                }
+              ]
+            },
+            {
+              "_EnumValue": "HEAL_2",
+              "_VariationMessage": "e1ead02c-6bc7-47bd-99e2-750464c59cad",
+              "_VariationList": [
+                {
+                  "_Variation": "HEAL_ADD",
+                  "_Param": 20
+                },
+                {
+                  "_Variation": "ST_DEC",
+                  "_Param": 10
+                }
+              ]
+            },
+            {
+              "_EnumValue": "BEAST",
+              "_VariationMessage": "3e8b5e36-af90-4841-99c8-d0db5f79156f",
+              "_VariationList": [
+                {
+                  "_Variation": "HP_DMG",
+                  "_Param": 5
+                },
+                {
+                  "_Variation": "ST_DMG",
+                  "_Param": 10
+                }
+              ]
+            },
+            {
+              "_EnumValue": "WYVERN",
+              "_VariationMessage": "89ffdf5d-c9c2-4f0f-8fc2-b327bc31e8be",
+              "_VariationList": [
+                {
+                  "_Variation": "ST_DMG",
+                  "_Param": 10
+                },
+                {
+                  "_Variation": "CRT_RATE",
+                  "_Param": 10
+                }
+              ]
+            },
+            {
+              "_EnumValue": "OtS_ATTACK",
+              "_VariationMessage": "261bce5d-50ec-4c63-b15f-501ba5bf05b2",
+              "_VariationList": [
+                {
+                  "_Variation": "HP_DMG",
+                  "_Param": 10
+                }
+              ]
+            },
+            {
+              "_EnumValue": "OtS_BREAK",
+              "_VariationMessage": "261bce5d-50ec-4c63-b15f-501ba5bf05b2",
+              "_VariationList": [
+                {
+                  "_Variation": "ST_DMG",
+                  "_Param": 10
+                }
+              ]
+            },
+            {
+              "_EnumValue": "OtS_STAMINA",
+              "_VariationMessage": "261bce5d-50ec-4c63-b15f-501ba5bf05b2",
+              "_VariationList": [
+                {
+                  "_Variation": "ST_DEC",
+                  "_Param": -5
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

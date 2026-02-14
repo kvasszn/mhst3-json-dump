@@ -1,0 +1,275 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.MorphEffectData"
+    ],
+    "rsz": [
+      {
+        "_FieldOtomonEpvsID": 2,
+        "_FieldEnemyEpvsID": 2,
+        "_BattleOtomonEpvsID": 2,
+        "_BattleEnemyEpvsID": 2,
+        "_MorphEffectList": [
+          {
+            "_MorphID": "ID_BTL_MORPH_CHG_NORMAL",
+            "_MorphVisualID": "ID_MORPH_VISUAL_NORMAL",
+            "_MotionChangeEnabled": false,
+            "_OtomonEffect": [],
+            "_EnemyEffect": [],
+            "_McdList": [
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_PartsID2": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_ConditionGuid": "4a1bbfb2-e4a1-4a5d-a84a-0504483d322b",
+                "_BrokenConditionGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            ]
+          },
+          {
+            "_MorphID": "ID_BTL_MORPH_CHG_ANGRY1",
+            "_MorphVisualID": "ID_MORPH_VISUAL_ANGRY",
+            "_MotionChangeEnabled": false,
+            "_OtomonEffect": [],
+            "_EnemyEffect": [
+              {
+                "_ElementID": 499,
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_PartsID2": {
+                  "_Value": "ID_PARTS_DAMMY"
+                }
+              }
+            ],
+            "_McdList": [
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_PartsID2": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_ConditionGuid": "3b825d5c-3278-4872-ab2d-427750987b57",
+                "_BrokenConditionGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            ]
+          },
+          {
+            "_MorphID": "ID_BTL_MORPH_CHG_DEAD",
+            "_MorphVisualID": "ID_MORPH_VISUAL_DEAD",
+            "_MotionChangeEnabled": false,
+            "_OtomonEffect": [],
+            "_EnemyEffect": [],
+            "_McdList": [
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_PartsID2": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_ConditionGuid": "4a1bbfb2-e4a1-4a5d-a84a-0504483d322b",
+                "_BrokenConditionGuid": "00000000-0000-0000-0000-000000000000"
+              },
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_PartsID2": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_ConditionGuid": "51164195-7a76-4367-bc74-dc76b1a9ba9e",
+                "_BrokenConditionGuid": "00000000-0000-0000-0000-000000000000"
+              },
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_PartsID2": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_ConditionGuid": "3dca645e-3202-4018-b510-f4feeb3e1163",
+                "_BrokenConditionGuid": "00000000-0000-0000-0000-000000000000"
+              },
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_PartsID2": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_ConditionGuid": "db40879c-4dc7-499f-b275-a0d42222392d",
+                "_BrokenConditionGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            ]
+          },
+          {
+            "_MorphID": "ID_BTL_MORPH_CHG_SPECIAL1",
+            "_MorphVisualID": "ID_MORPH_VISUAL_MO080_HEAT_THROAT",
+            "_MotionChangeEnabled": false,
+            "_OtomonEffect": [],
+            "_EnemyEffect": [
+              {
+                "_ElementID": 500,
+                "_PartsID": {
+                  "_Value": "ID_PARTS_EM0001_00_00_1"
+                },
+                "_PartsID2": {
+                  "_Value": "ID_PARTS_DAMMY"
+                }
+              }
+            ],
+            "_McdList": [
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_PartsID2": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_ConditionGuid": "4a1bbfb2-e4a1-4a5d-a84a-0504483d322b",
+                "_BrokenConditionGuid": "00000000-0000-0000-0000-000000000000"
+              },
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_EM0001_00_00_1"
+                },
+                "_PartsID2": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_ConditionGuid": "6f3f9624-abed-4016-9f92-2312d66b46e1",
+                "_BrokenConditionGuid": "3dca645e-3202-4018-b510-f4feeb3e1163"
+              }
+            ]
+          },
+          {
+            "_MorphID": "ID_BTL_MORPH_CNG_SPECIAL2",
+            "_MorphVisualID": "ID_MORPH_VISUAL_MO080_HEAT_TAIL",
+            "_MotionChangeEnabled": false,
+            "_OtomonEffect": [],
+            "_EnemyEffect": [
+              {
+                "_ElementID": 501,
+                "_PartsID": {
+                  "_Value": "ID_PARTS_EM0001_00_00_2|ID_PARTS_EM0001_00_00_1|ID_PARTS_EM0063_10_00_4"
+                },
+                "_PartsID2": {
+                  "_Value": "ID_PARTS_DAMMY"
+                }
+              }
+            ],
+            "_McdList": [
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_PartsID2": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_ConditionGuid": "4a1bbfb2-e4a1-4a5d-a84a-0504483d322b",
+                "_BrokenConditionGuid": "00000000-0000-0000-0000-000000000000"
+              },
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_EM0001_00_00_2|ID_PARTS_EM0001_00_00_1|ID_PARTS_EM0063_10_00_4"
+                },
+                "_PartsID2": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_ConditionGuid": "eb188103-456d-4f37-8a50-96a36e0febdb",
+                "_BrokenConditionGuid": "db40879c-4dc7-499f-b275-a0d42222392d"
+              }
+            ]
+          }
+        ],
+        "_MorphVisualList": [
+          {
+            "_MorphID": "ID_BTL_MORPH_CHG_NONE",
+            "_MorphVisualID": "ID_MORPH_VISUAL_MO080_HEAT_OTOMON",
+            "_MotionChangeEnabled": false,
+            "_OtomonEffect": [
+              {
+                "_ElementID": 500,
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_PartsID2": {
+                  "_Value": "ID_PARTS_DAMMY"
+                }
+              },
+              {
+                "_ElementID": 501,
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_PartsID2": {
+                  "_Value": "ID_PARTS_DAMMY"
+                }
+              }
+            ],
+            "_EnemyEffect": [],
+            "_McdList": [
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_PartsID2": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_ConditionGuid": "4a1bbfb2-e4a1-4a5d-a84a-0504483d322b",
+                "_BrokenConditionGuid": "00000000-0000-0000-0000-000000000000"
+              },
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_PartsID2": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_ConditionGuid": "6f3f9624-abed-4016-9f92-2312d66b46e1",
+                "_BrokenConditionGuid": "00000000-0000-0000-0000-000000000000"
+              },
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_PartsID2": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_ConditionGuid": "eb188103-456d-4f37-8a50-96a36e0febdb",
+                "_BrokenConditionGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            ]
+          }
+        ],
+        "_OtomonLinkList": [
+          {
+            "_Status": {
+              "_Value": "SKL_STATUS_BURN_ENCHANT"
+            },
+            "_MorphID": "ID_MORPH_VISUAL_MO080_HEAT_THROAT"
+          },
+          {
+            "_Status": {
+              "_Value": "SKL_STATUS_FIRE_ATK_UP"
+            },
+            "_MorphID": "ID_MORPH_VISUAL_MO080_HEAT_OTOMON"
+          },
+          {
+            "_Status": {
+              "_Value": "SKL_STATUS_ALL_ATK_UP"
+            },
+            "_MorphID": "ID_MORPH_VISUAL_MO080_HEAT_OTOMON"
+          }
+        ]
+      }
+    ]
+  }
+}

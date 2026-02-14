@@ -1,0 +1,84 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.OtomonFriendShipData"
+    ],
+    "rsz": [
+      {
+        "_LevelDataList": [
+          {
+            "Exp": 0,
+            "InitKinshipGauge": 0
+          },
+          {
+            "Exp": 20,
+            "InitKinshipGauge": 1
+          },
+          {
+            "Exp": 50,
+            "InitKinshipGauge": 2
+          },
+          {
+            "Exp": 100,
+            "InitKinshipGauge": 3
+          },
+          {
+            "Exp": 180,
+            "InitKinshipGauge": 4
+          },
+          {
+            "Exp": 280,
+            "InitKinshipGauge": 5
+          },
+          {
+            "Exp": 400,
+            "InitKinshipGauge": 6
+          },
+          {
+            "Exp": 550,
+            "InitKinshipGauge": 7
+          },
+          {
+            "Exp": 730,
+            "InitKinshipGauge": 8
+          },
+          {
+            "Exp": 1000,
+            "InitKinshipGauge": 10
+          }
+        ],
+        "_AddTypeData": {
+          "_ParamList": [
+            {
+              "_EnumValue": "PARTY_JOIN",
+              "_AddExp": 1
+            },
+            {
+              "_EnumValue": "SOME_ACTION",
+              "_AddExp": 1
+            },
+            {
+              "_EnumValue": "RIDE_ON",
+              "_AddExp": 2
+            },
+            {
+              "_EnumValue": "USE_KINSHIP_LOW",
+              "_AddExp": 3
+            },
+            {
+              "_EnumValue": "USE_KINSHIP_HIGH",
+              "_AddExp": 5
+            },
+            {
+              "_EnumValue": "LEVEL_UP",
+              "_AddExp": 3
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 799000741,
+      "name": "Sound/Resouce/SoundGameParameterManagerSettings.user"
+    },
+    {
+      "hash": 2389621846,
+      "name": "Sound/Resouce/SoundObsOclManagerSettings.user"
+    },
+    {
+      "hash": 1520815414,
+      "name": "Sound/Resouce/SoundStateManagerAppSettings.user"
+    },
+    {
+      "hash": 2793409293,
+      "name": "Sound/Resouce/SoundPauseManagerSettings.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "soundlib.SoundSubManagerInstanceSettings"
+    ],
+    "rsz": [
+      {
+        "_SubManagerTypes": [
+          {
+            "_Selection": "soundlib.SoundAudioInputManager\u0000",
+            "_Setting": {}
+          },
+          {
+            "_Selection": "soundlib.SoundCallbackManager\u0000",
+            "_Setting": {}
+          },
+          {
+            "_Selection": "soundlib.SoundGameParameterManager\u0000",
+            "_Setting": {
+              "extern_path": "Sound/Resouce/SoundGameParameterManagerSettings.user"
+            }
+          },
+          {
+            "_Selection": "soundlib.SoundMaterialManager\u0000",
+            "_Setting": {}
+          },
+          {
+            "_Selection": "app.SoundObsOclManagerApp\u0000",
+            "_Setting": {
+              "extern_path": "Sound/Resouce/SoundObsOclManagerSettings.user"
+            }
+          },
+          {
+            "_Selection": "soundlib.SoundSpaceManager\u0000",
+            "_Setting": {}
+          },
+          {
+            "_Selection": "app.SoundStateManagerApp\u0000",
+            "_Setting": {
+              "extern_path": "Sound/Resouce/SoundStateManagerAppSettings.user"
+            }
+          },
+          {
+            "_Selection": "soundlib.SoundSwitchManager\u0000",
+            "_Setting": {}
+          },
+          {
+            "_Selection": "soundlib.SoundContainer.SoundContainerManager\u0000",
+            "_Setting": {}
+          },
+          {
+            "_Selection": "soundlib.SoundManager.SoundCullingManager\u0000",
+            "_Setting": {}
+          },
+          {
+            "_Selection": "app.SoundPauseManager\u0000",
+            "_Setting": {
+              "extern_path": "Sound/Resouce/SoundPauseManagerSettings.user"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

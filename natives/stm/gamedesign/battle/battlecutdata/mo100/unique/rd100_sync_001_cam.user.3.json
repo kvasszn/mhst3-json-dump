@@ -1,0 +1,2462 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.BattleCutCameraData"
+    ],
+    "rsz": [
+      {
+        "_TotalFrame": 148.0,
+        "_StartFrame": 122.0,
+        "_EndFrame": 270.0,
+        "_IsLongRangeAtk": false,
+        "_StopBoundingBoxList": [],
+        "_GenericCameraList": [
+          {
+            "_Frame": 79.0,
+            "_CutId": 0,
+            "_Ease": {
+              "_InverseRotateY": false,
+              "_EaseFOV": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [],
+                  "min_value": 10.0,
+                  "max_value": -10.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              },
+              "_EaseLookAtPos": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [],
+                  "min_value": 10.0,
+                  "max_value": -10.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              },
+              "_EaseAttachDeg": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [],
+                  "min_value": 10.0,
+                  "max_value": -10.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              },
+              "_EaseDistance": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [],
+                  "min_value": 10.0,
+                  "max_value": -10.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              }
+            },
+            "_BoundingBoxCalcType": 1358858240,
+            "_BoundingBoxTargetType": 173343104,
+            "_Fov": 25.0,
+            "_LookAtPos": [
+              -1.6927119493484497,
+              1.890871524810791,
+              -8.085542678833008,
+              0.0
+            ],
+            "_AttachDeg": [
+              25.940040588378906,
+              -44.03998947143555,
+              0.0,
+              0.0
+            ],
+            "_Distance": 3.0999999046325684,
+            "_CheckWallCollision": false
+          },
+          {
+            "_Frame": 121.0,
+            "_CutId": 0,
+            "_Ease": {
+              "_InverseRotateY": false,
+              "_EaseFOV": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [
+                    {
+                      "value": 0.0,
+                      "curve_type": 4,
+                      "time": 0.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.019999999552965164,
+                      "curve_type": 4,
+                      "time": 0.0999755859375,
+                      "in_normal_x": 0.03997802734375,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.03997802734375,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.08000001311302185,
+                      "curve_type": 4,
+                      "time": 0.199951171875,
+                      "in_normal_x": 0.07989501953125,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.07989501953125,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.18000000715255737,
+                      "curve_type": 4,
+                      "time": 0.2998046875,
+                      "in_normal_x": 0.11993408203125,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.11993408203125,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.3199999928474426,
+                      "curve_type": 4,
+                      "time": 0.399658203125,
+                      "in_normal_x": 0.15966796875,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.15966796875,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.5,
+                      "curve_type": 4,
+                      "time": 0.5,
+                      "in_normal_x": 0.199951171875,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.199951171875,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.6800001263618469,
+                      "curve_type": 4,
+                      "time": 0.599609375,
+                      "in_normal_x": 0.15966796875,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.15966796875,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.8199999928474426,
+                      "curve_type": 4,
+                      "time": 0.69921875,
+                      "in_normal_x": 0.11993408203125,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.11993408203125,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.9200000166893005,
+                      "curve_type": 4,
+                      "time": 0.7998046875,
+                      "in_normal_x": 0.07989501953125,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.07989501953125,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.9800000190734863,
+                      "curve_type": 4,
+                      "time": 0.8994140625,
+                      "in_normal_x": 0.03997802734375,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.03997802734375,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 1.0,
+                      "curve_type": 4,
+                      "time": 1.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0
+                    }
+                  ],
+                  "min_value": 0.0,
+                  "max_value": 1.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              },
+              "_EaseLookAtPos": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [
+                    {
+                      "value": 0.0,
+                      "curve_type": 4,
+                      "time": 0.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.019999999552965164,
+                      "curve_type": 4,
+                      "time": 0.0999755859375,
+                      "in_normal_x": 0.03997802734375,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.03997802734375,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.08000001311302185,
+                      "curve_type": 4,
+                      "time": 0.199951171875,
+                      "in_normal_x": 0.07989501953125,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.07989501953125,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.18000000715255737,
+                      "curve_type": 4,
+                      "time": 0.2998046875,
+                      "in_normal_x": 0.11993408203125,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.11993408203125,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.3199999928474426,
+                      "curve_type": 4,
+                      "time": 0.399658203125,
+                      "in_normal_x": 0.15966796875,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.15966796875,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.5,
+                      "curve_type": 4,
+                      "time": 0.5,
+                      "in_normal_x": 0.199951171875,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.199951171875,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.6800001263618469,
+                      "curve_type": 4,
+                      "time": 0.599609375,
+                      "in_normal_x": 0.15966796875,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.15966796875,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.8199999928474426,
+                      "curve_type": 4,
+                      "time": 0.69921875,
+                      "in_normal_x": 0.11993408203125,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.11993408203125,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.9200000166893005,
+                      "curve_type": 4,
+                      "time": 0.7998046875,
+                      "in_normal_x": 0.07989501953125,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.07989501953125,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.9800000190734863,
+                      "curve_type": 4,
+                      "time": 0.8994140625,
+                      "in_normal_x": 0.03997802734375,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.03997802734375,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 1.0,
+                      "curve_type": 4,
+                      "time": 1.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0
+                    }
+                  ],
+                  "min_value": 0.0,
+                  "max_value": 1.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              },
+              "_EaseAttachDeg": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [
+                    {
+                      "value": 0.0,
+                      "curve_type": 4,
+                      "time": 0.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.019999999552965164,
+                      "curve_type": 4,
+                      "time": 0.0999755859375,
+                      "in_normal_x": 0.03997802734375,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.03997802734375,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.08000001311302185,
+                      "curve_type": 4,
+                      "time": 0.199951171875,
+                      "in_normal_x": 0.07989501953125,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.07989501953125,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.18000000715255737,
+                      "curve_type": 4,
+                      "time": 0.2998046875,
+                      "in_normal_x": 0.11993408203125,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.11993408203125,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.3199999928474426,
+                      "curve_type": 4,
+                      "time": 0.399658203125,
+                      "in_normal_x": 0.15966796875,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.15966796875,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.5,
+                      "curve_type": 4,
+                      "time": 0.5,
+                      "in_normal_x": 0.199951171875,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.199951171875,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.6800001263618469,
+                      "curve_type": 4,
+                      "time": 0.599609375,
+                      "in_normal_x": 0.15966796875,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.15966796875,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.8199999928474426,
+                      "curve_type": 4,
+                      "time": 0.69921875,
+                      "in_normal_x": 0.11993408203125,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.11993408203125,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.9200000166893005,
+                      "curve_type": 4,
+                      "time": 0.7998046875,
+                      "in_normal_x": 0.07989501953125,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.07989501953125,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.9800000190734863,
+                      "curve_type": 4,
+                      "time": 0.8994140625,
+                      "in_normal_x": 0.03997802734375,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.03997802734375,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 1.0,
+                      "curve_type": 4,
+                      "time": 1.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0
+                    }
+                  ],
+                  "min_value": 0.0,
+                  "max_value": 1.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              },
+              "_EaseDistance": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [
+                    {
+                      "value": 0.0,
+                      "curve_type": 4,
+                      "time": 0.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.019999999552965164,
+                      "curve_type": 4,
+                      "time": 0.0999755859375,
+                      "in_normal_x": 0.03997802734375,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.03997802734375,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.08000001311302185,
+                      "curve_type": 4,
+                      "time": 0.199951171875,
+                      "in_normal_x": 0.07989501953125,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.07989501953125,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.18000000715255737,
+                      "curve_type": 4,
+                      "time": 0.2998046875,
+                      "in_normal_x": 0.11993408203125,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.11993408203125,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.3199999928474426,
+                      "curve_type": 4,
+                      "time": 0.399658203125,
+                      "in_normal_x": 0.15966796875,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.15966796875,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.5,
+                      "curve_type": 4,
+                      "time": 0.5,
+                      "in_normal_x": 0.199951171875,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.199951171875,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.6800001263618469,
+                      "curve_type": 4,
+                      "time": 0.599609375,
+                      "in_normal_x": 0.15966796875,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.15966796875,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.8199999928474426,
+                      "curve_type": 4,
+                      "time": 0.69921875,
+                      "in_normal_x": 0.11993408203125,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.11993408203125,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.9200000166893005,
+                      "curve_type": 4,
+                      "time": 0.7998046875,
+                      "in_normal_x": 0.07989501953125,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.07989501953125,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.9800000190734863,
+                      "curve_type": 4,
+                      "time": 0.8994140625,
+                      "in_normal_x": 0.03997802734375,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.03997802734375,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 1.0,
+                      "curve_type": 4,
+                      "time": 1.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0
+                    }
+                  ],
+                  "min_value": 0.0,
+                  "max_value": 1.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              }
+            },
+            "_BoundingBoxCalcType": 1358858240,
+            "_BoundingBoxTargetType": 173343104,
+            "_Fov": 50.0,
+            "_LookAtPos": [
+              -2.938246250152588,
+              4.208461761474609,
+              -11.331274032592773,
+              0.0
+            ],
+            "_AttachDeg": [
+              -17.679943084716797,
+              -142.42002868652344,
+              0.0,
+              0.0
+            ],
+            "_Distance": 1.5999999046325684,
+            "_CheckWallCollision": false
+          },
+          {
+            "_Frame": 121.0,
+            "_CutId": 1,
+            "_Ease": {
+              "_InverseRotateY": false,
+              "_EaseFOV": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [],
+                  "min_value": 10.0,
+                  "max_value": -10.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              },
+              "_EaseLookAtPos": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [],
+                  "min_value": 10.0,
+                  "max_value": -10.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              },
+              "_EaseAttachDeg": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [],
+                  "min_value": 10.0,
+                  "max_value": -10.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              },
+              "_EaseDistance": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [],
+                  "min_value": 10.0,
+                  "max_value": -10.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              }
+            },
+            "_BoundingBoxCalcType": 1358858240,
+            "_BoundingBoxTargetType": 173343104,
+            "_Fov": 50.0,
+            "_LookAtPos": [
+              -2.9382457733154297,
+              4.208461761474609,
+              -11.331274032592773,
+              0.0
+            ],
+            "_AttachDeg": [
+              -9.479942321777344,
+              -157.88002014160156,
+              0.0,
+              0.0
+            ],
+            "_Distance": 3.0999999046325684,
+            "_CheckWallCollision": false
+          },
+          {
+            "_Frame": 155.0,
+            "_CutId": 1,
+            "_Ease": {
+              "_InverseRotateY": false,
+              "_EaseFOV": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [
+                    {
+                      "value": 0.0,
+                      "curve_type": 1,
+                      "time": 0.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0
+                    },
+                    {
+                      "value": 1.0,
+                      "curve_type": 1,
+                      "time": 1.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0
+                    }
+                  ],
+                  "min_value": 0.0,
+                  "max_value": 1.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              },
+              "_EaseLookAtPos": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [
+                    {
+                      "value": 0.0,
+                      "curve_type": 1,
+                      "time": 0.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0
+                    },
+                    {
+                      "value": 1.0,
+                      "curve_type": 1,
+                      "time": 1.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0
+                    }
+                  ],
+                  "min_value": 0.0,
+                  "max_value": 1.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              },
+              "_EaseAttachDeg": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [
+                    {
+                      "value": 0.0,
+                      "curve_type": 1,
+                      "time": 0.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0
+                    },
+                    {
+                      "value": 1.0,
+                      "curve_type": 1,
+                      "time": 1.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0
+                    }
+                  ],
+                  "min_value": 0.0,
+                  "max_value": 1.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              },
+              "_EaseDistance": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [
+                    {
+                      "value": 0.0,
+                      "curve_type": 1,
+                      "time": 0.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0
+                    },
+                    {
+                      "value": 1.0,
+                      "curve_type": 1,
+                      "time": 1.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0
+                    }
+                  ],
+                  "min_value": 0.0,
+                  "max_value": 1.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              }
+            },
+            "_BoundingBoxCalcType": 1358858240,
+            "_BoundingBoxTargetType": 173343104,
+            "_Fov": 50.0,
+            "_LookAtPos": [
+              -2.669552803039551,
+              2.902106761932373,
+              -10.178909301757812,
+              0.0
+            ],
+            "_AttachDeg": [
+              -32.71994400024414,
+              -174.35995483398438,
+              0.0,
+              0.0
+            ],
+            "_Distance": 1.5999999046325684,
+            "_CheckWallCollision": true
+          },
+          {
+            "_Frame": 184.0,
+            "_CutId": 2,
+            "_Ease": {
+              "_InverseRotateY": false,
+              "_EaseFOV": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [
+                    {
+                      "value": 0.0,
+                      "curve_type": 4,
+                      "time": 0.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.004000000189989805,
+                      "curve_type": 4,
+                      "time": 0.0999755859375,
+                      "in_normal_x": 0.011993408203125,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.011993408203125,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.03200000151991844,
+                      "curve_type": 4,
+                      "time": 0.199951171875,
+                      "in_normal_x": 0.047943115234375,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.047943115234375,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.1080000028014183,
+                      "curve_type": 4,
+                      "time": 0.2998046875,
+                      "in_normal_x": 0.10797119140625,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.10797119140625,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.25600001215934753,
+                      "curve_type": 4,
+                      "time": 0.399658203125,
+                      "in_normal_x": 0.1917724609375,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.1917724609375,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.5,
+                      "curve_type": 4,
+                      "time": 0.5,
+                      "in_normal_x": 0.2998046875,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.2998046875,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.7440000772476196,
+                      "curve_type": 4,
+                      "time": 0.599609375,
+                      "in_normal_x": 0.1917724609375,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.1917724609375,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.8920000195503235,
+                      "curve_type": 4,
+                      "time": 0.69921875,
+                      "in_normal_x": 0.10797119140625,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.10797119140625,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.9679999947547913,
+                      "curve_type": 4,
+                      "time": 0.7998046875,
+                      "in_normal_x": 0.047943115234375,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.047943115234375,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.9959999918937683,
+                      "curve_type": 4,
+                      "time": 0.8994140625,
+                      "in_normal_x": 0.011993408203125,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.011993408203125,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 1.0,
+                      "curve_type": 4,
+                      "time": 1.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0
+                    }
+                  ],
+                  "min_value": 0.0,
+                  "max_value": 1.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              },
+              "_EaseLookAtPos": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [
+                    {
+                      "value": 0.0,
+                      "curve_type": 4,
+                      "time": 0.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.004000000189989805,
+                      "curve_type": 4,
+                      "time": 0.0999755859375,
+                      "in_normal_x": 0.011993408203125,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.011993408203125,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.03200000151991844,
+                      "curve_type": 4,
+                      "time": 0.199951171875,
+                      "in_normal_x": 0.047943115234375,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.047943115234375,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.1080000028014183,
+                      "curve_type": 4,
+                      "time": 0.2998046875,
+                      "in_normal_x": 0.10797119140625,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.10797119140625,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.25600001215934753,
+                      "curve_type": 4,
+                      "time": 0.399658203125,
+                      "in_normal_x": 0.1917724609375,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.1917724609375,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.5,
+                      "curve_type": 4,
+                      "time": 0.5,
+                      "in_normal_x": 0.2998046875,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.2998046875,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.7440000772476196,
+                      "curve_type": 4,
+                      "time": 0.599609375,
+                      "in_normal_x": 0.1917724609375,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.1917724609375,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.8920000195503235,
+                      "curve_type": 4,
+                      "time": 0.69921875,
+                      "in_normal_x": 0.10797119140625,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.10797119140625,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.9679999947547913,
+                      "curve_type": 4,
+                      "time": 0.7998046875,
+                      "in_normal_x": 0.047943115234375,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.047943115234375,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.9959999918937683,
+                      "curve_type": 4,
+                      "time": 0.8994140625,
+                      "in_normal_x": 0.011993408203125,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.011993408203125,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 1.0,
+                      "curve_type": 4,
+                      "time": 1.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0
+                    }
+                  ],
+                  "min_value": 0.0,
+                  "max_value": 1.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              },
+              "_EaseAttachDeg": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [
+                    {
+                      "value": 0.0,
+                      "curve_type": 4,
+                      "time": 0.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.004000000189989805,
+                      "curve_type": 4,
+                      "time": 0.0999755859375,
+                      "in_normal_x": 0.011993408203125,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.011993408203125,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.03200000151991844,
+                      "curve_type": 4,
+                      "time": 0.199951171875,
+                      "in_normal_x": 0.047943115234375,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.047943115234375,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.1080000028014183,
+                      "curve_type": 4,
+                      "time": 0.2998046875,
+                      "in_normal_x": 0.10797119140625,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.10797119140625,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.25600001215934753,
+                      "curve_type": 4,
+                      "time": 0.399658203125,
+                      "in_normal_x": 0.1917724609375,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.1917724609375,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.5,
+                      "curve_type": 4,
+                      "time": 0.5,
+                      "in_normal_x": 0.2998046875,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.2998046875,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.7440000772476196,
+                      "curve_type": 4,
+                      "time": 0.599609375,
+                      "in_normal_x": 0.1917724609375,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.1917724609375,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.8920000195503235,
+                      "curve_type": 4,
+                      "time": 0.69921875,
+                      "in_normal_x": 0.10797119140625,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.10797119140625,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.9679999947547913,
+                      "curve_type": 4,
+                      "time": 0.7998046875,
+                      "in_normal_x": 0.047943115234375,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.047943115234375,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.9959999918937683,
+                      "curve_type": 4,
+                      "time": 0.8994140625,
+                      "in_normal_x": 0.011993408203125,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.011993408203125,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 1.0,
+                      "curve_type": 4,
+                      "time": 1.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0
+                    }
+                  ],
+                  "min_value": 0.0,
+                  "max_value": 1.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              },
+              "_EaseDistance": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [
+                    {
+                      "value": 0.0,
+                      "curve_type": 4,
+                      "time": 0.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.004000000189989805,
+                      "curve_type": 4,
+                      "time": 0.0999755859375,
+                      "in_normal_x": 0.011993408203125,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.011993408203125,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.03200000151991844,
+                      "curve_type": 4,
+                      "time": 0.199951171875,
+                      "in_normal_x": 0.047943115234375,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.047943115234375,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.1080000028014183,
+                      "curve_type": 4,
+                      "time": 0.2998046875,
+                      "in_normal_x": 0.10797119140625,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.10797119140625,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.25600001215934753,
+                      "curve_type": 4,
+                      "time": 0.399658203125,
+                      "in_normal_x": 0.1917724609375,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.1917724609375,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.5,
+                      "curve_type": 4,
+                      "time": 0.5,
+                      "in_normal_x": 0.2998046875,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.2998046875,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.7440000772476196,
+                      "curve_type": 4,
+                      "time": 0.599609375,
+                      "in_normal_x": 0.1917724609375,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.1917724609375,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.8920000195503235,
+                      "curve_type": 4,
+                      "time": 0.69921875,
+                      "in_normal_x": 0.10797119140625,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.10797119140625,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.9679999947547913,
+                      "curve_type": 4,
+                      "time": 0.7998046875,
+                      "in_normal_x": 0.047943115234375,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.047943115234375,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 0.9959999918937683,
+                      "curve_type": 4,
+                      "time": 0.8994140625,
+                      "in_normal_x": 0.011993408203125,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.011993408203125,
+                      "out_normal_y": 0.0999755859375
+                    },
+                    {
+                      "value": 1.0,
+                      "curve_type": 4,
+                      "time": 1.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0999755859375,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0
+                    }
+                  ],
+                  "min_value": 0.0,
+                  "max_value": 1.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              }
+            },
+            "_BoundingBoxCalcType": 1358858240,
+            "_BoundingBoxTargetType": 173343104,
+            "_Fov": 70.0,
+            "_LookAtPos": [
+              -2.9999990463256836,
+              2.2267262935638428,
+              -5.0,
+              0.0
+            ],
+            "_AttachDeg": [
+              9.360034942626953,
+              -28.639997482299805,
+              0.0,
+              0.0
+            ],
+            "_Distance": 9.0,
+            "_CheckWallCollision": false
+          },
+          {
+            "_Frame": 184.0,
+            "_CutId": 3,
+            "_Ease": {
+              "_InverseRotateY": false,
+              "_EaseFOV": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [],
+                  "min_value": 10.0,
+                  "max_value": -10.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              },
+              "_EaseLookAtPos": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [],
+                  "min_value": 10.0,
+                  "max_value": -10.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              },
+              "_EaseAttachDeg": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [],
+                  "min_value": 10.0,
+                  "max_value": -10.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              },
+              "_EaseDistance": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [],
+                  "min_value": 10.0,
+                  "max_value": -10.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              }
+            },
+            "_BoundingBoxCalcType": 1358858240,
+            "_BoundingBoxTargetType": 173343104,
+            "_Fov": 60.0,
+            "_LookAtPos": [
+              -0.24313616752624512,
+              1.7375733852386475,
+              -0.12687921524047852,
+              0.0
+            ],
+            "_AttachDeg": [
+              7.700018882751465,
+              -158.63990783691406,
+              0.0,
+              0.0
+            ],
+            "_Distance": 6.5,
+            "_CheckWallCollision": false
+          },
+          {
+            "_Frame": 205.0,
+            "_CutId": 3,
+            "_Ease": {
+              "_InverseRotateY": false,
+              "_EaseFOV": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [
+                    {
+                      "value": 0.0,
+                      "curve_type": 6,
+                      "time": 0.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0,
+                      "out_normal_x": 0.0699462890625,
+                      "out_normal_y": 0.61962890625
+                    },
+                    {
+                      "value": 0.15603360533714294,
+                      "curve_type": 6,
+                      "time": 0.44384765625,
+                      "in_normal_x": 0.329833984375,
+                      "in_normal_y": 0.3798828125,
+                      "out_normal_x": 0.449951171875,
+                      "out_normal_y": 0.36962890625
+                    },
+                    {
+                      "value": 0.8488206267356873,
+                      "curve_type": 6,
+                      "time": 0.751953125,
+                      "in_normal_x": 0.399658203125,
+                      "in_normal_y": 0.219970703125,
+                      "out_normal_x": 0.169921875,
+                      "out_normal_y": 0.129638671875
+                    },
+                    {
+                      "value": 1.0,
+                      "curve_type": 6,
+                      "time": 1.0,
+                      "in_normal_x": 0.03997802734375,
+                      "in_normal_y": 0.52978515625,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0
+                    }
+                  ],
+                  "min_value": 0.0,
+                  "max_value": 1.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              },
+              "_EaseLookAtPos": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [
+                    {
+                      "value": 0.0,
+                      "curve_type": 6,
+                      "time": 0.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0,
+                      "out_normal_x": 0.0699462890625,
+                      "out_normal_y": 0.61962890625
+                    },
+                    {
+                      "value": 0.15603360533714294,
+                      "curve_type": 6,
+                      "time": 0.44384765625,
+                      "in_normal_x": 0.329833984375,
+                      "in_normal_y": 0.3798828125,
+                      "out_normal_x": 0.449951171875,
+                      "out_normal_y": 0.36962890625
+                    },
+                    {
+                      "value": 0.8488206267356873,
+                      "curve_type": 6,
+                      "time": 0.751953125,
+                      "in_normal_x": 0.399658203125,
+                      "in_normal_y": 0.219970703125,
+                      "out_normal_x": 0.169921875,
+                      "out_normal_y": 0.129638671875
+                    },
+                    {
+                      "value": 1.0,
+                      "curve_type": 6,
+                      "time": 1.0,
+                      "in_normal_x": 0.03997802734375,
+                      "in_normal_y": 0.52978515625,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0
+                    }
+                  ],
+                  "min_value": 0.0,
+                  "max_value": 1.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              },
+              "_EaseAttachDeg": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [
+                    {
+                      "value": 0.0,
+                      "curve_type": 6,
+                      "time": 0.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0,
+                      "out_normal_x": 0.0699462890625,
+                      "out_normal_y": 0.61962890625
+                    },
+                    {
+                      "value": 0.15603360533714294,
+                      "curve_type": 6,
+                      "time": 0.44384765625,
+                      "in_normal_x": 0.329833984375,
+                      "in_normal_y": 0.3798828125,
+                      "out_normal_x": 0.449951171875,
+                      "out_normal_y": 0.36962890625
+                    },
+                    {
+                      "value": 0.8488206267356873,
+                      "curve_type": 6,
+                      "time": 0.751953125,
+                      "in_normal_x": 0.399658203125,
+                      "in_normal_y": 0.219970703125,
+                      "out_normal_x": 0.169921875,
+                      "out_normal_y": 0.129638671875
+                    },
+                    {
+                      "value": 1.0,
+                      "curve_type": 6,
+                      "time": 1.0,
+                      "in_normal_x": 0.03997802734375,
+                      "in_normal_y": 0.52978515625,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0
+                    }
+                  ],
+                  "min_value": 0.0,
+                  "max_value": 1.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              },
+              "_EaseDistance": {
+                "_Inverse": false,
+                "_Curve": {
+                  "keys": [
+                    {
+                      "value": 0.0,
+                      "curve_type": 6,
+                      "time": 0.0,
+                      "in_normal_x": 0.0,
+                      "in_normal_y": 0.0,
+                      "out_normal_x": 0.0699462890625,
+                      "out_normal_y": 0.61962890625
+                    },
+                    {
+                      "value": 0.15603360533714294,
+                      "curve_type": 6,
+                      "time": 0.44384765625,
+                      "in_normal_x": 0.329833984375,
+                      "in_normal_y": 0.3798828125,
+                      "out_normal_x": 0.449951171875,
+                      "out_normal_y": 0.36962890625
+                    },
+                    {
+                      "value": 0.8488206267356873,
+                      "curve_type": 6,
+                      "time": 0.751953125,
+                      "in_normal_x": 0.399658203125,
+                      "in_normal_y": 0.219970703125,
+                      "out_normal_x": 0.169921875,
+                      "out_normal_y": 0.129638671875
+                    },
+                    {
+                      "value": 1.0,
+                      "curve_type": 6,
+                      "time": 1.0,
+                      "in_normal_x": 0.03997802734375,
+                      "in_normal_y": 0.52978515625,
+                      "out_normal_x": 0.0,
+                      "out_normal_y": 0.0
+                    }
+                  ],
+                  "min_value": 0.0,
+                  "max_value": 1.0,
+                  "min_time": 0.0,
+                  "max_time": 100.0,
+                  "loop_count": 0,
+                  "loop_wrap_no": 2
+                }
+              }
+            },
+            "_BoundingBoxCalcType": 1358858240,
+            "_BoundingBoxTargetType": 173343104,
+            "_Fov": 70.0,
+            "_LookAtPos": [
+              0.24395990371704102,
+              3.395103693008423,
+              -0.6750993728637695,
+              0.0
+            ],
+            "_AttachDeg": [
+              12.040026664733887,
+              -153.53988647460938,
+              0.0,
+              0.0
+            ],
+            "_Distance": 13.0,
+            "_CheckWallCollision": false
+          }
+        ],
+        "_RollList": [
+          {
+            "_CutId": 0,
+            "_Frame": 50.0,
+            "_RollDeg": 7.0,
+            "_Ease": {
+              "_Inverse": false,
+              "_Curve": {
+                "keys": [
+                  {
+                    "value": 0.0,
+                    "curve_type": 1,
+                    "time": 0.0,
+                    "in_normal_x": 0.0,
+                    "in_normal_y": 0.0,
+                    "out_normal_x": 0.0,
+                    "out_normal_y": 0.0
+                  },
+                  {
+                    "value": 1.0,
+                    "curve_type": 1,
+                    "time": 1.0,
+                    "in_normal_x": 0.0,
+                    "in_normal_y": 0.0,
+                    "out_normal_x": 0.0,
+                    "out_normal_y": 0.0
+                  }
+                ],
+                "min_value": 0.0,
+                "max_value": 1.0,
+                "min_time": 0.0,
+                "max_time": 100.0,
+                "loop_count": 0,
+                "loop_wrap_no": 2
+              }
+            }
+          },
+          {
+            "_CutId": 0,
+            "_Frame": 104.0,
+            "_RollDeg": 7.0,
+            "_Ease": {
+              "_Inverse": false,
+              "_Curve": {
+                "keys": [
+                  {
+                    "value": 0.0,
+                    "curve_type": 1,
+                    "time": 0.0,
+                    "in_normal_x": 0.0,
+                    "in_normal_y": 0.0,
+                    "out_normal_x": 0.0,
+                    "out_normal_y": 0.0
+                  },
+                  {
+                    "value": 1.0,
+                    "curve_type": 1,
+                    "time": 1.0,
+                    "in_normal_x": 0.0,
+                    "in_normal_y": 0.0,
+                    "out_normal_x": 0.0,
+                    "out_normal_y": 0.0
+                  }
+                ],
+                "min_value": 0.0,
+                "max_value": 1.0,
+                "min_time": 0.0,
+                "max_time": 100.0,
+                "loop_count": 0,
+                "loop_wrap_no": 2
+              }
+            }
+          },
+          {
+            "_CutId": 1,
+            "_Frame": 155.0,
+            "_RollDeg": -8.0,
+            "_Ease": {
+              "_Inverse": false,
+              "_Curve": {
+                "keys": [
+                  {
+                    "value": 0.0,
+                    "curve_type": 1,
+                    "time": 0.0,
+                    "in_normal_x": 0.0,
+                    "in_normal_y": 0.0,
+                    "out_normal_x": 0.0,
+                    "out_normal_y": 0.0
+                  },
+                  {
+                    "value": 1.0,
+                    "curve_type": 1,
+                    "time": 1.0,
+                    "in_normal_x": 0.0,
+                    "in_normal_y": 0.0,
+                    "out_normal_x": 0.0,
+                    "out_normal_y": 0.0
+                  }
+                ],
+                "min_value": 0.0,
+                "max_value": 1.0,
+                "min_time": 0.0,
+                "max_time": 100.0,
+                "loop_count": 0,
+                "loop_wrap_no": 2
+              }
+            }
+          },
+          {
+            "_CutId": 1,
+            "_Frame": 166.0,
+            "_RollDeg": -8.0,
+            "_Ease": {
+              "_Inverse": false,
+              "_Curve": {
+                "keys": [
+                  {
+                    "value": 0.0,
+                    "curve_type": 1,
+                    "time": 0.0,
+                    "in_normal_x": 0.0,
+                    "in_normal_y": 0.0,
+                    "out_normal_x": 0.0,
+                    "out_normal_y": 0.0
+                  },
+                  {
+                    "value": 1.0,
+                    "curve_type": 1,
+                    "time": 1.0,
+                    "in_normal_x": 0.0,
+                    "in_normal_y": 0.0,
+                    "out_normal_x": 0.0,
+                    "out_normal_y": 0.0
+                  }
+                ],
+                "min_value": 0.0,
+                "max_value": 1.0,
+                "min_time": 0.0,
+                "max_time": 100.0,
+                "loop_count": 0,
+                "loop_wrap_no": 2
+              }
+            }
+          }
+        ],
+        "_PlayRateList": [
+          {
+            "_CutId": 0,
+            "_Frame": 110.0,
+            "_PlayRateRate": 0.25,
+            "_Ease": {
+              "_Inverse": false,
+              "_Curve": {
+                "keys": [
+                  {
+                    "value": 0.0,
+                    "curve_type": 1,
+                    "time": 0.0,
+                    "in_normal_x": 0.0,
+                    "in_normal_y": 0.0,
+                    "out_normal_x": 0.0,
+                    "out_normal_y": 0.0
+                  },
+                  {
+                    "value": 0.393234521150589,
+                    "curve_type": 1,
+                    "time": 0.19287109375,
+                    "in_normal_x": 0.0,
+                    "in_normal_y": 0.0,
+                    "out_normal_x": 0.0,
+                    "out_normal_y": 0.0
+                  },
+                  {
+                    "value": 1.0,
+                    "curve_type": 1,
+                    "time": 0.29541015625,
+                    "in_normal_x": 0.0,
+                    "in_normal_y": 0.0,
+                    "out_normal_x": 0.0,
+                    "out_normal_y": 0.0
+                  },
+                  {
+                    "value": 1.0,
+                    "curve_type": 1,
+                    "time": 1.0,
+                    "in_normal_x": 0.0,
+                    "in_normal_y": 0.0,
+                    "out_normal_x": 0.0,
+                    "out_normal_y": 0.0
+                  },
+                  {
+                    "value": 0.0,
+                    "curve_type": 1,
+                    "time": 1.0,
+                    "in_normal_x": 0.0,
+                    "in_normal_y": 0.0,
+                    "out_normal_x": 0.0,
+                    "out_normal_y": 0.0
+                  }
+                ],
+                "min_value": 0.0,
+                "max_value": 1.0,
+                "min_time": 0.0,
+                "max_time": 100.0,
+                "loop_count": 0,
+                "loop_wrap_no": 2
+              }
+            }
+          },
+          {
+            "_CutId": 0,
+            "_Frame": 121.0,
+            "_PlayRateRate": 0.25,
+            "_Ease": {
+              "_Inverse": false,
+              "_Curve": {
+                "keys": [
+                  {
+                    "value": 0.0,
+                    "curve_type": 1,
+                    "time": 0.0,
+                    "in_normal_x": 0.0,
+                    "in_normal_y": 0.0,
+                    "out_normal_x": 0.0,
+                    "out_normal_y": 0.0
+                  },
+                  {
+                    "value": 0.393234521150589,
+                    "curve_type": 1,
+                    "time": 0.19287109375,
+                    "in_normal_x": 0.0,
+                    "in_normal_y": 0.0,
+                    "out_normal_x": 0.0,
+                    "out_normal_y": 0.0
+                  },
+                  {
+                    "value": 1.0,
+                    "curve_type": 1,
+                    "time": 0.29541015625,
+                    "in_normal_x": 0.0,
+                    "in_normal_y": 0.0,
+                    "out_normal_x": 0.0,
+                    "out_normal_y": 0.0
+                  },
+                  {
+                    "value": 1.0,
+                    "curve_type": 1,
+                    "time": 1.0,
+                    "in_normal_x": 0.0,
+                    "in_normal_y": 0.0,
+                    "out_normal_x": 0.0,
+                    "out_normal_y": 0.0
+                  },
+                  {
+                    "value": 0.0,
+                    "curve_type": 1,
+                    "time": 1.0,
+                    "in_normal_x": 0.0,
+                    "in_normal_y": 0.0,
+                    "out_normal_x": 0.0,
+                    "out_normal_y": 0.0
+                  }
+                ],
+                "min_value": 0.0,
+                "max_value": 1.0,
+                "min_time": 0.0,
+                "max_time": 100.0,
+                "loop_count": 0,
+                "loop_wrap_no": 2
+              }
+            }
+          }
+        ],
+        "_ShakeList": [
+          {
+            "_CutId": 0,
+            "_Frame": 80.0,
+            "_ShakeParam": {
+              "_InstanceGuid": "acfa5e9b-5db6-4a39-8dad-35f6610a88e0",
+              "_Priority": 0,
+              "_ValidDist": 1500.0,
+              "_PosActive": true,
+              "_RotActive": false,
+              "_Duration": 1.2666666507720947,
+              "_PosParam": {
+                "_Amplitude": [
+                  0.009999999776482582,
+                  0.009999999776482582,
+                  0.0,
+                  0.0
+                ],
+                "_AmplitudeAttenuation": {
+                  "_AttenuationCurve": {
+                    "keys": [
+                      {
+                        "value": 0.0,
+                        "curve_type": 1,
+                        "time": 0.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      },
+                      {
+                        "value": 1.0,
+                        "curve_type": 1,
+                        "time": 1.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      }
+                    ],
+                    "min_value": 0.0,
+                    "max_value": 1.0,
+                    "min_time": 0.0,
+                    "max_time": 100.0,
+                    "loop_count": 0,
+                    "loop_wrap_no": 2
+                  }
+                },
+                "_Frequency": [
+                  8.0,
+                  8.0,
+                  0.0,
+                  0.0
+                ],
+                "_FrequencyAttenuation": {
+                  "_AttenuationCurve": {
+                    "keys": [
+                      {
+                        "value": 1.0,
+                        "curve_type": 1,
+                        "time": 0.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      },
+                      {
+                        "value": 1.0,
+                        "curve_type": 1,
+                        "time": 1.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      }
+                    ],
+                    "min_value": 0.0,
+                    "max_value": 1.0,
+                    "min_time": 0.0,
+                    "max_time": 100.0,
+                    "loop_count": 0,
+                    "loop_wrap_no": 2
+                  }
+                }
+              },
+              "_RotParam": {
+                "_ShakeAxis": [
+                  0.0,
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "_Amplitude": 4.0,
+                "_AmplitudeAttenuation": {
+                  "_AttenuationCurve": {
+                    "keys": [
+                      {
+                        "value": 1.0,
+                        "curve_type": 1,
+                        "time": 0.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      },
+                      {
+                        "value": 0.0,
+                        "curve_type": 1,
+                        "time": 1.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      }
+                    ],
+                    "min_value": -11.0,
+                    "max_value": 11.0,
+                    "min_time": 0.0,
+                    "max_time": 100.0,
+                    "loop_count": 0,
+                    "loop_wrap_no": 2
+                  }
+                },
+                "_Frequency": 8.0,
+                "_FrequencyAttenuation": {
+                  "_AttenuationCurve": {
+                    "keys": [
+                      {
+                        "value": 1.0,
+                        "curve_type": 1,
+                        "time": 0.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      },
+                      {
+                        "value": 0.0,
+                        "curve_type": 1,
+                        "time": 1.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      }
+                    ],
+                    "min_value": -11.0,
+                    "max_value": 11.0,
+                    "min_time": 0.0,
+                    "max_time": 100.0,
+                    "loop_count": 0,
+                    "loop_wrap_no": 2
+                  }
+                }
+              }
+            }
+          },
+          {
+            "_CutId": 0,
+            "_Frame": 157.0,
+            "_ShakeParam": {
+              "_InstanceGuid": "f5fd9bcf-dec9-4592-83b9-359ac0eda0ed",
+              "_Priority": 0,
+              "_ValidDist": 1500.0,
+              "_PosActive": true,
+              "_RotActive": false,
+              "_Duration": 1.2666666507720947,
+              "_PosParam": {
+                "_Amplitude": [
+                  0.009999999776482582,
+                  0.009999999776482582,
+                  0.0,
+                  0.0
+                ],
+                "_AmplitudeAttenuation": {
+                  "_AttenuationCurve": {
+                    "keys": [
+                      {
+                        "value": 0.0,
+                        "curve_type": 1,
+                        "time": 0.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      },
+                      {
+                        "value": 1.0,
+                        "curve_type": 1,
+                        "time": 1.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      }
+                    ],
+                    "min_value": 0.0,
+                    "max_value": 1.0,
+                    "min_time": 0.0,
+                    "max_time": 100.0,
+                    "loop_count": 0,
+                    "loop_wrap_no": 2
+                  }
+                },
+                "_Frequency": [
+                  8.0,
+                  8.0,
+                  0.0,
+                  0.0
+                ],
+                "_FrequencyAttenuation": {
+                  "_AttenuationCurve": {
+                    "keys": [
+                      {
+                        "value": 1.0,
+                        "curve_type": 1,
+                        "time": 0.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      },
+                      {
+                        "value": 1.0,
+                        "curve_type": 1,
+                        "time": 1.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      }
+                    ],
+                    "min_value": 0.0,
+                    "max_value": 1.0,
+                    "min_time": 0.0,
+                    "max_time": 100.0,
+                    "loop_count": 0,
+                    "loop_wrap_no": 2
+                  }
+                }
+              },
+              "_RotParam": {
+                "_ShakeAxis": [
+                  0.0,
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "_Amplitude": 4.0,
+                "_AmplitudeAttenuation": {
+                  "_AttenuationCurve": {
+                    "keys": [
+                      {
+                        "value": 1.0,
+                        "curve_type": 1,
+                        "time": 0.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      },
+                      {
+                        "value": 0.0,
+                        "curve_type": 1,
+                        "time": 1.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      }
+                    ],
+                    "min_value": -11.0,
+                    "max_value": 11.0,
+                    "min_time": 0.0,
+                    "max_time": 100.0,
+                    "loop_count": 0,
+                    "loop_wrap_no": 2
+                  }
+                },
+                "_Frequency": 8.0,
+                "_FrequencyAttenuation": {
+                  "_AttenuationCurve": {
+                    "keys": [
+                      {
+                        "value": 1.0,
+                        "curve_type": 1,
+                        "time": 0.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      },
+                      {
+                        "value": 0.0,
+                        "curve_type": 1,
+                        "time": 1.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      }
+                    ],
+                    "min_value": -11.0,
+                    "max_value": 11.0,
+                    "min_time": 0.0,
+                    "max_time": 100.0,
+                    "loop_count": 0,
+                    "loop_wrap_no": 2
+                  }
+                }
+              }
+            }
+          },
+          {
+            "_CutId": 1,
+            "_Frame": 172.0,
+            "_ShakeParam": {
+              "_InstanceGuid": "f48c63f8-04d1-4be3-852f-f1c139a26543",
+              "_Priority": 0,
+              "_ValidDist": 1500.0,
+              "_PosActive": true,
+              "_RotActive": false,
+              "_Duration": 1.7666666507720947,
+              "_PosParam": {
+                "_Amplitude": [
+                  0.05000000074505806,
+                  0.10000000149011612,
+                  0.0,
+                  0.0
+                ],
+                "_AmplitudeAttenuation": {
+                  "_AttenuationCurve": {
+                    "keys": [
+                      {
+                        "value": 1.0,
+                        "curve_type": 1,
+                        "time": 0.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      },
+                      {
+                        "value": 1.0,
+                        "curve_type": 1,
+                        "time": 1.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      }
+                    ],
+                    "min_value": 0.0,
+                    "max_value": 1.0,
+                    "min_time": 0.0,
+                    "max_time": 100.0,
+                    "loop_count": 0,
+                    "loop_wrap_no": 2
+                  }
+                },
+                "_Frequency": [
+                  8.0,
+                  8.0,
+                  0.0,
+                  0.0
+                ],
+                "_FrequencyAttenuation": {
+                  "_AttenuationCurve": {
+                    "keys": [
+                      {
+                        "value": 1.0,
+                        "curve_type": 1,
+                        "time": 0.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      },
+                      {
+                        "value": 1.0,
+                        "curve_type": 1,
+                        "time": 1.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      }
+                    ],
+                    "min_value": 0.0,
+                    "max_value": 1.0,
+                    "min_time": 0.0,
+                    "max_time": 100.0,
+                    "loop_count": 0,
+                    "loop_wrap_no": 2
+                  }
+                }
+              },
+              "_RotParam": {
+                "_ShakeAxis": [
+                  0.0,
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "_Amplitude": 4.0,
+                "_AmplitudeAttenuation": {
+                  "_AttenuationCurve": {
+                    "keys": [
+                      {
+                        "value": 1.0,
+                        "curve_type": 1,
+                        "time": 0.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      },
+                      {
+                        "value": 0.0,
+                        "curve_type": 1,
+                        "time": 1.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      }
+                    ],
+                    "min_value": -11.0,
+                    "max_value": 11.0,
+                    "min_time": 0.0,
+                    "max_time": 100.0,
+                    "loop_count": 0,
+                    "loop_wrap_no": 2
+                  }
+                },
+                "_Frequency": 8.0,
+                "_FrequencyAttenuation": {
+                  "_AttenuationCurve": {
+                    "keys": [
+                      {
+                        "value": 1.0,
+                        "curve_type": 1,
+                        "time": 0.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      },
+                      {
+                        "value": 0.0,
+                        "curve_type": 1,
+                        "time": 1.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      }
+                    ],
+                    "min_value": -11.0,
+                    "max_value": 11.0,
+                    "min_time": 0.0,
+                    "max_time": 100.0,
+                    "loop_count": 0,
+                    "loop_wrap_no": 2
+                  }
+                }
+              }
+            }
+          },
+          {
+            "_CutId": 1,
+            "_Frame": 279.0,
+            "_ShakeParam": {
+              "_InstanceGuid": "a9aefbb6-3006-4407-bc51-2fd87ede8a4b",
+              "_Priority": 0,
+              "_ValidDist": 1500.0,
+              "_PosActive": true,
+              "_RotActive": false,
+              "_Duration": 1.7666666507720947,
+              "_PosParam": {
+                "_Amplitude": [
+                  0.05000000074505806,
+                  0.10000000149011612,
+                  0.0,
+                  0.0
+                ],
+                "_AmplitudeAttenuation": {
+                  "_AttenuationCurve": {
+                    "keys": [
+                      {
+                        "value": 1.0,
+                        "curve_type": 1,
+                        "time": 0.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      },
+                      {
+                        "value": 1.0,
+                        "curve_type": 1,
+                        "time": 1.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      }
+                    ],
+                    "min_value": 0.0,
+                    "max_value": 1.0,
+                    "min_time": 0.0,
+                    "max_time": 100.0,
+                    "loop_count": 0,
+                    "loop_wrap_no": 2
+                  }
+                },
+                "_Frequency": [
+                  8.0,
+                  8.0,
+                  0.0,
+                  0.0
+                ],
+                "_FrequencyAttenuation": {
+                  "_AttenuationCurve": {
+                    "keys": [
+                      {
+                        "value": 1.0,
+                        "curve_type": 1,
+                        "time": 0.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      },
+                      {
+                        "value": 1.0,
+                        "curve_type": 1,
+                        "time": 1.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      }
+                    ],
+                    "min_value": 0.0,
+                    "max_value": 1.0,
+                    "min_time": 0.0,
+                    "max_time": 100.0,
+                    "loop_count": 0,
+                    "loop_wrap_no": 2
+                  }
+                }
+              },
+              "_RotParam": {
+                "_ShakeAxis": [
+                  0.0,
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "_Amplitude": 4.0,
+                "_AmplitudeAttenuation": {
+                  "_AttenuationCurve": {
+                    "keys": [
+                      {
+                        "value": 1.0,
+                        "curve_type": 1,
+                        "time": 0.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      },
+                      {
+                        "value": 0.0,
+                        "curve_type": 1,
+                        "time": 1.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      }
+                    ],
+                    "min_value": -11.0,
+                    "max_value": 11.0,
+                    "min_time": 0.0,
+                    "max_time": 100.0,
+                    "loop_count": 0,
+                    "loop_wrap_no": 2
+                  }
+                },
+                "_Frequency": 8.0,
+                "_FrequencyAttenuation": {
+                  "_AttenuationCurve": {
+                    "keys": [
+                      {
+                        "value": 1.0,
+                        "curve_type": 1,
+                        "time": 0.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      },
+                      {
+                        "value": 0.0,
+                        "curve_type": 1,
+                        "time": 1.0,
+                        "in_normal_x": 0.0,
+                        "in_normal_y": 0.0,
+                        "out_normal_x": 0.0,
+                        "out_normal_y": 0.0
+                      }
+                    ],
+                    "min_value": -11.0,
+                    "max_value": 11.0,
+                    "min_time": 0.0,
+                    "max_time": 100.0,
+                    "loop_count": 0,
+                    "loop_wrap_no": 2
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "_HiddenActorList": [],
+        "_HiddenTargetList": [
+          {
+            "_CutId": 0,
+            "_Frame": 49.0
+          },
+          {
+            "_CutId": 0,
+            "_Frame": 184.0
+          }
+        ],
+        "_HiddenPointEffectList": [],
+        "_DOFList": []
+      }
+    ]
+  }
+}

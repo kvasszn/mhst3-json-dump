@@ -1,0 +1,86 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "ace.btable.user_data.BTableOrderList"
+    ],
+    "rsz": [
+      {
+        "_OperatorFactories": [],
+        "_CommandFactories": [
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cCheckDistance\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cCommandCheckDistanceArg\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cCheckAction\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cCheckActionArg\u0000",
+            "_ArgumentSettingType": "ace.btable.VariableArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cActionSwitch\u0000",
+            "_ArgumentType": "ace.btable.cCommandArgumentNone\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cSubActionSwitch\u0000",
+            "_ArgumentType": "ace.btable.cCommandArgumentNone\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cActionSwitchCase\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cSelectActionArg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil_World.cSelectActionArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cCheckNavigationFaild\u0000",
+            "_ArgumentType": "ace.btable.cCommandArgumentNone\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cCheckDistanceForParam\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cCheckDistanceForParamArg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil_World.cSelectInstanceGuidArrayParamArgSetting`2<app.user_data.World_NavigationDistParam,app.user_data.cPriorityParamDist>\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cCheckArrival\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cCheckArrivalArg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil_World.cSelectInstanceGuidArrayParamArgSetting`2<app.user_data.World_NavigationDistParam,app.user_data.cPriorityParamDist>\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cCheckPLStop\u0000",
+            "_ArgumentType": "ace.btable.cCommandArgumentNone\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "ace.btable.cCheckTimerValue\u0000",
+            "_ArgumentType": "ace.btable.cCheckTimerValueArg\u0000",
+            "_ArgumentSettingType": "ace.btable.VariableArgSetting\u0000"
+          },
+          {
+            "_OrderType": "ace.btable.cSetTimerValue\u0000",
+            "_ArgumentType": "ace.btable.cSetTimerValueArg\u0000",
+            "_ArgumentSettingType": "ace.btable.VariableArgSetting\u0000"
+          }
+        ],
+        "_OperatorHashList": [],
+        "_CommandHashList": [
+          5962090531585846872,
+          9187831916461437606,
+          8077388323848473281,
+          5771845739453136415,
+          3941756438225284380,
+          1102060331170808136,
+          14088350548997508024,
+          495220479176939910,
+          1556845566424070915,
+          13368095713160788669,
+          5427773681507473951
+        ]
+      }
+    ]
+  }
+}

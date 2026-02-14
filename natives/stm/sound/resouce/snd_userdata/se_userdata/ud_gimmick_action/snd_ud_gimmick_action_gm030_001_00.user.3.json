@@ -1,0 +1,42 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.snd_user_data.SoundGimmickActionListData"
+    ],
+    "rsz": [
+      {
+        "_ActionList": [
+          {
+            "_Event": {
+              "_Value": 1
+            },
+            "_Condition": {
+              "_LogicalSymbol": "OR",
+              "_ConditionList": [
+                {
+                  "_Condition": {
+                    "_Value": 2
+                  }
+                }
+              ]
+            },
+            "_ActionDefList": [
+              {
+                "_Action": {
+                  "_Value": 0
+                },
+                "_Target": "Self",
+                "_TriggerId": 119578377,
+                "_TargetNameHash": 4294967295,
+                "_TriggerDisabled": false
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

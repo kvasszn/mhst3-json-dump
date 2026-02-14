@@ -1,0 +1,64 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 462913064,
+      "name": "GameDesign/Input/RawKeyDef_Pad.user"
+    },
+    {
+      "hash": 462913064,
+      "name": "GameDesign/Input/RawKeyDef_Mkb.user"
+    },
+    {
+      "hash": 1836059004,
+      "name": "GameDesign/Input/KeySuccessTypeSetting.user"
+    },
+    {
+      "hash": 2714562949,
+      "name": "GameDesign/Input/GUI/GameKeyDef_UI_Pad.user"
+    },
+    {
+      "hash": 2714562949,
+      "name": "GameDesign/Input/GUI/GameKeyDef_UI_Mkb.user"
+    },
+    {
+      "hash": 2714562949,
+      "name": "GameDesign/Input/Player/GameKeyDef_Player_Pad.user"
+    },
+    {
+      "hash": 2714562949,
+      "name": "GameDesign/Input/Player/GameKeyDef_Player_Mkb.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.GameInputManagerSetting"
+    ],
+    "rsz": [
+      {
+        "_RawKeyDefinitionPad": {
+          "extern_path": "GameDesign/Input/RawKeyDef_Pad.user"
+        },
+        "_RawKeyDefinitionMkb": {
+          "extern_path": "GameDesign/Input/RawKeyDef_Mkb.user"
+        },
+        "_KeySuccessTypeSetting": {
+          "extern_path": "GameDesign/Input/KeySuccessTypeSetting.user"
+        },
+        "_PadUIGameKeyDefData": {
+          "extern_path": "GameDesign/Input/GUI/GameKeyDef_UI_Pad.user"
+        },
+        "_MkbUIGameKeyDefData": {
+          "extern_path": "GameDesign/Input/GUI/GameKeyDef_UI_Mkb.user"
+        },
+        "_PadPlGameKeyDefData": {
+          "extern_path": "GameDesign/Input/Player/GameKeyDef_Player_Pad.user"
+        },
+        "_MkbPlGameKeyDefData": {
+          "extern_path": "GameDesign/Input/Player/GameKeyDef_Player_Mkb.user"
+        }
+      }
+    ]
+  }
+}

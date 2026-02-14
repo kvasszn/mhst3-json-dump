@@ -1,0 +1,126 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1321977096,
+      "name": "GameDesign/Story/Common/MissionDemo/PM_1A_001/MissionCameraWorkData_PM_1A_001.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.MissionDemoData"
+    ],
+    "rsz": [
+      {
+        "_MissionDemoID": "PM_1A_001",
+        "_IsCreateAnimal": false,
+        "_PlayerSetting": {
+          "_Position": [
+            108.66954803466797,
+            212.95640563964844,
+            -147.50633239746094,
+            0.0
+          ],
+          "_Rotation": [
+            0.0,
+            0.9770127534866333,
+            0.0,
+            -0.2131807655096054
+          ],
+          "_IsKeepPosRot": false,
+          "_DisableLookAt": false
+        },
+        "_NpcSettings": [
+          {
+            "_Position": [
+              108.61808013916016,
+              212.95640563964844,
+              -150.3601837158203,
+              0.0
+            ],
+            "_Rotation": [
+              -0.0,
+              0.06028599292039871,
+              -0.0,
+              0.998181164264679
+            ],
+            "_NpcID": "NPC111_10_007_337",
+            "_IgnoreHideItem": false,
+            "_DisableLookAt": false
+          },
+          {
+            "_Position": [
+              107.69999694824219,
+              212.95640563964844,
+              -147.60000610351562,
+              0.0
+            ],
+            "_Rotation": [
+              0.0,
+              0.9984443187713623,
+              0.0,
+              0.05575822666287422
+            ],
+            "_NpcID": "NPC301_10_010_000",
+            "_IgnoreHideItem": false,
+            "_DisableLookAt": false
+          }
+        ],
+        "_EnemySettings": [],
+        "_CameraWorkData": {
+          "extern_path": "GameDesign/Story/Common/MissionDemo/PM_1A_001/MissionCameraWorkData_PM_1A_001.user"
+        },
+        "_FirstCameraGroupGuid": "4d2a0069-6131-0f4c-05e8-40ce5b3899a0",
+        "_ActionSettings": [
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_MessageTextId": "4a4e71a2-95b1-4bfa-9ba9-41ab1d544b2a"
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_CameraGroupGuid": "90137b2d-3908-409c-a475-672ba8a2f94c"
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_WaitSecound": 0.5
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_TipsID": "TIPS_102"
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_WaitSecound": 0.15000000596046448
+                }
+              }
+            ]
+          }
+        ],
+        "_HighQualityGraphicsOBBs": []
+      }
+    ]
+  }
+}

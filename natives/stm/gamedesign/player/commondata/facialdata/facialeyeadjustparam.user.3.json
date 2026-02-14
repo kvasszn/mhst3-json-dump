@@ -1,0 +1,550 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.FacialEyeAdjustParam"
+    ],
+    "rsz": [
+      {
+        "_ParamList": {
+          "_ParamList": [
+            {
+              "_EnumValue": "DEFAULT",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 0,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "SMILE_EYE_NORMAL",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 2,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "SMILE",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 3,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "HAPPY",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 4,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "SMILE_EYE_CLOSE",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 5,
+              "_DisableBlink": true
+            },
+            {
+              "_EnumValue": "ANGRY",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 6,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "RAGE",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 7,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "RAGE_EYE_CLOSE",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 8,
+              "_DisableBlink": true
+            },
+            {
+              "_EnumValue": "SAD",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 9,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "SAD2",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 10,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "LAUGH",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 12,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "LAUGH_BIG",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 13,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "DOWNCAST",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 14,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "THOUGHT",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 15,
+              "_DisableBlink": true
+            },
+            {
+              "_EnumValue": "SERIOUS",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 16,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "WORRY",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 17,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "DISTURBANCE",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 18,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "SURPRISE",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 19,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "SURPRISE_WORRY",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 20,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "SHOUT",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 21,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "DAMAGE",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 22,
+              "_DisableBlink": true
+            },
+            {
+              "_EnumValue": "BATTLE",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 24,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "BT_TIRED",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 25,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "EYEBROW_UP",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 27,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "EYEBROW_RIGHT_UP",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 28,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "EYEBROW_LEFT_UP",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 29,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "FB_DEFAULT",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 100,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "FB_SMILE",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 103,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "FB_HAPPY",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 104,
+              "_DisableBlink": true
+            },
+            {
+              "_EnumValue": "FB_ANGRY",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 106,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "FB_SAD",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 109,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "FB_SAD2",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 110,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "FB_LAUGH",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 112,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "FB_LAUGH_BIG",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 113,
+              "_DisableBlink": true
+            },
+            {
+              "_EnumValue": "FB_THOUGHT",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 115,
+              "_DisableBlink": true
+            },
+            {
+              "_EnumValue": "FB_SERIOUS",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 116,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "FB_DISTURBANCE",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 118,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "FB_SURPRISE",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 119,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "FB_SHOUT",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 121,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "FB_DAMAGE",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 122,
+              "_DisableBlink": true
+            },
+            {
+              "_EnumValue": "FB_DAMAGE_PARTS",
+              "_Category": "HUMAN",
+              "_BankID": 1,
+              "_MotionID": 123,
+              "_DisableBlink": true
+            },
+            {
+              "_EnumValue": "CAT_DEFAULT",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 0,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_DEFAULT_TALK",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 1,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_SMILE_EYE_DEFAULT",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 2,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_SMILE",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 3,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_HAPPY",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 4,
+              "_DisableBlink": true
+            },
+            {
+              "_EnumValue": "CAT_ANGRY",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 6,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_ANGRY2",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 7,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_ANGRY3",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 8,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_SAD",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 9,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_SAD2",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 10,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_LAUGH",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 12,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_LAUGH_BIG",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 13,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_THOUGHT",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 15,
+              "_DisableBlink": true
+            },
+            {
+              "_EnumValue": "CAT_SERIOUS",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 16,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_DISTURBANCE",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 17,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_DISTURBANCE2",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 18,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_SURPRISE",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 19,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_SHOUT",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 21,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_DAMAGE",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 22,
+              "_DisableBlink": true
+            },
+            {
+              "_EnumValue": "CAT_BATTLE",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 24,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_FB_DEFAULT",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 100,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_FB_JOY",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 103,
+              "_DisableBlink": true
+            },
+            {
+              "_EnumValue": "CAT_FB_HAPPY",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 104,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_FB_ANGRY",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 106,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_FB_ANGRY_WRINKLES",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 107,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_FB_SAD",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 109,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_FB_FEEL_SAD",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 110,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_FB_SMILE",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 112,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_FB_NI",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 113,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_FB_SCOLDING",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 115,
+              "_DisableBlink": true
+            },
+            {
+              "_EnumValue": "CAT_FB_SERIOUS",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 116,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_FB_DISTURBANCE",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 118,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_FB_SURPRISE",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 119,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_FB_SHOUT",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 121,
+              "_DisableBlink": false
+            },
+            {
+              "_EnumValue": "CAT_FB_DAMAGE",
+              "_Category": "CAT",
+              "_BankID": 1,
+              "_MotionID": 122,
+              "_DisableBlink": true
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,3565 @@
+{
+  "resource_names": [
+    "GameDesign/Battle/CommonData/Data/Event/TK_1/TK_1.fsmv2",
+    "GameDesign/Battle/CommonData/Data/Event/MS100/MS100.fsmv2",
+    "GameDesign/Battle/CommonData/Data/Event/MS101/MS101.fsmv2",
+    "GameDesign/Battle/CommonData/Data/Event/MS102/MS102.fsmv2",
+    "GameDesign/Battle/CommonData/Data/Event/MS103/MS103.fsmv2",
+    "GameDesign/Battle/CommonData/Data/Event/MS104/MS104.fsmv2",
+    "GameDesign/Battle/CommonData/Data/Event/GALLERY/Gallery.fsmv2"
+  ],
+  "children": [
+    {
+      "hash": 573116862,
+      "name": "GameDesign/Battle/CommonData/Data/Event/TK_1/TK_1.user"
+    },
+    {
+      "hash": 573116862,
+      "name": "GameDesign/Battle/CommonData/Data/Event/MS100/MS100.user"
+    },
+    {
+      "hash": 573116862,
+      "name": "GameDesign/Battle/CommonData/Data/Event/MS101/MS101.user"
+    },
+    {
+      "hash": 573116862,
+      "name": "GameDesign/Battle/CommonData/Data/Event/MS102/MS102.user"
+    },
+    {
+      "hash": 573116862,
+      "name": "GameDesign/Battle/CommonData/Data/Event/MS103/MS103.user"
+    },
+    {
+      "hash": 573116862,
+      "name": "GameDesign/Battle/CommonData/Data/Event/MS104/MS104.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.EnemySetData"
+    ],
+    "rsz": [
+      {
+        "_ParamList": {
+          "_ParamList": [
+            {
+              "_EnumValue": "VS_EM0001_00_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NORMAL",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0001_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM0001_01_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NORMAL",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0001_01_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM0008_00_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NORMAL",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0008_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM0008_00_00_2",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NORMAL",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM1026_00_01"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM0008_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": true,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM1026_00_01"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM0008_00_00_3",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NORMAL",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM1009_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM0008_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": true,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM1009_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM0008_01_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NORMAL",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0008_01_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM0009_00_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NORMAL",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0009_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM0009_00_00_2",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NORMAL",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM1026_00_01"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM0009_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": true,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM1026_00_01"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM0009_01_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NORMAL",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0009_01_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM0010_00_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NORMAL",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0010_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM0010_01_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NORMAL",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0010_01_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM0014_00_00_2",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NORMAL",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM1009_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM0014_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": true,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM1009_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM0047_00_00_2",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NORMAL",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM1039_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM0047_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": true,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM1039_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM0063_10_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": false,
+              "_CanInstantKill": false,
+              "_IsFixNormalEncount": true,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": false,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_BATTLE",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SET",
+                  "_SetLv": 44,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0063_10_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "M"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM0070_00_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NORMAL",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0070_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM0070_00_00_2",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NORMAL",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM1026_00_01"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM0070_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": true,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM1026_00_01"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM0070_10_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": false,
+              "_CanInstantKill": false,
+              "_IsFixNormalEncount": true,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": false,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_BATTLE",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SET",
+                  "_SetLv": 24,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0070_10_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "M"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM0100_00_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NORMAL",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0100_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM0109_00_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NORMAL",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0109_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM0109_00_00_3",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NORMAL",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM1026_00_03"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM0109_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": true,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM1026_00_03"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM0110_00_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NORMAL",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0110_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM0110_00_00_2",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NORMAL",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM1026_00_01"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM0110_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": true,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM1026_00_01"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM0110_10_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": false,
+              "_CanInstantKill": false,
+              "_IsFixNormalEncount": true,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": false,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_BATTLE",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SET",
+                  "_SetLv": 12,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0110_10_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "M"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM0125_00_00_1",
+              "_IsFieldSet": false,
+              "_CanEscape": false,
+              "_CanInstantKill": false,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": true,
+              "_IsSoloParamEnable": false,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {
+                "extern_path": "GameDesign/Battle/CommonData/Data/Event/TK_1/TK_1.user"
+              },
+              "_EventFSM": "GameDesign/Battle/CommonData/Data/Event/TK_1/TK_1.fsmv2\u0000",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SET",
+                  "_SetLv": 75,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0125_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "L"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM0136_00_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": true,
+              "_HomingType": "NORMAL",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0136_00_00"
+                      },
+                      "_InitStatus": "MORPH_SPECIAL1",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM0136_00_00_2",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NORMAL",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0136_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM0152_00_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NORMAL",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0152_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM1001_00_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM1001_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM1001_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM1001_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 60,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM1009_00_00_2",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM1009_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": true,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM1009_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM1009_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 60,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM1026_00_00_2",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM1026_00_01"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": true,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM1026_00_01"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM1026_00_01"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 60,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM1039_00_00_2",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "NONE",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM1039_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": true,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM1039_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM1039_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 60,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM1501_00_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": false,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SCALING_SET",
+                  "_SetLv": 0,
+                  "_LvFluction": -1,
+                  "_LvScaleMax": 99,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM1501_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 40,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM1501_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": true,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM1501_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 10,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM1501_00_01_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": false,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SCALING_SET",
+                  "_SetLv": 0,
+                  "_LvFluction": -1,
+                  "_LvScaleMax": 99,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM1501_00_01"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 20,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM1501_00_01"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": true,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "EM1501_00_01"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 5,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_EM2018_00_00_2",
+              "_IsFieldSet": true,
+              "_CanEscape": false,
+              "_CanInstantKill": false,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": false,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SET",
+                  "_SetLv": 65,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM2018_00_30"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "L"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_MS_01_A_00",
+              "_IsFieldSet": false,
+              "_CanEscape": false,
+              "_CanInstantKill": false,
+              "_IsFixNormalEncount": true,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": true,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_BATTLE",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {
+                "extern_path": "GameDesign/Battle/CommonData/Data/Event/MS100/MS100.user"
+              },
+              "_EventFSM": "GameDesign/Battle/CommonData/Data/Event/MS100/MS100.fsmv2\u0000",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SET",
+                  "_SetLv": 1,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": true,
+                  "_OverwriteRetlyMsgID": "c7097c70-7fb5-4e74-9ecd-1ee566d14096",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM1009_00_10"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                },
+                {
+                  "_EmSetLevelType": "SET",
+                  "_SetLv": 1,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": true,
+                  "_OverwriteRetlyMsgID": "c7097c70-7fb5-4e74-9ecd-1ee566d14096",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0014_00_10"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_MS_01_A_01",
+              "_IsFieldSet": false,
+              "_CanEscape": false,
+              "_CanInstantKill": false,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": true,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_BATTLE",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {
+                "extern_path": "GameDesign/Battle/CommonData/Data/Event/MS101/MS101.user"
+              },
+              "_EventFSM": "GameDesign/Battle/CommonData/Data/Event/MS101/MS101.fsmv2\u0000",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SET",
+                  "_SetLv": 5,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": true,
+                  "_OverwriteRetlyMsgID": "b826974e-e198-4e64-9180-887f96b12ae7",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0110_00_10"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "M"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                },
+                {
+                  "_EmSetLevelType": "SET",
+                  "_SetLv": 5,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": true,
+                  "_OverwriteRetlyMsgID": "976e336d-69c0-41d9-a697-4935ac5f8f70",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0152_10_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "M"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_MS_01_B_02",
+              "_IsFieldSet": false,
+              "_CanEscape": false,
+              "_CanInstantKill": false,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": true,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_BATTLE",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {
+                "extern_path": "GameDesign/Battle/CommonData/Data/Event/MS102/MS102.user"
+              },
+              "_EventFSM": "GameDesign/Battle/CommonData/Data/Event/MS102/MS102.fsmv2\u0000",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SET",
+                  "_SetLv": 7,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": true,
+                  "_OverwriteRetlyMsgID": "cf5699b3-cb44-43c4-99ee-c84c8b171cb5",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0080_00_10"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "M"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_MS_01_B_03",
+              "_IsFieldSet": false,
+              "_CanEscape": false,
+              "_CanInstantKill": false,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": true,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_BATTLE",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {
+                "extern_path": "GameDesign/Battle/CommonData/Data/Event/MS103/MS103.user"
+              },
+              "_EventFSM": "GameDesign/Battle/CommonData/Data/Event/MS103/MS103.fsmv2\u0000",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SET",
+                  "_SetLv": 9,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": true,
+                  "_OverwriteRetlyMsgID": "1b663f4c-ab2d-416a-968e-271262c09a7f",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0008_10_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "M"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_MS_01_C_04",
+              "_IsFieldSet": true,
+              "_CanEscape": false,
+              "_CanInstantKill": false,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "SPECIAL",
+              "_IsEnableRetry": true,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 40,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_BATTLE",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {
+                "extern_path": "GameDesign/Battle/CommonData/Data/Event/MS104/MS104.user"
+              },
+              "_EventFSM": "GameDesign/Battle/CommonData/Data/Event/MS104/MS104.fsmv2\u0000",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SET",
+                  "_SetLv": 45,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": true,
+                  "_OverwriteRetlyMsgID": "4c51cf1d-709d-4e86-b46d-92d64f2dba28",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM2018_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "L"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "VS_Q_001_00",
+              "_IsFieldSet": false,
+              "_CanEscape": true,
+              "_CanInstantKill": false,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": true,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": false,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SET",
+                  "_SetLv": 5,
+                  "_LvFluction": -2,
+                  "_LvScaleMax": 0,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0008_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "NEST_EM0001_00_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SCALING_SET",
+                  "_SetLv": 0,
+                  "_LvFluction": 8,
+                  "_LvScaleMax": 70,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0001_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "NEST_EM0001_01_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SCALING_SET",
+                  "_SetLv": 0,
+                  "_LvFluction": 8,
+                  "_LvScaleMax": 70,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0001_01_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "NEST_EM0008_00_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SCALING_SET",
+                  "_SetLv": 0,
+                  "_LvFluction": 8,
+                  "_LvScaleMax": 70,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0008_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "NEST_EM0008_01_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SCALING_SET",
+                  "_SetLv": 0,
+                  "_LvFluction": 8,
+                  "_LvScaleMax": 70,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0008_01_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "NEST_EM0009_00_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SCALING_SET",
+                  "_SetLv": 0,
+                  "_LvFluction": 8,
+                  "_LvScaleMax": 70,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0009_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "NEST_EM0009_01_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SCALING_SET",
+                  "_SetLv": 0,
+                  "_LvFluction": 8,
+                  "_LvScaleMax": 70,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0009_01_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "NEST_EM0010_00_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SCALING_SET",
+                  "_SetLv": 0,
+                  "_LvFluction": 8,
+                  "_LvScaleMax": 70,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0010_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "NEST_EM0010_01_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SCALING_SET",
+                  "_SetLv": 0,
+                  "_LvFluction": 8,
+                  "_LvScaleMax": 70,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0010_01_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "NEST_EM0014_00_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SCALING_SET",
+                  "_SetLv": 0,
+                  "_LvFluction": 8,
+                  "_LvScaleMax": 70,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0014_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "NEST_EM0047_00_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SCALING_SET",
+                  "_SetLv": 0,
+                  "_LvFluction": 8,
+                  "_LvScaleMax": 70,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0047_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "NEST_EM0070_00_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SCALING_SET",
+                  "_SetLv": 0,
+                  "_LvFluction": 8,
+                  "_LvScaleMax": 70,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0070_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "NEST_EM0100_00_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SCALING_SET",
+                  "_SetLv": 0,
+                  "_LvFluction": 8,
+                  "_LvScaleMax": 70,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0100_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "NEST_EM0109_00_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SCALING_SET",
+                  "_SetLv": 0,
+                  "_LvFluction": 8,
+                  "_LvScaleMax": 70,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0109_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "NEST_EM0110_00_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SCALING_SET",
+                  "_SetLv": 0,
+                  "_LvFluction": 8,
+                  "_LvScaleMax": 70,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0110_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "NEST_EM0136_00_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SCALING_SET",
+                  "_SetLv": 0,
+                  "_LvFluction": 8,
+                  "_LvScaleMax": 70,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0136_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "NEST_EM0152_00_00_1",
+              "_IsFieldSet": true,
+              "_CanEscape": true,
+              "_CanInstantKill": true,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_NORMAL",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SCALING_SET",
+                  "_SetLv": 0,
+                  "_LvFluction": 8,
+                  "_LvScaleMax": 70,
+                  "_IsIgnoreEmGuaranteeLv": false,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0152_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_EnumValue": "GALLERY",
+              "_IsFieldSet": false,
+              "_CanEscape": false,
+              "_CanInstantKill": false,
+              "_IsFixNormalEncount": false,
+              "_HomingType": "NONE",
+              "_IsEnableRetry": false,
+              "_IsEnableRepel": false,
+              "_IsSoloParamEnable": true,
+              "_LowerLimitPlAtkLv": 0,
+              "_NoDropNormalItem": false,
+              "_ResultUIDispType": "RESULTUI_SKIP",
+              "_FixWinCutType": "NONE",
+              "_TalkEventData": {},
+              "_EventFSM": "GameDesign/Battle/CommonData/Data/Event/GALLERY/Gallery.fsmv2\u0000",
+              "_EnemySetArray": [
+                {
+                  "_EmSetLevelType": "SCALING_SET",
+                  "_SetLv": 0,
+                  "_LvFluction": 0,
+                  "_LvScaleMax": 1,
+                  "_IsIgnoreEmGuaranteeLv": true,
+                  "_IsOverwriteRetlyMsg": false,
+                  "_OverwriteRetlyMsgID": "00000000-0000-0000-0000-000000000000",
+                  "_EnemyArray": [
+                    {
+                      "_EmID": {
+                        "_Value": "EM0014_00_00"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": true,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    },
+                    {
+                      "_EmID": {
+                        "_Value": "INVALID"
+                      },
+                      "_InitStatus": "NONE",
+                      "_DefaultHpRate": 100,
+                      "_InitSetRate": 100,
+                      "_IsLeader": false,
+                      "_HpDispType": "S"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

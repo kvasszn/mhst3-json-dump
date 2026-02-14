@@ -1,0 +1,137 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.HumanHeadControlParam"
+    ],
+    "rsz": [
+      {
+        "_Interpolation": {
+          "_FadeInSpeed": 0.5,
+          "_FadeOutSpeed": 0.5,
+          "_DampingX": {
+            "_Damping": 0.949999988079071,
+            "_TimeScale": 1.0
+          },
+          "_DampingY": {
+            "_Damping": 0.949999988079071,
+            "_TimeScale": 1.0
+          },
+          "_DampingBasisAxis": {
+            "_Damping": 0.949999988079071,
+            "_TimeScale": 1.0
+          },
+          "_DampingMotionBasis": {
+            "_Damping": 0.949999988079071,
+            "_TimeScale": 1.0
+          },
+          "_MaxBasisErrorRad": 0.0
+        },
+        "_Limit": {
+          "_LeftY": 70.0,
+          "_RightY": 70.0,
+          "_UpX": 70.0,
+          "_DownX": 50.0,
+          "_UpX_MinRate": 0.699999988079071,
+          "_DownX_MinRate": 0.5,
+          "_MaxMoveSpeed": 2.6179940700531006
+        },
+        "_LRChangeOffsetDeg": 20.0,
+        "_EnableLimitCorrection": true,
+        "_LimitCorrectionRange": {
+          "start": -50.0,
+          "end": 90.0
+        },
+        "_LimitCorrectionMaxAmount": {
+          "_LeftY": 50.0,
+          "_RightY": 50.0,
+          "_UpX": 50.0,
+          "_DownX": 20.0,
+          "_UpX_MinRate": 0.699999988079071,
+          "_DownX_MinRate": 0.699999988079071,
+          "_MaxMoveSpeed": 0.0
+        },
+        "_DetailParam": [
+          {
+            "_BlendRateMax": 1.0,
+            "_MoveDegX": 0.0,
+            "_MoveDegY": 0.0,
+            "_MotionRateX": 0.0,
+            "_MotionRateY": 0.0,
+            "_MotionRateZ": 1.0,
+            "_BlendRatePattern": "EaseType",
+            "_EaseType": "InOutQuad",
+            "_EasingSpeed": 1.0,
+            "_SpringConst": 5.5,
+            "_DampingConst": 4.75,
+            "_AnimationCurve": {
+              "keys": [
+                {
+                  "value": 0.0,
+                  "curve_type": 0,
+                  "time": 0.0,
+                  "in_normal_x": 0.0,
+                  "in_normal_y": 0.0,
+                  "out_normal_x": 0.0,
+                  "out_normal_y": 0.0
+                },
+                {
+                  "value": 0.0,
+                  "curve_type": 0,
+                  "time": 2.0,
+                  "in_normal_x": 0.0,
+                  "in_normal_y": 0.0,
+                  "out_normal_x": 0.0,
+                  "out_normal_y": 0.0
+                }
+              ],
+              "min_value": 0.0,
+              "max_value": 1.0,
+              "min_time": 0.0,
+              "max_time": 2.0,
+              "loop_count": 0,
+              "loop_wrap_no": 2
+            }
+          }
+        ],
+        "_Neck0Rate": 0.30000001192092896,
+        "_Neck1Rate": 0.6800000071525574,
+        "_EyeGazeRate": [
+          0.2199999988079071,
+          0.15000000596046448,
+          0.0,
+          0.0
+        ],
+        "_EnableRefocus": true,
+        "_RefocusSpan": {
+          "start": 0.0,
+          "end": 0.800000011920929
+        },
+        "_StableAngularVelocity": 20.0,
+        "_RefocusEndDampingParam": {
+          "_Damping": 0.949999988079071,
+          "_TimeScale": 1.0
+        },
+        "_BaseAxisRaiseRate": 0.5,
+        "_HeadYRotationOrder": 0.8399999737739563,
+        "_EnableHeadYRotationOrderCorrection": true,
+        "_HeadYRotationOrderCorrectionRange": {
+          "start": -42.2599983215332,
+          "end": 86.41999816894531
+        },
+        "_HeadYRotationOrderCorrectionMaxAmount": 0.5,
+        "_LRChangeIntervalTime": 0.5,
+        "_EyeParam": {},
+        "_PostureBasis": 1,
+        "_MotionBasisMode": 1,
+        "_RootToHeadJointMaskId": 26,
+        "_OverwriteDampingParam": {
+          "_Damping": 0.949999988079071,
+          "_TimeScale": 1.0
+        }
+      }
+    ]
+  }
+}

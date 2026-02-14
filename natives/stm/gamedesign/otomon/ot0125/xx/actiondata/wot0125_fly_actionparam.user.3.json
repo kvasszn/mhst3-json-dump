@@ -1,0 +1,1159 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Otomon/CommonData/ActionData/WorldOtomonActionID_Fly.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "ace.user_data.ActionParam"
+    ],
+    "rsz": [
+      {
+        "_ActionClassList": [
+          {
+            "v0": -1.0,
+            "v1": "NONE",
+            "v2": "NONE",
+            "v3": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
+            "v4": false,
+            "v5": "NONE"
+          },
+          {
+            "v0": -1.0,
+            "v1": "IDLE",
+            "v2": "FLY_IDLE",
+            "v3": "8baa91e1-0d46-438c-b71f-86fea7536df0",
+            "v4": false,
+            "v5": "NONE",
+            "_ScaleY": {
+              "_RideValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              }
+            },
+            "_ScaleZ": {
+              "_RideValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              }
+            },
+            "_FallSpeed": {
+              "_RideValue": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "_AloneValue": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "_RotWeightOnLoop": {
+              "_RideValue": 0.0,
+              "_AloneValue": 1.0
+            },
+            "_TurnDegreeThreshold": {
+              "_RideValue": -1.0,
+              "_AloneValue": -1.0
+            },
+            "_LoopVariationMotionPlayCountMin": {
+              "_RideValue": 0,
+              "_AloneValue": 0
+            },
+            "_LoopVariationMotionPlayRate": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_LoopVariationMotionPatternRate": {
+              "_RideValue": [],
+              "_AloneValue": []
+            },
+            "_FlyUpSpeed": {
+              "_RideValue": -1.0,
+              "_AloneValue": 5.0
+            },
+            "_FlyDownSpeed": {
+              "_RideValue": -1.0,
+              "_AloneValue": 5.0
+            },
+            "_FlyUpAcceleration": {
+              "_RideValue": 0.0,
+              "_AloneValue": 5.0
+            },
+            "_FlyUpLimit": 150.0,
+            "_StartScaleY": {
+              "_RideValue": {
+                "_Type": "MOTION_SCALE",
+                "_Distance": 100.0,
+                "_MotionScale": 0.8999999761581421
+              },
+              "_AloneValue": {
+                "_Type": "MOTION_SCALE",
+                "_Distance": 0.0,
+                "_MotionScale": 0.30000001192092896
+              }
+            }
+          },
+          {
+            "v0": -1.0,
+            "v1": "IDLE",
+            "v2": "FLY_IDLE",
+            "v3": "8baa91e1-0d46-438c-b71f-86fea7536df0",
+            "v4": false,
+            "v5": "NONE",
+            "_ScaleY": {
+              "_RideValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              }
+            },
+            "_ScaleZ": {
+              "_RideValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              }
+            },
+            "_FallSpeed": {
+              "_RideValue": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "_AloneValue": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "_RotWeightOnLoop": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_TurnDegreeThreshold": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_LoopVariationMotionPlayCountMin": {
+              "_RideValue": 0,
+              "_AloneValue": 0
+            },
+            "_LoopVariationMotionPlayRate": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_LoopVariationMotionPatternRate": {
+              "_RideValue": [],
+              "_AloneValue": []
+            },
+            "_FlyUpSpeed": {
+              "_RideValue": -1.0,
+              "_AloneValue": 5.0
+            },
+            "_FlyDownSpeed": {
+              "_RideValue": -1.0,
+              "_AloneValue": 5.0
+            },
+            "_FlyUpAcceleration": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_FlyUpLimit": 150.0,
+            "_StartScaleY": {
+              "_RideValue": {
+                "_Type": "MOTION_SCALE",
+                "_Distance": 0.0,
+                "_MotionScale": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "MOTION_SCALE",
+                "_Distance": 0.0,
+                "_MotionScale": 1.0
+              }
+            }
+          },
+          {
+            "v0": -1.0,
+            "v1": "WALK",
+            "v2": "FLY_MOVE",
+            "v3": "8baa91e1-0d46-438c-b71f-86fea7536df0",
+            "v4": true,
+            "v5": "NONE",
+            "_ScaleY": {
+              "_RideValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              }
+            },
+            "_ScaleZ": {
+              "_RideValue": {
+                "_Type": "ACTUAL_SPEED",
+                "_KilometerPerHourParam": 10.0,
+                "_MotionSpeed": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "ACTUAL_SPEED",
+                "_KilometerPerHourParam": 10.0,
+                "_MotionSpeed": 1.0
+              }
+            },
+            "_FallSpeed": {
+              "_RideValue": [
+                0.0,
+                2.5,
+                0.0,
+                0.0
+              ],
+              "_AloneValue": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "_RotWeightOnLoop": {
+              "_RideValue": 3.0,
+              "_AloneValue": 5.0
+            },
+            "_TurnDegreeThreshold": {
+              "_RideValue": 120.0,
+              "_AloneValue": 120.0
+            },
+            "_LoopVariationMotionPlayCountMin": {
+              "_RideValue": 0,
+              "_AloneValue": 0
+            },
+            "_LoopVariationMotionPlayRate": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_LoopVariationMotionPatternRate": {
+              "_RideValue": [],
+              "_AloneValue": []
+            }
+          },
+          {
+            "v0": -1.0,
+            "v1": "RUN",
+            "v2": "FLY_MOVE",
+            "v3": "8baa91e1-0d46-438c-b71f-86fea7536df0",
+            "v4": true,
+            "v5": "NONE",
+            "_ScaleY": {
+              "_RideValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              }
+            },
+            "_ScaleZ": {
+              "_RideValue": {
+                "_Type": "ACTUAL_SPEED",
+                "_KilometerPerHourParam": 57.0,
+                "_MotionSpeed": 1.25
+              },
+              "_AloneValue": {
+                "_Type": "ACTUAL_SPEED",
+                "_KilometerPerHourParam": 57.0,
+                "_MotionSpeed": 1.25
+              }
+            },
+            "_FallSpeed": {
+              "_RideValue": [
+                0.0,
+                5.5,
+                0.0,
+                0.0
+              ],
+              "_AloneValue": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "_RotWeightOnLoop": {
+              "_RideValue": 1.600000023841858,
+              "_AloneValue": 5.0
+            },
+            "_TurnDegreeThreshold": {
+              "_RideValue": 120.0,
+              "_AloneValue": 120.0
+            },
+            "_LoopVariationMotionPlayCountMin": {
+              "_RideValue": 3,
+              "_AloneValue": 3
+            },
+            "_LoopVariationMotionPlayRate": {
+              "_RideValue": 0.5,
+              "_AloneValue": 0.5
+            },
+            "_LoopVariationMotionPatternRate": {
+              "_RideValue": [
+                0.5,
+                0.5
+              ],
+              "_AloneValue": [
+                0.5,
+                0.5
+              ]
+            },
+            "_FlyContinueHeightOffset": {
+              "_RideValue": 2.5,
+              "_AloneValue": 2.5
+            },
+            "_FlyContinueEaseTime": {
+              "_RideValue": 0.20000000298023224,
+              "_AloneValue": 0.20000000298023224
+            },
+            "_FlyContinueTime": {
+              "_RideValue": 1.0,
+              "_AloneValue": -1.0
+            },
+            "_SpeedScale": {
+              "_RideValue": {
+                "_SpeedScales": []
+              },
+              "_AloneValue": {
+                "_SpeedScales": [
+                  {
+                    "_SpeedLv": "TOP_SPEED",
+                    "_Scale": 1.5
+                  }
+                ]
+              }
+            },
+            "_TransRotateXRange": {
+              "_RideValue": {
+                "start": -40.0,
+                "end": 105.0
+              },
+              "_AloneValue": {
+                "start": -60.0,
+                "end": 180.0
+              }
+            },
+            "_CogRotateHeight": {
+              "_RideValue": 5.0,
+              "_AloneValue": 5.0
+            },
+            "_MoveContinueVec": {
+              "_RideValue": -1.0,
+              "_AloneValue": -1.0
+            },
+            "_FallStartTime": {
+              "_RideValue": 2.9000000953674316,
+              "_AloneValue": -1.0
+            },
+            "_FallInterpolationTime": {
+              "_RideValue": 1.0,
+              "_AloneValue": 0.0
+            },
+            "_DropSpeed": {
+              "_RideValue": [
+                0.0,
+                60.0,
+                0.0,
+                0.0
+              ],
+              "_AloneValue": [
+                0.0,
+                60.0,
+                0.0,
+                0.0
+              ]
+            },
+            "_DropSpeedInterpolationTime": {
+              "_RideValue": 5.0,
+              "_AloneValue": 5.0
+            },
+            "_DropStickThreshold": {
+              "_RideValue": -0.800000011920929,
+              "_AloneValue": -1.0
+            },
+            "_DropAccelerationSpeed": {
+              "_RideValue": 45.0,
+              "_AloneValue": 0.0
+            },
+            "_DropAfterAccelerationSpeed": {
+              "_RideValue": 7.0,
+              "_AloneValue": 0.0
+            }
+          },
+          {
+            "v0": -1.0,
+            "v1": "RUN",
+            "v2": "FLY_MOVE",
+            "v3": "8baa91e1-0d46-438c-b71f-86fea7536df0",
+            "v4": true,
+            "v5": "NONE",
+            "_ScaleY": {
+              "_RideValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              }
+            },
+            "_ScaleZ": {
+              "_RideValue": {
+                "_Type": "ACTUAL_SPEED",
+                "_KilometerPerHourParam": 60.0,
+                "_MotionSpeed": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "ACTUAL_SPEED",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              }
+            },
+            "_FallSpeed": {
+              "_RideValue": [
+                0.0,
+                5.5,
+                0.0,
+                0.0
+              ],
+              "_AloneValue": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "_RotWeightOnLoop": {
+              "_RideValue": 2.0,
+              "_AloneValue": 0.0
+            },
+            "_TurnDegreeThreshold": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_LoopVariationMotionPlayCountMin": {
+              "_RideValue": 0,
+              "_AloneValue": 0
+            },
+            "_LoopVariationMotionPlayRate": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_LoopVariationMotionPatternRate": {
+              "_RideValue": [],
+              "_AloneValue": []
+            },
+            "_FlyContinueHeightOffset": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_FlyContinueEaseTime": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_FlyContinueTime": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_SpeedScale": {
+              "_RideValue": {
+                "_SpeedScales": []
+              },
+              "_AloneValue": {
+                "_SpeedScales": []
+              }
+            },
+            "_TransRotateXRange": {
+              "_RideValue": {
+                "start": -40.0,
+                "end": 105.0
+              },
+              "_AloneValue": {
+                "start": 0.0,
+                "end": 0.0
+              }
+            },
+            "_CogRotateHeight": {
+              "_RideValue": 10.0,
+              "_AloneValue": 0.0
+            },
+            "_MoveContinueVec": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_FallStartTime": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_FallInterpolationTime": {
+              "_RideValue": 1.0,
+              "_AloneValue": 0.0
+            },
+            "_DropSpeed": {
+              "_RideValue": [
+                0.0,
+                60.0,
+                0.0,
+                0.0
+              ],
+              "_AloneValue": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "_DropSpeedInterpolationTime": {
+              "_RideValue": 5.0,
+              "_AloneValue": 0.0
+            },
+            "_DropStickThreshold": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_DropAccelerationSpeed": {
+              "_RideValue": 30.0,
+              "_AloneValue": 0.0
+            },
+            "_DropAfterAccelerationSpeed": {
+              "_RideValue": 8.0,
+              "_AloneValue": 0.0
+            },
+            "_DiveDict": 0.8500000238418579,
+            "_FlyMoveFallRsetContinuationTime": 1.100000023841858
+          },
+          {
+            "v0": -1.0,
+            "v1": "DASH",
+            "v2": "FLY_MOVE",
+            "v3": "8baa91e1-0d46-438c-b71f-86fea7536df0",
+            "v4": true,
+            "v5": "NONE",
+            "_ScaleY": {
+              "_RideValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              }
+            },
+            "_ScaleZ": {
+              "_RideValue": {
+                "_Type": "ACTUAL_SPEED",
+                "_KilometerPerHourParam": 140.0,
+                "_MotionSpeed": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "ACTUAL_SPEED",
+                "_KilometerPerHourParam": 140.0,
+                "_MotionSpeed": 1.0
+              }
+            },
+            "_FallSpeed": {
+              "_RideValue": [
+                0.0,
+                5.5,
+                0.0,
+                0.0
+              ],
+              "_AloneValue": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "_RotWeightOnLoop": {
+              "_RideValue": 1.600000023841858,
+              "_AloneValue": 5.0
+            },
+            "_TurnDegreeThreshold": {
+              "_RideValue": 120.0,
+              "_AloneValue": 120.0
+            },
+            "_LoopVariationMotionPlayCountMin": {
+              "_RideValue": 0,
+              "_AloneValue": 0
+            },
+            "_LoopVariationMotionPlayRate": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_LoopVariationMotionPatternRate": {
+              "_RideValue": [],
+              "_AloneValue": []
+            },
+            "_FlyContinueHeightOffset": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_FlyContinueEaseTime": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_FlyContinueTime": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_SpeedScale": {
+              "_RideValue": {
+                "_SpeedScales": []
+              },
+              "_AloneValue": {
+                "_SpeedScales": [
+                  {
+                    "_SpeedLv": "TOP_SPEED",
+                    "_Scale": 5.0
+                  }
+                ]
+              }
+            },
+            "_TransRotateXRange": {
+              "_RideValue": {
+                "start": 0.0,
+                "end": 0.0
+              },
+              "_AloneValue": {
+                "start": -120.0,
+                "end": 250.0
+              }
+            },
+            "_CogRotateHeight": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_MoveContinueVec": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_FallStartTime": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_FallInterpolationTime": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_DropSpeed": {
+              "_RideValue": [
+                0.0,
+                13.0,
+                0.0,
+                0.0
+              ],
+              "_AloneValue": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "_DropSpeedInterpolationTime": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_DropStickThreshold": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_DropAccelerationSpeed": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_DropAfterAccelerationSpeed": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_TransRate": {
+              "_RideValue": 1.0,
+              "_AloneValue": 1.0
+            }
+          },
+          {
+            "v0": -1.0,
+            "v1": "FALL",
+            "v2": "FLY_FALL",
+            "v3": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
+            "v4": false,
+            "v5": "NONE",
+            "_FlyInterval": {
+              "_RideValue": 0.44999998807907104,
+              "_AloneValue": 0.44999998807907104
+            }
+          },
+          {
+            "v0": -1.0,
+            "v1": "FALL",
+            "v2": "FLY_FALL",
+            "v3": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
+            "v4": false,
+            "v5": "NONE"
+          },
+          {
+            "v0": -1.0,
+            "v1": "BLESS_CHARGE",
+            "v2": "FLY_BLESS_CHARGE",
+            "v3": "454fb7a2-7ee9-4986-b489-af6c32176a97",
+            "v4": false,
+            "v5": "NONE",
+            "_ScaleY": {
+              "_RideValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              }
+            },
+            "_ScaleZ": {
+              "_RideValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              }
+            },
+            "_FallSpeed": {
+              "_RideValue": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "_AloneValue": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "_RotWeightOnLoop": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_TurnDegreeThreshold": {
+              "_RideValue": -1.0,
+              "_AloneValue": -1.0
+            },
+            "_LoopVariationMotionPlayCountMin": {
+              "_RideValue": 0,
+              "_AloneValue": 0
+            },
+            "_LoopVariationMotionPlayRate": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_LoopVariationMotionPatternRate": {
+              "_RideValue": [],
+              "_AloneValue": []
+            },
+            "_FlyUpSpeed": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_FlyDownSpeed": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_FlyUpAcceleration": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_FlyUpLimit": 0.0,
+            "_StartScaleY": {
+              "_RideValue": {
+                "_Type": "MOTION_SCALE",
+                "_Distance": 0.0,
+                "_MotionScale": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "MOTION_SCALE",
+                "_Distance": 0.0,
+                "_MotionScale": 1.0
+              }
+            },
+            "_BlessUpdater": {
+              "_ShootJointName": "Head_00\u0000",
+              "_EffectGroupName": "A01_Fire\u0000",
+              "_RotWeightOnStart": {
+                "_RideValue": 30.0,
+                "_AloneValue": 30.0
+              },
+              "_RotWeightOnLoop": {
+                "_RideValue": 5.0,
+                "_AloneValue": 5.0
+              },
+              "_TurnCompletedDegree": {
+                "_RideValue": 5.0,
+                "_AloneValue": 5.0
+              },
+              "_ChargeMotionSpeed": {
+                "_RideValue": 1.0,
+                "_AloneValue": 1.0
+              },
+              "_ShellID": {
+                "_RideValue": 0,
+                "_AloneValue": 0
+              },
+              "_EffectScale": [
+                3.4028234663852886e+38,
+                3.4028234663852886e+38,
+                3.4028234663852886e+38,
+                0.0
+              ],
+              "_ChargeEffectJoint": "breath\u0000"
+            },
+            "_FallSpeedRate": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            }
+          },
+          {
+            "v0": -1.0,
+            "v1": "NONE",
+            "v2": "FLY_MOVE",
+            "v3": "8baa91e1-0d46-438c-b71f-86fea7536df0",
+            "v4": false,
+            "v5": "MOVE"
+          }
+        ],
+        "_BranchedParamsList": [
+          {
+            "_Params": []
+          },
+          {
+            "_Params": []
+          },
+          {
+            "_Params": []
+          },
+          {
+            "_Params": []
+          },
+          {
+            "_Params": []
+          },
+          {
+            "_Params": [
+              {
+                "_ActionClass": {
+                  "v0": -1.0,
+                  "v1": "DASH",
+                  "v2": "DASH",
+                  "v3": "8baa91e1-0d46-438c-b71f-86fea7536df0",
+                  "v4": false,
+                  "v5": "NONE",
+                  "_ScaleY": {
+                    "_RideValue": {
+                      "_Type": "MOT_SPEED_RATE",
+                      "_KilometerPerHourParam": 0.0,
+                      "_MotionSpeed": 1.0
+                    },
+                    "_AloneValue": {
+                      "_Type": "MOT_SPEED_RATE",
+                      "_KilometerPerHourParam": 0.0,
+                      "_MotionSpeed": 1.0
+                    }
+                  },
+                  "_ScaleZ": {
+                    "_RideValue": {
+                      "_Type": "ACTUAL_SPEED",
+                      "_KilometerPerHourParam": 140.0,
+                      "_MotionSpeed": 1.0
+                    },
+                    "_AloneValue": {
+                      "_Type": "ACTUAL_SPEED",
+                      "_KilometerPerHourParam": 140.0,
+                      "_MotionSpeed": 1.0
+                    }
+                  },
+                  "_FallSpeed": {
+                    "_RideValue": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "_AloneValue": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "_RotWeightOnLoop": {
+                    "_RideValue": 0.0,
+                    "_AloneValue": 0.0
+                  },
+                  "_TurnDegreeThreshold": {
+                    "_RideValue": 0.0,
+                    "_AloneValue": 0.0
+                  },
+                  "_LoopVariationMotionPlayCountMin": {
+                    "_RideValue": 0,
+                    "_AloneValue": 0
+                  },
+                  "_LoopVariationMotionPlayRate": {
+                    "_RideValue": 0.0,
+                    "_AloneValue": 0.0
+                  },
+                  "_LoopVariationMotionPatternRate": {
+                    "_RideValue": [],
+                    "_AloneValue": []
+                  },
+                  "_FlyContinueHeightOffset": {
+                    "_RideValue": 0.0,
+                    "_AloneValue": 0.0
+                  },
+                  "_FlyContinueEaseTime": {
+                    "_RideValue": 0.0,
+                    "_AloneValue": 0.0
+                  },
+                  "_FlyContinueTime": {
+                    "_RideValue": 0.0,
+                    "_AloneValue": 0.0
+                  },
+                  "_SpeedScale": {
+                    "_RideValue": {
+                      "_SpeedScales": []
+                    },
+                    "_AloneValue": {
+                      "_SpeedScales": []
+                    }
+                  },
+                  "_TransRotateXRange": {
+                    "_RideValue": {
+                      "start": 0.0,
+                      "end": 0.0
+                    },
+                    "_AloneValue": {
+                      "start": 0.0,
+                      "end": 0.0
+                    }
+                  },
+                  "_CogRotateHeight": {
+                    "_RideValue": 0.0,
+                    "_AloneValue": 0.0
+                  },
+                  "_MoveContinueVec": {
+                    "_RideValue": 0.0,
+                    "_AloneValue": 0.0
+                  },
+                  "_FallStartTime": {
+                    "_RideValue": 0.0,
+                    "_AloneValue": 0.0
+                  },
+                  "_FallInterpolationTime": {
+                    "_RideValue": 0.0,
+                    "_AloneValue": 0.0
+                  },
+                  "_DropSpeed": {
+                    "_RideValue": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "_AloneValue": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "_DropSpeedInterpolationTime": {
+                    "_RideValue": 0.0,
+                    "_AloneValue": 0.0
+                  },
+                  "_DropStickThreshold": {
+                    "_RideValue": 0.0,
+                    "_AloneValue": 0.0
+                  },
+                  "_DropAccelerationSpeed": {
+                    "_RideValue": 0.0,
+                    "_AloneValue": 0.0
+                  },
+                  "_DropAfterAccelerationSpeed": {
+                    "_RideValue": 0.0,
+                    "_AloneValue": 0.0
+                  },
+                  "_TransRate": {
+                    "_RideValue": 0.0,
+                    "_AloneValue": 0.0
+                  }
+                },
+                "_Guid": "b907e3c2-97de-042e-1cd8-837fe06f7655"
+              }
+            ]
+          },
+          {
+            "_Params": []
+          },
+          {
+            "_Params": []
+          },
+          {
+            "_Params": []
+          },
+          {
+            "_Params": []
+          }
+        ],
+        "_ActionInfoList": [
+          {
+            "_Guid": "0a6f8298-eda1-0203-0f87-220a02c9f03c",
+            "_ActionGuid": "c4cfc200-ca4c-47b5-8c12-d1d61733b104",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "ae589248-4e43-08da-1844-4462b411aaa7",
+            "_ActionGuid": "038ab87c-b5bf-4fb2-8e33-516f49292a0b",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "93001376-5174-00ea-101d-475ee582ec03",
+            "_ActionGuid": "1bd6ca90-f7ef-4b32-be8c-580589a8cdba",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "8d70f8d8-f6f7-0245-3828-7caa1c8742f1",
+            "_ActionGuid": "67dfe838-7cb4-4bba-830c-a8a5cf03d4a7",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "4c2d2dc8-321b-09a3-2be8-089559f91dab",
+            "_ActionGuid": "3848be86-460a-451c-8d84-a47bfd7132c7",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "2baa18be-a35f-05a6-0c1c-487d4b282c09",
+            "_ActionGuid": "e47900d9-c759-4d80-9a44-ad8dd8a74bf7",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "2dd36baf-9770-08b0-0e77-217efc95b6a5",
+            "_ActionGuid": "542e9040-fa3c-4ff7-9012-0b33cfd9cb0b",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "3eefafe7-eacc-0295-250e-5182c694a1b9",
+            "_ActionGuid": "0d716772-32b1-48c0-973c-0c07a70a0984",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "305afe16-8644-08e5-35c7-34e29df73479",
+            "_ActionGuid": "dd131d0f-2e0f-475a-9467-49acf5f5726b",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "272b2e4f-b577-043d-10d7-baf7428bf702",
+            "_ActionGuid": "cf008032-f7be-41f5-ad67-cfc91deb7389",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "b31f6e9c-dbcf-00f1-13c0-4727bca2b2ad",
+            "_ActionGuid": "456eb8d1-9a79-46ce-ad1e-c11f0e5b44cc",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          }
+        ],
+        "_ActionIDHolder": {
+          "_ActionID": {
+            "extern_path": "GameDesign/Otomon/CommonData/ActionData/WorldOtomonActionID_Fly.user"
+          },
+          "_ExportGuid": "6beda2dc-6daf-4726-ae83-cad7f8c6b70e"
+        },
+        "_IsUseBranchedParam": false,
+        "_BaseActionParam": {}
+      }
+    ]
+  }
+}

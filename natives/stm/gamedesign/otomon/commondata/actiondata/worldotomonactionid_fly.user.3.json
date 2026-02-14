@@ -1,0 +1,119 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "ace.user_data.ActionID"
+    ],
+    "rsz": [
+      {
+        "_ActionIDArray": {
+          "_DataArray": [
+            {
+              "_Class": "cNone\u0000",
+              "_InstanceGuid": "c4cfc200-ca4c-47b5-8c12-d1d61733b104",
+              "_OverrideOwnerClass": false,
+              "_BaseActionGuid": "00000000-0000-0000-0000-000000000000",
+              "_UpperGuid": "00000000-0000-0000-0000-000000000000",
+              "_LowerGuid": "038ab87c-b5bf-4fb2-8e33-516f49292a0b"
+            },
+            {
+              "_Class": "cFlyIdle\u0000",
+              "_InstanceGuid": "038ab87c-b5bf-4fb2-8e33-516f49292a0b",
+              "_OverrideOwnerClass": false,
+              "_BaseActionGuid": "00000000-0000-0000-0000-000000000000",
+              "_UpperGuid": "c4cfc200-ca4c-47b5-8c12-d1d61733b104",
+              "_LowerGuid": "1bd6ca90-f7ef-4b32-be8c-580589a8cdba"
+            },
+            {
+              "_Class": "cFlyIdleNoAscent\u0000",
+              "_InstanceGuid": "1bd6ca90-f7ef-4b32-be8c-580589a8cdba",
+              "_OverrideOwnerClass": false,
+              "_BaseActionGuid": "00000000-0000-0000-0000-000000000000",
+              "_UpperGuid": "038ab87c-b5bf-4fb2-8e33-516f49292a0b",
+              "_LowerGuid": "67dfe838-7cb4-4bba-830c-a8a5cf03d4a7"
+            },
+            {
+              "_Class": "cFlySlowMove\u0000",
+              "_InstanceGuid": "67dfe838-7cb4-4bba-830c-a8a5cf03d4a7",
+              "_OverrideOwnerClass": false,
+              "_BaseActionGuid": "00000000-0000-0000-0000-000000000000",
+              "_UpperGuid": "1bd6ca90-f7ef-4b32-be8c-580589a8cdba",
+              "_LowerGuid": "3848be86-460a-451c-8d84-a47bfd7132c7"
+            },
+            {
+              "_Class": "cFlyMove\u0000",
+              "_InstanceGuid": "3848be86-460a-451c-8d84-a47bfd7132c7",
+              "_OverrideOwnerClass": false,
+              "_BaseActionGuid": "00000000-0000-0000-0000-000000000000",
+              "_UpperGuid": "67dfe838-7cb4-4bba-830c-a8a5cf03d4a7",
+              "_LowerGuid": "e47900d9-c759-4d80-9a44-ad8dd8a74bf7"
+            },
+            {
+              "_Class": "cFlyDiveMove\u0000",
+              "_InstanceGuid": "e47900d9-c759-4d80-9a44-ad8dd8a74bf7",
+              "_OverrideOwnerClass": false,
+              "_BaseActionGuid": "00000000-0000-0000-0000-000000000000",
+              "_UpperGuid": "3848be86-460a-451c-8d84-a47bfd7132c7",
+              "_LowerGuid": "542e9040-fa3c-4ff7-9012-0b33cfd9cb0b"
+            },
+            {
+              "_Class": "cTopSpeedFlyMove\u0000",
+              "_InstanceGuid": "542e9040-fa3c-4ff7-9012-0b33cfd9cb0b",
+              "_OverrideOwnerClass": false,
+              "_BaseActionGuid": "00000000-0000-0000-0000-000000000000",
+              "_UpperGuid": "e47900d9-c759-4d80-9a44-ad8dd8a74bf7",
+              "_LowerGuid": "0d716772-32b1-48c0-973c-0c07a70a0984"
+            },
+            {
+              "_Class": "cFlyIdleFall\u0000",
+              "_InstanceGuid": "0d716772-32b1-48c0-973c-0c07a70a0984",
+              "_OverrideOwnerClass": false,
+              "_BaseActionGuid": "00000000-0000-0000-0000-000000000000",
+              "_UpperGuid": "542e9040-fa3c-4ff7-9012-0b33cfd9cb0b",
+              "_LowerGuid": "dd131d0f-2e0f-475a-9467-49acf5f5726b"
+            },
+            {
+              "_Class": "cFlyMoveFall\u0000",
+              "_InstanceGuid": "dd131d0f-2e0f-475a-9467-49acf5f5726b",
+              "_OverrideOwnerClass": false,
+              "_BaseActionGuid": "00000000-0000-0000-0000-000000000000",
+              "_UpperGuid": "0d716772-32b1-48c0-973c-0c07a70a0984",
+              "_LowerGuid": "cf008032-f7be-41f5-ad67-cfc91deb7389"
+            },
+            {
+              "_Class": "cFlyBless\u0000",
+              "_InstanceGuid": "cf008032-f7be-41f5-ad67-cfc91deb7389",
+              "_OverrideOwnerClass": false,
+              "_BaseActionGuid": "00000000-0000-0000-0000-000000000000",
+              "_UpperGuid": "dd131d0f-2e0f-475a-9467-49acf5f5726b",
+              "_LowerGuid": "456eb8d1-9a79-46ce-ad1e-c11f0e5b44cc"
+            },
+            {
+              "_Class": "cInitFlyMove\u0000",
+              "_InstanceGuid": "456eb8d1-9a79-46ce-ad1e-c11f0e5b44cc",
+              "_OverrideOwnerClass": false,
+              "_BaseActionGuid": "00000000-0000-0000-0000-000000000000",
+              "_UpperGuid": "cf008032-f7be-41f5-ad67-cfc91deb7389",
+              "_LowerGuid": "00000000-0000-0000-0000-000000000000"
+            }
+          ]
+        },
+        "_ExportSettingArray": {
+          "_DataArray": [
+            {
+              "_Guid": "6beda2dc-6daf-4726-ae83-cad7f8c6b70e",
+              "_ClassName": "WorldOtomonAction_Fly\u0000",
+              "_ActionCategory": 4
+            }
+          ]
+        },
+        "_BaseActionID": {
+          "_ActionID": {},
+          "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+        }
+      }
+    ]
+  }
+}

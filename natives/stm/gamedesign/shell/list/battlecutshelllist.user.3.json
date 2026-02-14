@@ -1,0 +1,44 @@
+{
+  "resource_names": [
+    "GameDesign/Shell/_Prefab/BattleCutShellBase.pfb"
+  ],
+  "children": [
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Shell/Data/Battle/BattleCutShellMainParam.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "ace.user_data.ShellList"
+    ],
+    "rsz": [
+      {
+        "_DataList": [
+          {
+            "_ShellPackage": {
+              "_ShellPoolMin": 1,
+              "_ShellPoolMax": 10,
+              "_AttackCollisionID": 0,
+              "_ShellPrefab": {
+                "v0": {
+                  "data": [
+                    1
+                  ]
+                },
+                "v1": "GameDesign/Shell/_Prefab/BattleCutShellBase.pfb\u0000"
+              },
+              "_MainParam": {
+                "extern_path": "GameDesign/Shell/Data/Battle/BattleCutShellMainParam.user"
+              },
+              "_EffectParam": {},
+              "_ShellNameHash": 0
+            },
+            "_FixedID": 0
+          }
+        ]
+      }
+    ]
+  }
+}

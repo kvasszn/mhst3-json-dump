@@ -1,0 +1,66 @@
+{
+  "resource_names": [
+    "Art/Effect/10_char/pl000_efd/pl000_fi/base_PL_000_Ref.pfb"
+  ],
+  "children": [
+    {
+      "hash": 3691503596,
+      "name": "GameDesign/NPC/CommonData/Data/NpcSetSwitchJudgeData.user"
+    },
+    {
+      "hash": 853283151,
+      "name": "GameDesign/NPC/CommonData/Data/WorldNpcAICommonParam.user"
+    },
+    {
+      "hash": 582524931,
+      "name": "GameDesign/NPC/CommonData/Data/NpcIkJointBasicParam.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.NpcManagerSetting"
+    ],
+    "rsz": [
+      {
+        "_SetJudgeData": {
+          "extern_path": "GameDesign/NPC/CommonData/Data/NpcSetSwitchJudgeData.user"
+        },
+        "_WorldNpcAICommonParam": {
+          "extern_path": "GameDesign/NPC/CommonData/Data/WorldNpcAICommonParam.user"
+        },
+        "_IkJointBasicParam": {
+          "extern_path": "GameDesign/NPC/CommonData/Data/NpcIkJointBasicParam.user"
+        },
+        "_VillageRefTreePrefab": {
+          "v0": {
+            "data": [
+              1
+            ]
+          },
+          "v1": "Art/Effect/10_char/pl000_efd/pl000_fi/base_PL_000_Ref.pfb\u0000"
+        },
+        "_FieldRefTreeNpcList": [
+          "NPC101_10_006_000",
+          "NPC102_10_005_000",
+          "NPC102_10_007_000",
+          "NPC102_20_001_000",
+          "NPC301_10_011_000",
+          "NULL_BIT_ENUM_OR_COULD_NOT_FIND[-2113888384]",
+          "NULL_BIT_ENUM_OR_COULD_NOT_FIND[1868872704]",
+          "NULL_BIT_ENUM_OR_COULD_NOT_FIND[2132314624]",
+          "NULL_BIT_ENUM_OR_COULD_NOT_FIND[-1003192448]",
+          "NULL_BIT_ENUM_OR_COULD_NOT_FIND[-986956480]",
+          "NPC101_10_004_000",
+          "NULL_BIT_ENUM_OR_COULD_NOT_FIND[1886105600]",
+          "NULL_BIT_ENUM_OR_COULD_NOT_FIND[-913064192]",
+          "NULL_BIT_ENUM_OR_COULD_NOT_FIND[929651584]",
+          "NPC301_10_010_000",
+          "NPC101_20_002_000",
+          "NULL_BIT_ENUM_OR_COULD_NOT_FIND[-509911872]",
+          "NULL_BIT_ENUM_OR_COULD_NOT_FIND[398338592]"
+        ]
+      }
+    ]
+  }
+}

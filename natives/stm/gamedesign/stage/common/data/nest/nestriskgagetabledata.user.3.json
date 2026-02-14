@@ -1,0 +1,166 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.NestRiskGageTableData"
+    ],
+    "rsz": [
+      {
+        "_NormalTable": {
+          "_P1Table": {
+            "_RiskBoundary": 0,
+            "_RiskGageUpRange": [
+              15,
+              20
+            ],
+            "_EggCantNextGetRate": 0,
+            "_EmAppearRate": 10
+          },
+          "_P2Table": {
+            "_RiskBoundary": 25,
+            "_RiskGageUpRange": [
+              15,
+              20
+            ],
+            "_EggCantNextGetRate": 0,
+            "_EmAppearRate": 20
+          },
+          "_P3Table": {
+            "_RiskBoundary": 50,
+            "_RiskGageUpRange": [
+              15,
+              20
+            ],
+            "_EggCantNextGetRate": 5,
+            "_EmAppearRate": 30
+          },
+          "_P4Table": {
+            "_RiskBoundary": 75,
+            "_RiskGageUpRange": [
+              15,
+              20
+            ],
+            "_EggCantNextGetRate": 10,
+            "_EmAppearRate": 50
+          }
+        },
+        "_RareTable": {
+          "_P1Table": {
+            "_RiskBoundary": 0,
+            "_RiskGageUpRange": [
+              15,
+              30
+            ],
+            "_EggCantNextGetRate": 0,
+            "_EmAppearRate": 20
+          },
+          "_P2Table": {
+            "_RiskBoundary": 25,
+            "_RiskGageUpRange": [
+              15,
+              30
+            ],
+            "_EggCantNextGetRate": 5,
+            "_EmAppearRate": 40
+          },
+          "_P3Table": {
+            "_RiskBoundary": 45,
+            "_RiskGageUpRange": [
+              10,
+              30
+            ],
+            "_EggCantNextGetRate": 10,
+            "_EmAppearRate": 60
+          },
+          "_P4Table": {
+            "_RiskBoundary": 60,
+            "_RiskGageUpRange": [
+              10,
+              30
+            ],
+            "_EggCantNextGetRate": 15,
+            "_EmAppearRate": 80
+          }
+        },
+        "_SuperRareTable": {
+          "_P1Table": {
+            "_RiskBoundary": 0,
+            "_RiskGageUpRange": [
+              20,
+              40
+            ],
+            "_EggCantNextGetRate": 0,
+            "_EmAppearRate": 50
+          },
+          "_P2Table": {
+            "_RiskBoundary": 30,
+            "_RiskGageUpRange": [
+              20,
+              40
+            ],
+            "_EggCantNextGetRate": 10,
+            "_EmAppearRate": 60
+          },
+          "_P3Table": {
+            "_RiskBoundary": 50,
+            "_RiskGageUpRange": [
+              10,
+              40
+            ],
+            "_EggCantNextGetRate": 15,
+            "_EmAppearRate": 70
+          },
+          "_P4Table": {
+            "_RiskBoundary": 60,
+            "_RiskGageUpRange": [
+              10,
+              50
+            ],
+            "_EggCantNextGetRate": 20,
+            "_EmAppearRate": 90
+          }
+        },
+        "_EggFesTable": {
+          "_P1Table": {
+            "_RiskBoundary": 0,
+            "_RiskGageUpRange": [
+              0,
+              5
+            ],
+            "_EggCantNextGetRate": 0,
+            "_EmAppearRate": 0
+          },
+          "_P2Table": {
+            "_RiskBoundary": 30,
+            "_RiskGageUpRange": [
+              0,
+              5
+            ],
+            "_EggCantNextGetRate": 0,
+            "_EmAppearRate": 0
+          },
+          "_P3Table": {
+            "_RiskBoundary": 60,
+            "_RiskGageUpRange": [
+              0,
+              5
+            ],
+            "_EggCantNextGetRate": 0,
+            "_EmAppearRate": 5
+          },
+          "_P4Table": {
+            "_RiskBoundary": 90,
+            "_RiskGageUpRange": [
+              0,
+              5
+            ],
+            "_EggCantNextGetRate": 0,
+            "_EmAppearRate": 10
+          }
+        }
+      }
+    ]
+  }
+}

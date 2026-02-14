@@ -1,0 +1,224 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "ace.btable.user_data.BTableOrderList"
+    ],
+    "rsz": [
+      {
+        "_OperatorFactories": [],
+        "_CommandFactories": [
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cActorHp\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cFloatValueArg\u0000",
+            "_ArgumentSettingType": "ace.btable.VariableArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cActorHpnext\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cFloatValueArg\u0000",
+            "_ArgumentSettingType": "ace.btable.VariableArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cBt_ChackDecreasedMorphHp\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cFloatValueArg\u0000",
+            "_ArgumentSettingType": "ace.btable.VariableArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cBt_ChackPartyHpRate\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cFloatValueArg\u0000",
+            "_ArgumentSettingType": "ace.btable.VariableArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cCheckActorStamina\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cFloatValueArg\u0000",
+            "_ArgumentSettingType": "ace.btable.VariableArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cCheckBttleStepStatus\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cCheckBattleStepStatusArg\u0000",
+            "_ArgumentSettingType": "ace.btable.VariableArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cCheckProgressTurn\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cCheckProgressTurnArg\u0000",
+            "_ArgumentSettingType": "ace.btable.VariableArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cCheckMorphProgressTurn\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cCheckProgressTurnArg\u0000",
+            "_ArgumentSettingType": "ace.btable.VariableArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cCheckTotalTurnMultiple\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cCheckTotalTurnMultipleArg\u0000",
+            "_ArgumentSettingType": "ace.btable.VariableArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cSetSkillID\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cSetSkillIDArg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil.cSelectSkillIDArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cSetSkillID_Counter\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cSetSkillIDArg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil.cSelectSkillIDArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cSetAntiDamageAction\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cSetSkillIDArg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil.cSelectSkillIDArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cSetDamageReaction\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cSetDamageReactionArg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil.cSelectSkillIDArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cCheckDamageEffectInfo\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cCheckDamageEffectInfoArg\u0000",
+            "_ArgumentSettingType": "ace.btable.VariableArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cCheckDamageResultEffect\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cCheckDamageResultEffectArg\u0000",
+            "_ArgumentSettingType": "ace.btable.VariableArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cCheckMorphStatus\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cCheckMorphStatusArg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil.cSelectSkillIDArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cCheckPLAllianceStatusInfo\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cCheckPLAllianceStatusInfoArg\u0000",
+            "_ArgumentSettingType": "ace.btable.VariableArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cCheckPLAllianceBuffCount\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cFloatValueArg\u0000",
+            "_ArgumentSettingType": "ace.btable.VariableArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cCheckBreakPartsInfo\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cCheckBreakPartsInfoArg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil.cSelectSkillIDArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cCheckBreakPartsInfo_Steady\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cCheckBreakPartsInfoArg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil.cSelectSkillIDArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cCheckDamagePartsInfo\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cCheckDamagePartsInfoArg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil.cSelectSkillIDArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cSetChargeSkillID\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cSetChargeSkillIDArg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil.cSelectSkillIDArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cSetSkillID_Child\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cSetSkillID_ChildArg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil.cSelectSkillIDArgSetting_Child\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cResetProgressTurn\u0000",
+            "_ArgumentType": "ace.btable.cCommandArgumentNone\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cCheckMorphTimes\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cFloatValueArg\u0000",
+            "_ArgumentSettingType": "ace.btable.VariableArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cCheckBossBattleSuccessTimes\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cFloatValueArg\u0000",
+            "_ArgumentSettingType": "ace.btable.VariableArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cCheckReceivedDamageCount\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cFloatValueArg\u0000",
+            "_ArgumentSettingType": "ace.btable.VariableArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cCheckUsedSkillCount_InMorph\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cCheckUsedSkillCount_InMorphArg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil.cSelectSkillIDArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cResetUsedSkillCount_InMorph\u0000",
+            "_ArgumentType": "ace.btable.cCommandArgumentNone\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cStopProgressTurn\u0000",
+            "_ArgumentType": "ace.btable.cCommandArgumentNone\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cCheckCharaDead\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cCheckCharaDeadArg\u0000",
+            "_ArgumentSettingType": "ace.btable.VariableArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cCheckHealHpTimes\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cFloatValueArg\u0000",
+            "_ArgumentSettingType": "ace.btable.VariableArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cSetSkillID_Em3077\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cSetSkillID_Em3077Arg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil.cSelectSkillIDArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cSetSkillID_Continuous\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cSetSkillIDArg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil.cSelectSkillIDArgSetting\u0000"
+          }
+        ],
+        "_OperatorHashList": [],
+        "_CommandHashList": [
+          7748684201005650480,
+          14050206458017275385,
+          9161978820892107383,
+          17642435849473909573,
+          2367421315396456365,
+          15744174655346669706,
+          18102953576439037638,
+          1242848815196633815,
+          14372542566759922113,
+          8718590499035196621,
+          2139777410036064270,
+          14263809555148388656,
+          16073539500054384723,
+          320220240820316684,
+          12657657158257013529,
+          191398017322770734,
+          12800327421053533761,
+          17310356911831618107,
+          2458751515924522242,
+          9601788297313322652,
+          6186110466532041130,
+          7091678171481655991,
+          4395700065369706436,
+          13011128201779775481,
+          17018505903889060358,
+          11902141844868346667,
+          16921061581003117140,
+          15229192817492910467,
+          17755981965628577480,
+          5326516869967412146,
+          4131015717520695539,
+          7454553538365194192,
+          5447001531930281949,
+          13951797989096713083
+        ]
+      }
+    ]
+  }
+}

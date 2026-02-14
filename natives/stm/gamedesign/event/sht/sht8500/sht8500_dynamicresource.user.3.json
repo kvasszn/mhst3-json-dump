@@ -1,0 +1,197 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1324704692,
+      "name": "GameDesign/Event/sht/sht8500/sht8500_50/sht8500_50_CutData.user"
+    },
+    {
+      "hash": 1324704692,
+      "name": "GameDesign/Event/sht/sht8500/sht8500_00/sht8500_00_CutData.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.TimelineEventDynamicResourceData"
+    ],
+    "rsz": [
+      {
+        "v0": 18500,
+        "_SearchIDHash": {
+          "_Hash": 0
+        },
+        "_CategoryID": "SHT",
+        "_TimeZoneType": "DAYTIME",
+        "_EventStageItemList": [],
+        "_IngameStageItemList": [],
+        "_BattleStageItemList": [],
+        "_DiffSpaceStageItemList": [],
+        "_SubEventItemList": [
+          {
+            "_SubEventID": 50,
+            "_CutFrameData": [
+              0,
+              200,
+              350,
+              500,
+              699
+            ],
+            "_ActorItemList": [],
+            "_CameraData": {
+              "_FadeTimeStart": 0.0,
+              "_FadeTimeEnd": 0.0,
+              "_StartCameraParam": {
+                "_Pos": [
+                  539.6085205078125,
+                  197.99664306640625,
+                  -184.71755981445312,
+                  0.0
+                ],
+                "_Rot": [
+                  0.4226789176464081,
+                  0.434054970741272,
+                  -0.24208831787109375,
+                  0.7578469514846802
+                ],
+                "_Fov": 1.5707963705062866,
+                "_LookAtDistance": 0.0,
+                "_LookAtPosition": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "_EmTransformData": [],
+            "_GimmickInfoList": [],
+            "_ManualReferencePos": [],
+            "_PreloadPos": [],
+            "_FoliageReferencePos": [],
+            "_CollisionReferencePos": [],
+            "_DemoTextureList": [],
+            "_IsPictureDemo": false,
+            "_CutListData": {
+              "extern_path": "GameDesign/Event/sht/sht8500/sht8500_50/sht8500_50_CutData.user"
+            }
+          },
+          {
+            "_SubEventID": 0,
+            "_CutFrameData": [
+              100
+            ],
+            "_ActorItemList": [],
+            "_CameraData": {
+              "_FadeTimeStart": 0.0,
+              "_FadeTimeEnd": 0.0,
+              "_StartCameraParam": {
+                "_Pos": [
+                  539.6085205078125,
+                  197.99664306640625,
+                  -184.71755981445312,
+                  0.0
+                ],
+                "_Rot": [
+                  0.4226789176464081,
+                  0.434054970741272,
+                  -0.24208831787109375,
+                  0.7578469514846802
+                ],
+                "_Fov": 1.5707963705062866,
+                "_LookAtDistance": 0.0,
+                "_LookAtPosition": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "_EmTransformData": [],
+            "_GimmickInfoList": [],
+            "_ManualReferencePos": [],
+            "_PreloadPos": [],
+            "_FoliageReferencePos": [],
+            "_CollisionReferencePos": [],
+            "_DemoTextureList": [],
+            "_IsPictureDemo": false,
+            "_CutListData": {
+              "extern_path": "GameDesign/Event/sht/sht8500/sht8500_00/sht8500_00_CutData.user"
+            }
+          }
+        ],
+        "_FlowItemList": [
+          {
+            "_FlowID": 0,
+            "_SubEventIDList": [
+              0
+            ]
+          }
+        ],
+        "_MainItem": {
+          "_IsDisableStartFSM": false,
+          "_IsDisableEndFSM": false,
+          "_MainStoryFlag": "INVALID",
+          "_IsMovie": true,
+          "_IsRepeatable": false,
+          "_IsTitle": false,
+          "_IsPlayable": false,
+          "_IsBattleTransition": false,
+          "_IsSeamlessIn": false,
+          "_IsSeamlessOut": false,
+          "_IsPLFemaleMotion": false,
+          "_IsNextWalkTutorial": false,
+          "_IsNextFlyTutorial": false,
+          "_IsInitialEquip": false,
+          "_IsNotOpenGUI": false,
+          "_SkipPointFrame": [],
+          "_IsNotForCutSceneAction": true,
+          "_ActorItemList": [],
+          "_PauseTagFlags": 0,
+          "_EventStandbyData": {
+            "_IsTargetPosDisable": false,
+            "_IsTargetPosManual": false,
+            "_TargetPos": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_MotionList": "",
+            "_MotionID": -1,
+            "_EndType": "STAND",
+            "_MoveType": "WALK",
+            "_IsRotationFree": true,
+            "_IsEndPosAdjust": true,
+            "_EndPosAdjustTime": 0.0,
+            "_EndPosAdjustEaseType": "Linear",
+            "_MotionConnectBank": {},
+            "_TimeLimit": 0.0,
+            "_ArriveDist": 0.0,
+            "_StandbySkipDist": 0.0,
+            "_MotionConnectBankInEvent": {}
+          },
+          "_DeleteNpcList": [],
+          "_HideAccList": [],
+          "_InitialEquipPartner": [],
+          "_IsChangeFlowIdForFemale": false,
+          "_IsNotWaitCloseGUI": false,
+          "_IsSimpleLoadStage": false,
+          "_MovieList": [
+            {
+              "_MovieID": "sht8500_00",
+              "_IsAlwaysEnable": true
+            }
+          ],
+          "_PreOpenGUIList": [],
+          "_CloseGUIList": [],
+          "_FadeEnableSecond": 0
+        },
+        "_SubCameraMainItem": {
+          "_SubCameraInfo": []
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.MissionPartnerJoinSettingMainStory"
+    ],
+    "rsz": [
+      {
+        "_FixDataList": [
+          {
+            "_FixType": "PN101_20_002",
+            "_MainStoryTerm": {
+              "_IsCheckTerm": true,
+              "_MainStoryFlagBegin": {
+                "_Value": "CHARA_MAKE"
+              },
+              "_MainStoryFlagEnd": {
+                "_Value": "M_0A0"
+              }
+            }
+          },
+          {
+            "_FixType": "PLAYER_ONLY",
+            "_MainStoryTerm": {
+              "_IsCheckTerm": true,
+              "_MainStoryFlagBegin": {
+                "_Value": "M_0A0"
+              },
+              "_MainStoryFlagEnd": {
+                "_Value": "M_1A0_0"
+              }
+            }
+          },
+          {
+            "_FixType": "PN102_10_007",
+            "_MainStoryTerm": {
+              "_IsCheckTerm": true,
+              "_MainStoryFlagBegin": {
+                "_Value": "M_1A0_0"
+              },
+              "_MainStoryFlagEnd": {
+                "_Value": "M_1A0"
+              }
+            }
+          },
+          {
+            "_FixType": "PN102_20_001",
+            "_MainStoryTerm": {
+              "_IsCheckTerm": true,
+              "_MainStoryFlagBegin": {
+                "_Value": "M_1B0"
+              },
+              "_MainStoryFlagEnd": {
+                "_Value": "M_1C0_2"
+              }
+            }
+          }
+        ],
+        "_LeaveSetting": {
+          "_LeaveDataList_PN101_20_002": [],
+          "_LeaveDataList_PN102_10_007": [],
+          "_LeaveDataList_PN101_10_004": [],
+          "_LeaveDataList_PN102_10_005": [],
+          "_LeaveDataList_PN101_10_006": [],
+          "_LeaveDataList_PN102_20_001": []
+        }
+      }
+    ]
+  }
+}

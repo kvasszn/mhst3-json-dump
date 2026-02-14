@@ -1,0 +1,49 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2426322425,
+      "name": "GameDesign/Enemy/CommonData/AnimationLODData/WorldEnemyAnimationLodParameter.user"
+    },
+    {
+      "hash": 1704671964,
+      "name": "GameDesign/Enemy/CommonData/AnimationLODData/WorldEnemyIkCtrlLodConfigParameter.user"
+    },
+    {
+      "hash": 410753244,
+      "name": "GameDesign/Enemy/CommonData/AnimationLODData/WorldEnemyAnimationIntervalLodConfigParameter.user"
+    },
+    {
+      "hash": 3361098810,
+      "name": "GameDesign/Enemy/CommonData/AnimationLODData/WorldEnemyMotionLodConfigParameter.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.WorldCharacterAnimationLodParameter"
+    ],
+    "rsz": [
+      {
+        "_AnimationLodParam": {
+          "extern_path": "GameDesign/Enemy/CommonData/AnimationLODData/WorldEnemyAnimationLodParameter.user"
+        },
+        "_IkLegCtrlLodParam": {
+          "extern_path": "GameDesign/Enemy/CommonData/AnimationLODData/WorldEnemyIkCtrlLodConfigParameter.user"
+        },
+        "_IkMultiBoneCtrlLodParam": {},
+        "_FullBodyIkRigCtrlLodParam": {},
+        "_IkLegLodParam": {
+          "extern_path": "GameDesign/Enemy/CommonData/AnimationLODData/WorldEnemyAnimationIntervalLodConfigParameter.user"
+        },
+        "_IkMultiBoneLodParam": {},
+        "_MotionLodParam": {
+          "extern_path": "GameDesign/Enemy/CommonData/AnimationLODData/WorldEnemyMotionLodConfigParameter.user"
+        },
+        "_FacialMotionLodParam": {},
+        "_ItemMotionLodParam": {},
+        "_AddMotionFilgerLodParam": {}
+      }
+    ]
+  }
+}

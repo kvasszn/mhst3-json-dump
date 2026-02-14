@@ -1,0 +1,39 @@
+{
+  "resource_names": [
+    "System/AIMap/Attribute/AIMapAttribute_NaviSurface.aimapattr"
+  ],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "ace.user_data.NavFilterOverwriteUserData"
+    ],
+    "rsz": [
+      {
+        "_NavData": [
+          {
+            "_Filters": {
+              "_AttributeAsset": {
+                "v0": "System/AIMap/Attribute/AIMapAttribute_NaviSurface.aimapattr\u0000"
+              },
+              "_Filters": [
+                {
+                  "_Enabled": true,
+                  "_Bit": 4,
+                  "_FilterType": "Through",
+                  "_Cost": 1.0,
+                  "_NotifyAround": true,
+                  "_NotifyContainsLink": false,
+                  "_NotifyDistance": 10.0,
+                  "_TraceDestination": "Optimize"
+                }
+              ],
+              "_CostValueType": "Direct"
+            },
+            "_Type": "NAVMESH"
+          }
+        ]
+      }
+    ]
+  }
+}

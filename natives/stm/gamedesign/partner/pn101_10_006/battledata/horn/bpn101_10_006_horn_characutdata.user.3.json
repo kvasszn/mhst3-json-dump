@@ -1,0 +1,435 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/90-common/60-item/cm-pl-item-up_03_cam.user"
+    },
+    {
+      "hash": 3592686796,
+      "name": "GameDesign/Battle/BattleCutData/90-common/60-item/cm-pl-item-up_mot.user"
+    },
+    {
+      "hash": 947447025,
+      "name": "GameDesign/Battle/BattleCutData/90-common/60-item/cm-pl-item-up_eff.user"
+    },
+    {
+      "hash": 1259722117,
+      "name": "GameDesign/Battle/BattleCutData/90-common/60-item/cm-pl-item-up_snd.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/90-common/60-item/cm-pl-item-front_03_cam.user"
+    },
+    {
+      "hash": 3592686796,
+      "name": "GameDesign/Battle/BattleCutData/90-common/60-item/cm-pl-item-front_mot.user"
+    },
+    {
+      "hash": 947447025,
+      "name": "GameDesign/Battle/BattleCutData/90-common/60-item/cm-pl-item-front_eff.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/90-common/60-item/cm-pl-item-up_ride_cam.user"
+    },
+    {
+      "hash": 3592686796,
+      "name": "GameDesign/Battle/BattleCutData/90-common/60-item/cm-pl-item-up-ride_mot.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/22-PL-unpc/101/knifethrow_cam.user"
+    },
+    {
+      "hash": 3592686796,
+      "name": "GameDesign/Battle/BattleCutData/22-PL-unpc/101/knifethrow_mot.user"
+    },
+    {
+      "hash": 947447025,
+      "name": "GameDesign/Battle/BattleCutData/22-PL-unpc/101/knifethrow_eff.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/90-common/98-other/cm-stun-pl_cam.user"
+    },
+    {
+      "hash": 3592686796,
+      "name": "GameDesign/Battle/BattleCutData/90-common/98-other/cm-stun_mot.user"
+    },
+    {
+      "hash": 947447025,
+      "name": "GameDesign/Battle/BattleCutData/90-common/98-other/cm-stun_eff.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/90-common/98-other/cm-stun-wiggle-pl_cam.user"
+    },
+    {
+      "hash": 3592686796,
+      "name": "GameDesign/Battle/BattleCutData/90-common/98-other/cm-error_mot.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/22-PL-unpc/101/cm-hukkatu-op_cam.user"
+    },
+    {
+      "hash": 3592686796,
+      "name": "GameDesign/Battle/BattleCutData/22-PL-unpc/101/cm-hukkatu-op_mot.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/20-PL-common/02-down/cm-down-pl_007_cam.user"
+    },
+    {
+      "hash": 3592686796,
+      "name": "GameDesign/Battle/BattleCutData/20-PL-common/02-down/cm-down-pl_mot.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/22-PL-unpc/101/cm-dead-op_cam.user"
+    },
+    {
+      "hash": 3592686796,
+      "name": "GameDesign/Battle/BattleCutData/22-PL-unpc/101/cm-dead-op_mot.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/90-common/90-result/win/cm-result-win-fol-2pl_06_01_cam.user"
+    },
+    {
+      "hash": 3592686796,
+      "name": "GameDesign/Battle/BattleCutData/90-common/90-result/win/em-result-win-fol-1p_mot.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/90-common/90-result/lose/cm-result-lose-fol-2p_06_01_cam.user"
+    },
+    {
+      "hash": 3592686796,
+      "name": "GameDesign/Battle/BattleCutData/90-common/90-result/lose/cm-result-lose-fol-1p_mot.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.BattlePlayerCharaCutData"
+    ],
+    "rsz": [
+      {
+        "_ParamList": {
+          "_ParamList": [
+            {
+              "_EnumValue": "CHANGE_OTOMON",
+              "_IsUseUniqueCutData": false,
+              "_CutCameraData": {},
+              "_CutMotData": {},
+              "_CutEffectData": {},
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "RIDE_ON",
+              "_IsUseUniqueCutData": false,
+              "_CutCameraData": {},
+              "_CutMotData": {},
+              "_CutEffectData": {},
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "USE_ITEM_THROW_UP",
+              "_IsUseUniqueCutData": true,
+              "_CutCameraData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/90-common/60-item/cm-pl-item-up_03_cam.user"
+              },
+              "_CutMotData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/90-common/60-item/cm-pl-item-up_mot.user"
+              },
+              "_CutEffectData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/90-common/60-item/cm-pl-item-up_eff.user"
+              },
+              "_CutSoundData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/90-common/60-item/cm-pl-item-up_snd.user"
+              }
+            },
+            {
+              "_EnumValue": "USE_ITEM_THROW_SIDE",
+              "_IsUseUniqueCutData": false,
+              "_CutCameraData": {},
+              "_CutMotData": {},
+              "_CutEffectData": {},
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "USE_ITEM_THROW_FRONT",
+              "_IsUseUniqueCutData": true,
+              "_CutCameraData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/90-common/60-item/cm-pl-item-front_03_cam.user"
+              },
+              "_CutMotData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/90-common/60-item/cm-pl-item-front_mot.user"
+              },
+              "_CutEffectData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/90-common/60-item/cm-pl-item-front_eff.user"
+              },
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "USE_ITEM_EAT",
+              "_IsUseUniqueCutData": false,
+              "_CutCameraData": {},
+              "_CutMotData": {},
+              "_CutEffectData": {},
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "USE_ITEM_SET_PITFALLTRAP",
+              "_IsUseUniqueCutData": false,
+              "_CutCameraData": {},
+              "_CutMotData": {},
+              "_CutEffectData": {},
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "USE_ITEM_SET_SHOCKTRAP",
+              "_IsUseUniqueCutData": false,
+              "_CutCameraData": {},
+              "_CutMotData": {},
+              "_CutEffectData": {},
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "USE_ITEM_SET_TRANQTRAP",
+              "_IsUseUniqueCutData": false,
+              "_CutCameraData": {},
+              "_CutMotData": {},
+              "_CutEffectData": {},
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "USE_ITEM_SET_BOMB",
+              "_IsUseUniqueCutData": false,
+              "_CutCameraData": {},
+              "_CutMotData": {},
+              "_CutEffectData": {},
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "USE_WHETSTONE",
+              "_IsUseUniqueCutData": false,
+              "_CutCameraData": {},
+              "_CutMotData": {},
+              "_CutEffectData": {},
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "USE_ITEM_THROW_UP_RIDE",
+              "_IsUseUniqueCutData": true,
+              "_CutCameraData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/90-common/60-item/cm-pl-item-up_ride_cam.user"
+              },
+              "_CutMotData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/90-common/60-item/cm-pl-item-up-ride_mot.user"
+              },
+              "_CutEffectData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/90-common/60-item/cm-pl-item-up_eff.user"
+              },
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "USE_ITEM_THROW_SIDE_RIDE",
+              "_IsUseUniqueCutData": false,
+              "_CutCameraData": {},
+              "_CutMotData": {},
+              "_CutEffectData": {},
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "USE_ITEM_THROW_FRONT_RIDE",
+              "_IsUseUniqueCutData": false,
+              "_CutCameraData": {},
+              "_CutMotData": {},
+              "_CutEffectData": {},
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "USE_ITEM_EAT_RIDE",
+              "_IsUseUniqueCutData": false,
+              "_CutCameraData": {},
+              "_CutMotData": {},
+              "_CutEffectData": {},
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "USE_ITEM_PN_01",
+              "_IsUseUniqueCutData": true,
+              "_CutCameraData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/22-PL-unpc/101/knifethrow_cam.user"
+              },
+              "_CutMotData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/22-PL-unpc/101/knifethrow_mot.user"
+              },
+              "_CutEffectData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/22-PL-unpc/101/knifethrow_eff.user"
+              },
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "USE_ITEM_PN_02",
+              "_IsUseUniqueCutData": true,
+              "_CutCameraData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/22-PL-unpc/101/knifethrow_cam.user"
+              },
+              "_CutMotData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/22-PL-unpc/101/knifethrow_mot.user"
+              },
+              "_CutEffectData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/22-PL-unpc/101/knifethrow_eff.user"
+              },
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "USE_ITEM_PN_03",
+              "_IsUseUniqueCutData": true,
+              "_CutCameraData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/22-PL-unpc/101/knifethrow_cam.user"
+              },
+              "_CutMotData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/22-PL-unpc/101/knifethrow_mot.user"
+              },
+              "_CutEffectData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/22-PL-unpc/101/knifethrow_eff.user"
+              },
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "PARALYSIS_PL",
+              "_IsUseUniqueCutData": true,
+              "_CutCameraData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/90-common/98-other/cm-stun-pl_cam.user"
+              },
+              "_CutMotData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/90-common/98-other/cm-stun_mot.user"
+              },
+              "_CutEffectData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/90-common/98-other/cm-stun_eff.user"
+              },
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "NO_ACTION_PL",
+              "_IsUseUniqueCutData": true,
+              "_CutCameraData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/90-common/98-other/cm-stun-wiggle-pl_cam.user"
+              },
+              "_CutMotData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/90-common/98-other/cm-error_mot.user"
+              },
+              "_CutEffectData": {},
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "LONGRANGE_DAMAGE_PL",
+              "_IsUseUniqueCutData": false,
+              "_CutCameraData": {},
+              "_CutMotData": {},
+              "_CutEffectData": {},
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "SLEEP_PL",
+              "_IsUseUniqueCutData": false,
+              "_CutCameraData": {},
+              "_CutMotData": {},
+              "_CutEffectData": {},
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "WAKEUP_PL",
+              "_IsUseUniqueCutData": true,
+              "_CutCameraData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/22-PL-unpc/101/cm-hukkatu-op_cam.user"
+              },
+              "_CutMotData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/22-PL-unpc/101/cm-hukkatu-op_mot.user"
+              },
+              "_CutEffectData": {},
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "DOWN_PL",
+              "_IsUseUniqueCutData": true,
+              "_CutCameraData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/20-PL-common/02-down/cm-down-pl_007_cam.user"
+              },
+              "_CutMotData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/20-PL-common/02-down/cm-down-pl_mot.user"
+              },
+              "_CutEffectData": {},
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "DOWN_GETUP_PL",
+              "_IsUseUniqueCutData": true,
+              "_CutCameraData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/22-PL-unpc/101/cm-hukkatu-op_cam.user"
+              },
+              "_CutMotData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/22-PL-unpc/101/cm-hukkatu-op_mot.user"
+              },
+              "_CutEffectData": {},
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "DEATH_PL",
+              "_IsUseUniqueCutData": true,
+              "_CutCameraData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/22-PL-unpc/101/cm-dead-op_cam.user"
+              },
+              "_CutMotData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/22-PL-unpc/101/cm-dead-op_mot.user"
+              },
+              "_CutEffectData": {},
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "REVIVAL_PL",
+              "_IsUseUniqueCutData": true,
+              "_CutCameraData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/22-PL-unpc/101/cm-hukkatu-op_cam.user"
+              },
+              "_CutMotData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/22-PL-unpc/101/cm-hukkatu-op_mot.user"
+              },
+              "_CutEffectData": {},
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "WIN_FOCUS_PN",
+              "_IsUseUniqueCutData": true,
+              "_CutCameraData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/90-common/90-result/win/cm-result-win-fol-2pl_06_01_cam.user"
+              },
+              "_CutMotData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/90-common/90-result/win/em-result-win-fol-1p_mot.user"
+              },
+              "_CutEffectData": {},
+              "_CutSoundData": {}
+            },
+            {
+              "_EnumValue": "LOSE_FOCUS_PN",
+              "_IsUseUniqueCutData": true,
+              "_CutCameraData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/90-common/90-result/lose/cm-result-lose-fol-2p_06_01_cam.user"
+              },
+              "_CutMotData": {
+                "extern_path": "GameDesign/Battle/BattleCutData/90-common/90-result/lose/cm-result-lose-fol-1p_mot.user"
+              },
+              "_CutEffectData": {},
+              "_CutSoundData": {}
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

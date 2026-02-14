@@ -1,0 +1,536 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.BattleCalcParam"
+    ],
+    "rsz": [
+      {
+        "_GoodAttrAtkRate": 110,
+        "_DefRate": 2.0,
+        "_DamageRate": 1.0,
+        "_StaminaDefRate": 3.0,
+        "_StaminaDamageRate": 1.0,
+        "_WeakAtkRate": 150,
+        "_ResistAtkRates": [
+          150,
+          125,
+          100,
+          90,
+          70
+        ],
+        "_CriticalDmgRate": 150,
+        "_CriticalDmgRate_KinShip": 130,
+        "_StraightGameDmgRate_Win": 140,
+        "_StraightGameDmgRate_Lose": 60,
+        "_WActionDmgRate": 140,
+        "_WActionStaminaDmgRate": 100,
+        "_UnisonAttackDamageRate": 100,
+        "_FinisherRate": 130,
+        "_RideBasicAtkStaminaDmgRate": 30,
+        "KinshipLvParam": [
+          {
+            "KinshipLevel": "KINSHIP_LEVEL_1",
+            "AtkRate": 120,
+            "StaminaAtkRate": 120,
+            "DefRate": 97,
+            "KinshipAtkRate": 100,
+            "KinshipStaminaAtkRate": 100,
+            "IsKinshipActCancel": true,
+            "IsWKinshipActCancel": true
+          },
+          {
+            "KinshipLevel": "KINSHIP_LEVEL_2",
+            "AtkRate": 140,
+            "StaminaAtkRate": 140,
+            "DefRate": 94,
+            "KinshipAtkRate": 130,
+            "KinshipStaminaAtkRate": 120,
+            "IsKinshipActCancel": true,
+            "IsWKinshipActCancel": true
+          },
+          {
+            "KinshipLevel": "KINSHIP_LEVEL_3",
+            "AtkRate": 160,
+            "StaminaAtkRate": 160,
+            "DefRate": 90,
+            "KinshipAtkRate": 170,
+            "KinshipStaminaAtkRate": 150,
+            "IsKinshipActCancel": true,
+            "IsWKinshipActCancel": true
+          },
+          {
+            "KinshipLevel": "KINSHIP_LEVEL_4",
+            "AtkRate": 160,
+            "StaminaAtkRate": 160,
+            "DefRate": 0,
+            "KinshipAtkRate": 200,
+            "KinshipStaminaAtkRate": 200,
+            "IsKinshipActCancel": true,
+            "IsWKinshipActCancel": true
+          }
+        ],
+        "_StartAtkDmgRate": 25,
+        "EnemyAbnormalityResist": {
+          "LowerLimit": 5,
+          "_ResistTable": [
+            {
+              "Criteria": 1,
+              "Rate": 90
+            },
+            {
+              "Criteria": 2,
+              "Rate": 70
+            },
+            {
+              "Criteria": 3,
+              "Rate": 40
+            },
+            {
+              "Criteria": 4,
+              "Rate": 10
+            }
+          ]
+        },
+        "_BlastEnchantGrantTurn": 4,
+        "_BurnEnchantGrantTurn": 4,
+        "_SealEnchantGrantTurn": 4,
+        "_ParalysisEnchantGrantTurn": 4,
+        "_BlindingEnchantGrantTurn": 4,
+        "_PoisonEnchantGrantTurn": 4,
+        "_SleepEnchantGrantTurn": 3,
+        "BurnDefDownRate": 80,
+        "_SleepBombDmgRate": 300,
+        "_SleepNoCrtDmgRate": 150,
+        "_BloodLustAbsorpRate": 30,
+        "_BloodLustTurnDmgRate": 20,
+        "_BloodLustAttackDmgRate": 130,
+        "_RageChargeDefRate": 20,
+        "_StraightGameStaminaDmgRate_Win_Hammer": 160,
+        "_StraightGameDmgCutRate_GunLance": 60,
+        "_WyvernAmmoChargeDefRate": 20,
+        "_BowThrustDmgRate": 110,
+        "_LevelDiffDmgRateSettings": [
+          {
+            "LevelDiff": 4,
+            "AtkRate": 100,
+            "DmgRate": 100
+          },
+          {
+            "LevelDiff": 9,
+            "AtkRate": 90,
+            "DmgRate": 120
+          },
+          {
+            "LevelDiff": 99,
+            "AtkRate": 70,
+            "DmgRate": 150
+          }
+        ],
+        "_PugeeCountSkillInfo": [
+          {
+            "PugeeCnt": 2,
+            "DamageRate": 100
+          },
+          {
+            "PugeeCnt": 3,
+            "DamageRate": 101
+          },
+          {
+            "PugeeCnt": 4,
+            "DamageRate": 102
+          },
+          {
+            "PugeeCnt": 5,
+            "DamageRate": 104
+          },
+          {
+            "PugeeCnt": 6,
+            "DamageRate": 105
+          },
+          {
+            "PugeeCnt": 7,
+            "DamageRate": 106
+          },
+          {
+            "PugeeCnt": 8,
+            "DamageRate": 107
+          },
+          {
+            "PugeeCnt": 9,
+            "DamageRate": 109
+          },
+          {
+            "PugeeCnt": 10,
+            "DamageRate": 110
+          },
+          {
+            "PugeeCnt": 11,
+            "DamageRate": 111
+          },
+          {
+            "PugeeCnt": 12,
+            "DamageRate": 113
+          },
+          {
+            "PugeeCnt": 13,
+            "DamageRate": 114
+          },
+          {
+            "PugeeCnt": 14,
+            "DamageRate": 116
+          },
+          {
+            "PugeeCnt": 15,
+            "DamageRate": 117
+          },
+          {
+            "PugeeCnt": 16,
+            "DamageRate": 119
+          },
+          {
+            "PugeeCnt": 17,
+            "DamageRate": 120
+          },
+          {
+            "PugeeCnt": 18,
+            "DamageRate": 122
+          },
+          {
+            "PugeeCnt": 19,
+            "DamageRate": 123
+          },
+          {
+            "PugeeCnt": 20,
+            "DamageRate": 125
+          },
+          {
+            "PugeeCnt": 21,
+            "DamageRate": 127
+          },
+          {
+            "PugeeCnt": 22,
+            "DamageRate": 129
+          },
+          {
+            "PugeeCnt": 23,
+            "DamageRate": 130
+          },
+          {
+            "PugeeCnt": 24,
+            "DamageRate": 132
+          },
+          {
+            "PugeeCnt": 25,
+            "DamageRate": 134
+          },
+          {
+            "PugeeCnt": 26,
+            "DamageRate": 136
+          },
+          {
+            "PugeeCnt": 27,
+            "DamageRate": 138
+          },
+          {
+            "PugeeCnt": 28,
+            "DamageRate": 140
+          },
+          {
+            "PugeeCnt": 29,
+            "DamageRate": 141
+          },
+          {
+            "PugeeCnt": 30,
+            "DamageRate": 143
+          },
+          {
+            "PugeeCnt": 31,
+            "DamageRate": 146
+          },
+          {
+            "PugeeCnt": 32,
+            "DamageRate": 148
+          },
+          {
+            "PugeeCnt": 33,
+            "DamageRate": 150
+          },
+          {
+            "PugeeCnt": 34,
+            "DamageRate": 152
+          },
+          {
+            "PugeeCnt": 35,
+            "DamageRate": 154
+          },
+          {
+            "PugeeCnt": 36,
+            "DamageRate": 156
+          },
+          {
+            "PugeeCnt": 37,
+            "DamageRate": 159
+          },
+          {
+            "PugeeCnt": 38,
+            "DamageRate": 161
+          },
+          {
+            "PugeeCnt": 39,
+            "DamageRate": 163
+          },
+          {
+            "PugeeCnt": 40,
+            "DamageRate": 166
+          },
+          {
+            "PugeeCnt": 41,
+            "DamageRate": 168
+          },
+          {
+            "PugeeCnt": 42,
+            "DamageRate": 171
+          },
+          {
+            "PugeeCnt": 43,
+            "DamageRate": 173
+          },
+          {
+            "PugeeCnt": 44,
+            "DamageRate": 176
+          },
+          {
+            "PugeeCnt": 45,
+            "DamageRate": 179
+          },
+          {
+            "PugeeCnt": 46,
+            "DamageRate": 182
+          },
+          {
+            "PugeeCnt": 47,
+            "DamageRate": 184
+          },
+          {
+            "PugeeCnt": 48,
+            "DamageRate": 187
+          },
+          {
+            "PugeeCnt": 49,
+            "DamageRate": 190
+          },
+          {
+            "PugeeCnt": 50,
+            "DamageRate": 193
+          },
+          {
+            "PugeeCnt": 51,
+            "DamageRate": 196
+          },
+          {
+            "PugeeCnt": 52,
+            "DamageRate": 199
+          },
+          {
+            "PugeeCnt": 53,
+            "DamageRate": 202
+          },
+          {
+            "PugeeCnt": 54,
+            "DamageRate": 206
+          },
+          {
+            "PugeeCnt": 55,
+            "DamageRate": 209
+          },
+          {
+            "PugeeCnt": 56,
+            "DamageRate": 212
+          },
+          {
+            "PugeeCnt": 57,
+            "DamageRate": 216
+          },
+          {
+            "PugeeCnt": 58,
+            "DamageRate": 219
+          },
+          {
+            "PugeeCnt": 59,
+            "DamageRate": 223
+          },
+          {
+            "PugeeCnt": 60,
+            "DamageRate": 226
+          },
+          {
+            "PugeeCnt": 61,
+            "DamageRate": 230
+          },
+          {
+            "PugeeCnt": 62,
+            "DamageRate": 234
+          },
+          {
+            "PugeeCnt": 63,
+            "DamageRate": 238
+          },
+          {
+            "PugeeCnt": 64,
+            "DamageRate": 242
+          },
+          {
+            "PugeeCnt": 65,
+            "DamageRate": 246
+          },
+          {
+            "PugeeCnt": 66,
+            "DamageRate": 250
+          },
+          {
+            "PugeeCnt": 67,
+            "DamageRate": 254
+          },
+          {
+            "PugeeCnt": 68,
+            "DamageRate": 258
+          },
+          {
+            "PugeeCnt": 69,
+            "DamageRate": 263
+          },
+          {
+            "PugeeCnt": 70,
+            "DamageRate": 267
+          },
+          {
+            "PugeeCnt": 71,
+            "DamageRate": 271
+          },
+          {
+            "PugeeCnt": 72,
+            "DamageRate": 276
+          },
+          {
+            "PugeeCnt": 73,
+            "DamageRate": 281
+          },
+          {
+            "PugeeCnt": 74,
+            "DamageRate": 286
+          },
+          {
+            "PugeeCnt": 75,
+            "DamageRate": 290
+          },
+          {
+            "PugeeCnt": 76,
+            "DamageRate": 295
+          },
+          {
+            "PugeeCnt": 77,
+            "DamageRate": 300
+          },
+          {
+            "PugeeCnt": 78,
+            "DamageRate": 306
+          },
+          {
+            "PugeeCnt": 79,
+            "DamageRate": 311
+          },
+          {
+            "PugeeCnt": 80,
+            "DamageRate": 316
+          },
+          {
+            "PugeeCnt": 81,
+            "DamageRate": 322
+          },
+          {
+            "PugeeCnt": 82,
+            "DamageRate": 327
+          },
+          {
+            "PugeeCnt": 83,
+            "DamageRate": 333
+          },
+          {
+            "PugeeCnt": 84,
+            "DamageRate": 339
+          },
+          {
+            "PugeeCnt": 85,
+            "DamageRate": 345
+          },
+          {
+            "PugeeCnt": 86,
+            "DamageRate": 351
+          },
+          {
+            "PugeeCnt": 87,
+            "DamageRate": 357
+          },
+          {
+            "PugeeCnt": 88,
+            "DamageRate": 364
+          },
+          {
+            "PugeeCnt": 89,
+            "DamageRate": 370
+          },
+          {
+            "PugeeCnt": 90,
+            "DamageRate": 377
+          },
+          {
+            "PugeeCnt": 91,
+            "DamageRate": 383
+          },
+          {
+            "PugeeCnt": 92,
+            "DamageRate": 390
+          },
+          {
+            "PugeeCnt": 93,
+            "DamageRate": 397
+          },
+          {
+            "PugeeCnt": 94,
+            "DamageRate": 404
+          },
+          {
+            "PugeeCnt": 95,
+            "DamageRate": 411
+          },
+          {
+            "PugeeCnt": 96,
+            "DamageRate": 419
+          },
+          {
+            "PugeeCnt": 97,
+            "DamageRate": 426
+          },
+          {
+            "PugeeCnt": 98,
+            "DamageRate": 434
+          },
+          {
+            "PugeeCnt": 99,
+            "DamageRate": 442
+          },
+          {
+            "PugeeCnt": 100,
+            "DamageRate": 450
+          }
+        ],
+        "_GutsTackleDenominator": 150,
+        "_FullPowerTackleDenominator": 20,
+        "_Em0502_00_20_AllTargetPartsDamageRate": 100
+      }
+    ]
+  }
+}

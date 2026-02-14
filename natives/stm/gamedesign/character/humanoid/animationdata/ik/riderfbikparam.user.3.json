@@ -1,0 +1,70 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3053970504,
+      "name": "GameDesign/Character/Humanoid/AnimationData/IK/RiderFbik_Default.user"
+    },
+    {
+      "hash": 3053970504,
+      "name": "GameDesign/Character/Humanoid/AnimationData/IK/RiderFbik_Walk.user"
+    },
+    {
+      "hash": 3053970504,
+      "name": "GameDesign/Character/Humanoid/AnimationData/IK/RiderFbik_Run.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.HumanoidFbikInertialSimulateParameterContainer"
+    ],
+    "rsz": [
+      {
+        "_DefaultFbikParam": {
+          "extern_path": "GameDesign/Character/Humanoid/AnimationData/IK/RiderFbik_Default.user"
+        },
+        "_DefaultEaseDuration": 0.5,
+        "_DefaultEaseType": "InOutQuad",
+        "_MotionSetData": [
+          {
+            "MotionBankId": 100,
+            "MotionId": 7,
+            "MotionData": {
+              "_FbikAsset": {
+                "extern_path": "GameDesign/Character/Humanoid/AnimationData/IK/RiderFbik_Walk.user"
+              },
+              "_EaseDuration": 0.5,
+              "_EaseType": "InOutQuad"
+            }
+          },
+          {
+            "MotionBankId": 100,
+            "MotionId": 8,
+            "MotionData": {
+              "_FbikAsset": {
+                "extern_path": "GameDesign/Character/Humanoid/AnimationData/IK/RiderFbik_Run.user"
+              },
+              "_EaseDuration": 0.5,
+              "_EaseType": "InOutQuad"
+            }
+          },
+          {
+            "MotionBankId": 100,
+            "MotionId": 9,
+            "MotionData": {
+              "_FbikAsset": {
+                "extern_path": "GameDesign/Character/Humanoid/AnimationData/IK/RiderFbik_Run.user"
+              },
+              "_EaseDuration": 0.5,
+              "_EaseType": "InOutQuad"
+            }
+          }
+        ],
+        "_RedirectData": [],
+        "_SmoothingRate": 0.6499999761581421,
+        "_SmoothingFrame": 1
+      }
+    ]
+  }
+}

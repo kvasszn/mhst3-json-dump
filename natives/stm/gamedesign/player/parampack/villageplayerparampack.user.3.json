@@ -1,0 +1,298 @@
+{
+  "resource_names": [
+    "Art/Motion/01_Player/plm_FieldBase.motbank"
+  ],
+  "children": [
+    {
+      "hash": 4121874154,
+      "name": "Art/Motion/01_Player/plm_FieldBase_meb.user"
+    },
+    {
+      "hash": 3607999196,
+      "name": "Art/Motion/01_Player/plm_FieldBase_mcb.user"
+    },
+    {
+      "hash": 1579081934,
+      "name": "Art/Motion/01_Player/00_Decorate/01_JointGroup/PlJointGroup.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Player/ActionData/NonRide/NonRide_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Player/ActionData/NonRide/NonRide_ActionID.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Player/ActionData/NonRideVillage/NonRideVillage_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Player/ActionData/NonRideVillage/NonRideVillage_ActionID.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Player/ActionData/RideGround/RideGround_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Player/ActionData/RideGround/RideGround_ActionID.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Player/ActionData/RideAir/RideAir_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Player/ActionData/RideAir/RideAir_ActionID.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Player/ActionData/NonRide/NonRideSub_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Player/ActionData/NonRide/NonRideSub_ActionID.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Player/ActionData/RideGround/RideGroundSub_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Player/ActionData/RideGround/RideGroundSub_ActionID.user"
+    },
+    {
+      "hash": 1220375138,
+      "name": "GameDesign/Player/ActionData/Common/PlayerDetectTerrainParam.user"
+    },
+    {
+      "hash": 1353874836,
+      "name": "GameDesign/Character/Humanoid/AnimationData/IK/RiderFbikParam.user"
+    },
+    {
+      "hash": 1558326945,
+      "name": "GameDesign/Character/Humanoid/AnimationData/IK/RiderRigInfo.user"
+    },
+    {
+      "hash": 3552660267,
+      "name": "GameDesign/Player/ActionData/Common/PlayerSpeedTreePusherCollision.user"
+    },
+    {
+      "hash": 1764263532,
+      "name": "GameDesign/Player/Transition/Main/WorldPlayer_NonRide.user"
+    },
+    {
+      "hash": 1764263532,
+      "name": "GameDesign/Player/Transition/Main/WorldPlayer_RideGround.user"
+    },
+    {
+      "hash": 1764263532,
+      "name": "GameDesign/Player/Transition/Main/WorldPlayer_RideAir.user"
+    },
+    {
+      "hash": 1764263532,
+      "name": "GameDesign/Player/Transition/Main/WorldPlayer_RideWater.user"
+    },
+    {
+      "hash": 1764263532,
+      "name": "GameDesign/Player/Transition/Sub/WorldPlayer_NoRide_Sub.user"
+    },
+    {
+      "hash": 1764263532,
+      "name": "GameDesign/Player/Transition/Sub/WorldPlayer_RideGround_Sub.user"
+    },
+    {
+      "hash": 3083631360,
+      "name": "GameDesign/Character/Humanoid/AnimationData/IK/RiderIkCtrlSetup.user"
+    },
+    {
+      "hash": 2626563350,
+      "name": "GameDesign/Player/ActionData/Common/PlayerActionBasicParam.user"
+    },
+    {
+      "hash": 3238596883,
+      "name": "GameDesign/Player/CommonData/LookAtData/PlayerHeadControlParam.user"
+    },
+    {
+      "hash": 3442734940,
+      "name": "GameDesign/NPC/CommonData/LookAtData/NpcLookAtBodyAdjustParam_Chest.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.WorldPlayerParamPack"
+    ],
+    "rsz": [
+      {
+        "_MotionBankAssetsList": [
+          {
+            "_MotionBank": "Art/Motion/01_Player/plm_FieldBase.motbank\u0000",
+            "_MotionExtendBank": {
+              "extern_path": "Art/Motion/01_Player/plm_FieldBase_meb.user"
+            },
+            "_MotionConnectBank": {
+              "extern_path": "Art/Motion/01_Player/plm_FieldBase_mcb.user"
+            },
+            "_Order": 0
+          }
+        ],
+        "_JointGroup": {
+          "extern_path": "Art/Motion/01_Player/00_Decorate/01_JointGroup/PlJointGroup.user"
+        },
+        "_ActionDataSetHolder": {
+          "_DataSet_Base": [
+            {
+              "_Param": {
+                "extern_path": "GameDesign/Player/ActionData/NonRide/NonRide_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "extern_path": "GameDesign/Player/ActionData/NonRide/NonRide_ActionID.user"
+                },
+                "_ExportGuid": "66a6f955-f7d0-4ef4-964e-253c3643780a"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {
+                "extern_path": "GameDesign/Player/ActionData/NonRideVillage/NonRideVillage_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "extern_path": "GameDesign/Player/ActionData/NonRideVillage/NonRideVillage_ActionID.user"
+                },
+                "_ExportGuid": "457adc38-6954-4760-9a73-f4cd1e07a677"
+              }
+            },
+            {
+              "_Param": {
+                "extern_path": "GameDesign/Player/ActionData/RideGround/RideGround_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "extern_path": "GameDesign/Player/ActionData/RideGround/RideGround_ActionID.user"
+                },
+                "_ExportGuid": "14902fe7-658f-4301-b37d-0d9d5559cb66"
+              }
+            },
+            {
+              "_Param": {
+                "extern_path": "GameDesign/Player/ActionData/RideAir/RideAir_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "extern_path": "GameDesign/Player/ActionData/RideAir/RideAir_ActionID.user"
+                },
+                "_ExportGuid": "7b1572aa-5ccc-424d-a82c-f3b619c0a540"
+              }
+            }
+          ],
+          "_DataSet_Sub": [
+            {
+              "_Param": {
+                "extern_path": "GameDesign/Player/ActionData/NonRide/NonRideSub_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "extern_path": "GameDesign/Player/ActionData/NonRide/NonRideSub_ActionID.user"
+                },
+                "_ExportGuid": "f7f54fb6-1b19-48f7-b32c-f95398fc13c5"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {
+                "extern_path": "GameDesign/Player/ActionData/RideGround/RideGroundSub_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "extern_path": "GameDesign/Player/ActionData/RideGround/RideGroundSub_ActionID.user"
+                },
+                "_ExportGuid": "5e7a5f52-f18d-4287-88d4-ffd5815047af"
+              }
+            }
+          ]
+        },
+        "_DetectTerrainParam": {
+          "extern_path": "GameDesign/Player/ActionData/Common/PlayerDetectTerrainParam.user"
+        },
+        "_InertiaFbik": {
+          "extern_path": "GameDesign/Character/Humanoid/AnimationData/IK/RiderFbikParam.user"
+        },
+        "_FbikRigInfo": {
+          "extern_path": "GameDesign/Character/Humanoid/AnimationData/IK/RiderRigInfo.user"
+        },
+        "_SpeedTreeCollision": {
+          "extern_path": "GameDesign/Player/ActionData/Common/PlayerSpeedTreePusherCollision.user"
+        },
+        "_WorldCharacterAnimationLodParam": {},
+        "_ActionTransitionTables_Main": [
+          {
+            "extern_path": "GameDesign/Player/Transition/Main/WorldPlayer_NonRide.user"
+          },
+          {},
+          {},
+          {
+            "extern_path": "GameDesign/Player/Transition/Main/WorldPlayer_RideGround.user"
+          },
+          {
+            "extern_path": "GameDesign/Player/Transition/Main/WorldPlayer_RideAir.user"
+          },
+          {
+            "extern_path": "GameDesign/Player/Transition/Main/WorldPlayer_RideWater.user"
+          }
+        ],
+        "_ActionTransitionTables_Sub": [
+          {
+            "extern_path": "GameDesign/Player/Transition/Sub/WorldPlayer_NoRide_Sub.user"
+          },
+          {},
+          {},
+          {
+            "extern_path": "GameDesign/Player/Transition/Sub/WorldPlayer_RideGround_Sub.user"
+          }
+        ],
+        "_IkCtrlSetupParam": {
+          "extern_path": "GameDesign/Character/Humanoid/AnimationData/IK/RiderIkCtrlSetup.user"
+        },
+        "_ActionBasicParam": {
+          "extern_path": "GameDesign/Player/ActionData/Common/PlayerActionBasicParam.user"
+        },
+        "_HeadControlParam": {
+          "extern_path": "GameDesign/Player/CommonData/LookAtData/PlayerHeadControlParam.user"
+        },
+        "_LookAtBodyAdjustParam": {
+          "extern_path": "GameDesign/NPC/CommonData/LookAtData/NpcLookAtBodyAdjustParam_Chest.user"
+        },
+        "_NotebookMotion": {
+          "_MotionBank": "",
+          "_MotionExtendBank": {},
+          "_MotionConnectBank": {},
+          "_Order": 0
+        }
+      }
+    ]
+  }
+}

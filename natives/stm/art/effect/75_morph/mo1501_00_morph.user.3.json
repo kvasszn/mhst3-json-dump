@@ -1,0 +1,89 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.MorphEffectData"
+    ],
+    "rsz": [
+      {
+        "_FieldOtomonEpvsID": 2,
+        "_FieldEnemyEpvsID": 2,
+        "_BattleOtomonEpvsID": 2,
+        "_BattleEnemyEpvsID": 2,
+        "_MorphEffectList": [
+          {
+            "_MorphID": "ID_BTL_MORPH_CHG_NORMAL",
+            "_MorphVisualID": "ID_MORPH_VISUAL_NORMAL",
+            "_MotionChangeEnabled": false,
+            "_OtomonEffect": [],
+            "_EnemyEffect": [],
+            "_McdList": [
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_PartsID2": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_ConditionGuid": "7a12bbe1-320e-4cc0-968b-781806ef81db",
+                "_BrokenConditionGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            ]
+          },
+          {
+            "_MorphID": "ID_BTL_MORPH_CHG_ANGRY1",
+            "_MorphVisualID": "ID_MORPH_VISUAL_ANGRY",
+            "_MotionChangeEnabled": false,
+            "_OtomonEffect": [],
+            "_EnemyEffect": [
+              {
+                "_ElementID": 499,
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_PartsID2": {
+                  "_Value": "ID_PARTS_DAMMY"
+                }
+              }
+            ],
+            "_McdList": [
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_PartsID2": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_ConditionGuid": "7a12bbe1-320e-4cc0-968b-781806ef81db",
+                "_BrokenConditionGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            ]
+          },
+          {
+            "_MorphID": "ID_BTL_MORPH_CHG_DEAD",
+            "_MorphVisualID": "ID_MORPH_VISUAL_MO1501_DEAD",
+            "_MotionChangeEnabled": false,
+            "_OtomonEffect": [],
+            "_EnemyEffect": [],
+            "_McdList": [
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_PartsID2": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_ConditionGuid": "f145364a-cc61-452b-9cb7-3d81871cde07",
+                "_BrokenConditionGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            ]
+          }
+        ],
+        "_MorphVisualList": [],
+        "_OtomonLinkList": []
+      }
+    ]
+  }
+}

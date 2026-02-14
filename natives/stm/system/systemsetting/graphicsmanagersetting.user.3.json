@@ -1,0 +1,69 @@
+{
+  "resource_names": [
+    "GameDesign/Graphics/GraphicsInstancesMaterialBuffer.gpbf",
+    "GameDesign/Graphics/GraphicsGlobalSettingBuffer.gpbf"
+  ],
+  "children": [
+    {
+      "hash": 3749472418,
+      "name": "GameDesign/Graphics/OutlinePresetData.user"
+    },
+    {
+      "hash": 1626063148,
+      "name": "GameDesign/Graphics/GraphicsOptionParamTables.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.GraphicsManagerSetting"
+    ],
+    "rsz": [
+      {
+        "_GlobalMaterialParam": "GameDesign/Graphics/GraphicsInstancesMaterialBuffer.gpbf\u0000",
+        "_GlobalMaterialParamInstanceNum": 100000,
+        "CullingLengthChain": 50.0,
+        "CullingLengthCloth": 25.0,
+        "_LodSelectionAlogrithm": 1,
+        "_DissolveCameraNearParam": {
+          "_Enable": true,
+          "_LengthEnd": 2.9000000953674316,
+          "_LengthStart": 3.0999999046325684,
+          "_AlphaEnd": 0.0,
+          "_AlphaStart": 0.800000011920929,
+          "_CorrectWide": 0.05000000074505806
+        },
+        "_ShaderTimerParamList": [
+          {
+            "_Speed": 1.0,
+            "_Idx": 0,
+            "_NameHash": 1106175613
+          }
+        ],
+        "_ShaderCollection": {
+          "v0": {
+            "data": [
+              0
+            ]
+          },
+          "v1": "\u0000"
+        },
+        "_GrobalSettingByteBuffer": "GameDesign/Graphics/GraphicsGlobalSettingBuffer.gpbf\u0000",
+        "_DefaultOutdoorProbeSize": 4.0,
+        "_OutlinePresetData": {
+          "extern_path": "GameDesign/Graphics/OutlinePresetData.user"
+        },
+        "_MaxOverdraw": 8.0,
+        "_GraphicsOptionParamTables": {
+          "extern_path": "GameDesign/Graphics/GraphicsOptionParamTables.user"
+        },
+        "_FoliagePassThroughParam": {
+          "_BaseDistance": 10.0,
+          "_DistanceBias": 0.07599999755620956,
+          "_BaseFOV": 50.0,
+          "_FOVBias": 0.0010000000474974513
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3189280155,
+      "name": "GameDesign/Player/CommonData/BattleData/LongSword/BPl_LongSword_ActionData.user"
+    },
+    {
+      "hash": 1816032362,
+      "name": "GameDesign/Player/CommonData/BattleData/Base/BtlPlBBoxDataBase.user"
+    },
+    {
+      "hash": 3266785460,
+      "name": "GameDesign/Player/CommonData/BattleData/Base/BtlPlWipeCameraParamBase.user"
+    },
+    {
+      "hash": 3089880412,
+      "name": "GameDesign/Player/CommonData/BattleData/Base/BtlPlCharaCutDataBase.user"
+    },
+    {
+      "hash": 1558326945,
+      "name": "GameDesign/Character/Humanoid/AnimationData/IK/RiderRigInfo.user"
+    },
+    {
+      "hash": 1353874836,
+      "name": "GameDesign/Character/Humanoid/AnimationData/IK/RiderFbikParam_Battle.user"
+    },
+    {
+      "hash": 3083631360,
+      "name": "GameDesign/Character/Humanoid/AnimationData/IK/RiderIkCtrlSetup.user"
+    },
+    {
+      "hash": 3238596883,
+      "name": "GameDesign/Player/CommonData/LookAtData/Battle/PlayerHeadControlParam_Battle.user"
+    },
+    {
+      "hash": 3684691446,
+      "name": "GameDesign/Player/CommonData/BattleData/LongSword/BPl_LongSword_BasicParam.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.BattlePlayerParamPack"
+    ],
+    "rsz": [
+      {
+        "_BattleAction": {
+          "extern_path": "GameDesign/Player/CommonData/BattleData/LongSword/BPl_LongSword_ActionData.user"
+        },
+        "_BoundingBox": {
+          "extern_path": "GameDesign/Player/CommonData/BattleData/Base/BtlPlBBoxDataBase.user"
+        },
+        "_WipeCameraParam": {
+          "extern_path": "GameDesign/Player/CommonData/BattleData/Base/BtlPlWipeCameraParamBase.user"
+        },
+        "_CharaCutData": {
+          "extern_path": "GameDesign/Player/CommonData/BattleData/Base/BtlPlCharaCutDataBase.user"
+        },
+        "_FbikRigInfo": {
+          "extern_path": "GameDesign/Character/Humanoid/AnimationData/IK/RiderRigInfo.user"
+        },
+        "_InertiaFbik": {
+          "extern_path": "GameDesign/Character/Humanoid/AnimationData/IK/RiderFbikParam_Battle.user"
+        },
+        "_IkCtrlSetupParam": {
+          "extern_path": "GameDesign/Character/Humanoid/AnimationData/IK/RiderIkCtrlSetup.user"
+        },
+        "_HeadControlParam": {
+          "extern_path": "GameDesign/Player/CommonData/LookAtData/Battle/PlayerHeadControlParam_Battle.user"
+        },
+        "_BattlePlayerBasicParam": {
+          "extern_path": "GameDesign/Player/CommonData/BattleData/LongSword/BPl_LongSword_BasicParam.user"
+        }
+      }
+    ]
+  }
+}

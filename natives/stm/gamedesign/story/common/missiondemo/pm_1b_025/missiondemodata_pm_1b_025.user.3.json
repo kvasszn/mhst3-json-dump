@@ -1,0 +1,117 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1321977096,
+      "name": "GameDesign/Story/Common/MissionDemo/PM_1B_025/MissionCameraWorkData_PM_1B_025.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.MissionDemoData"
+    ],
+    "rsz": [
+      {
+        "_MissionDemoID": "PM_1B_025",
+        "_IsCreateAnimal": false,
+        "_PlayerSetting": {
+          "_Position": [
+            140.62367248535156,
+            153.79779052734375,
+            464.34375,
+            0.0
+          ],
+          "_Rotation": [
+            0.0,
+            -0.6842362880706787,
+            0.0,
+            0.7292603850364685
+          ],
+          "_IsKeepPosRot": false,
+          "_DisableLookAt": true
+        },
+        "_NpcSettings": [
+          {
+            "_Position": [
+              138.83383178710938,
+              154.05056762695312,
+              464.2740173339844,
+              0.0
+            ],
+            "_Rotation": [
+              0.0,
+              0.7171545624732971,
+              0.0,
+              0.6969141364097595
+            ],
+            "_NpcID": "NPC101_20_002_000",
+            "_IgnoreHideItem": false,
+            "_DisableLookAt": false
+          },
+          {
+            "_Position": [
+              140.4973602294922,
+              153.79415893554688,
+              463.722412109375,
+              0.0
+            ],
+            "_Rotation": [
+              0.0,
+              -0.5958933234214783,
+              0.0,
+              0.8030635714530945
+            ],
+            "_NpcID": "NPC301_10_010_000",
+            "_IgnoreHideItem": false,
+            "_DisableLookAt": true
+          }
+        ],
+        "_EnemySettings": [],
+        "_CameraWorkData": {
+          "extern_path": "GameDesign/Story/Common/MissionDemo/PM_1B_025/MissionCameraWorkData_PM_1B_025.user"
+        },
+        "_FirstCameraGroupGuid": "fcb4a666-8c39-0542-3dae-d447d5443fc3",
+        "_ActionSettings": [
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_WaitSecound": 1.0
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_MessageTextId": "91c48fdc-7346-4943-880b-5aaeee1fa9e4"
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_CameraGroupGuid": "82468990-0d36-4fba-8799-b9db931e41d2"
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_MessageTextId": "d2c943c5-06c8-43c4-8ce6-8f59114f07f1"
+                }
+              }
+            ]
+          }
+        ],
+        "_HighQualityGraphicsOBBs": []
+      }
+    ]
+  }
+}

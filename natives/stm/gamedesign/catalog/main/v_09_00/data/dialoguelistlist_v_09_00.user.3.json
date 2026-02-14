@@ -1,0 +1,86 @@
+{
+  "resource_names": [
+    "GameDesign/Dialogue/CommonData/DialogueList/DialogueList_M010_0100.dlglist",
+    "GameDesign/Dialogue/CommonData/DialogueList/DialogueList_M010_0200.dlglist",
+    "GameDesign/Dialogue/CommonData/DialogueList/DialogueList_M010_0300.dlglist",
+    "GameDesign/Dialogue/CommonData/DialogueList/DialogueList_M010_0400.dlglist",
+    "GameDesign/Dialogue/CommonData/DialogueList/DialogueList_M010_0500.dlglist",
+    "GameDesign/Dialogue/CommonData/DialogueList/DialogueList_M010_0600.dlglist",
+    "GameDesign/Dialogue/CommonData/DialogueList/DialogueList_M010_0700.dlglist",
+    "GameDesign/Dialogue/CommonData/DialogueList/DialogueList_M010_0800.dlglist"
+  ],
+  "children": [
+    {
+      "hash": 2757868280,
+      "name": "GameDesign/Dialogue/CommonData/Data/TalkdemoCharMotList_V09.user"
+    },
+    {
+      "hash": 569371844,
+      "name": "GameDesign/Dialogue/CommonData/Data/DialogueDynamicMotionBankList_V09.user"
+    },
+    {
+      "hash": 300453332,
+      "name": "GameDesign/Dialogue/CommonData/Data/DialogueEvmPrefabList_V09.user"
+    },
+    {
+      "hash": 2158180244,
+      "name": "GameDesign/Dialogue/CommonData/Data/DialogueHidePropsDataList_V09.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.DialogueListList"
+    ],
+    "rsz": [
+      {
+        "_DiaListList": [
+          {
+            "_DialogueIDFixed": "Dia_M010_0100",
+            "_ResourceHandle": "GameDesign/Dialogue/CommonData/DialogueList/DialogueList_M010_0100.dlglist\u0000"
+          },
+          {
+            "_DialogueIDFixed": "Dia_M010_0200",
+            "_ResourceHandle": "GameDesign/Dialogue/CommonData/DialogueList/DialogueList_M010_0200.dlglist\u0000"
+          },
+          {
+            "_DialogueIDFixed": "Dia_M010_0300",
+            "_ResourceHandle": "GameDesign/Dialogue/CommonData/DialogueList/DialogueList_M010_0300.dlglist\u0000"
+          },
+          {
+            "_DialogueIDFixed": "Dia_M010_0400",
+            "_ResourceHandle": "GameDesign/Dialogue/CommonData/DialogueList/DialogueList_M010_0400.dlglist\u0000"
+          },
+          {
+            "_DialogueIDFixed": "Dia_M010_0500",
+            "_ResourceHandle": "GameDesign/Dialogue/CommonData/DialogueList/DialogueList_M010_0500.dlglist\u0000"
+          },
+          {
+            "_DialogueIDFixed": "Dia_M010_0600",
+            "_ResourceHandle": "GameDesign/Dialogue/CommonData/DialogueList/DialogueList_M010_0600.dlglist\u0000"
+          },
+          {
+            "_DialogueIDFixed": "Dia_M010_0700",
+            "_ResourceHandle": "GameDesign/Dialogue/CommonData/DialogueList/DialogueList_M010_0700.dlglist\u0000"
+          },
+          {
+            "_DialogueIDFixed": "Dia_M010_0800",
+            "_ResourceHandle": "GameDesign/Dialogue/CommonData/DialogueList/DialogueList_M010_0800.dlglist\u0000"
+          }
+        ],
+        "_DialogueCharMotList": {
+          "extern_path": "GameDesign/Dialogue/CommonData/Data/TalkdemoCharMotList_V09.user"
+        },
+        "_DialogueDynamicMotBankList": {
+          "extern_path": "GameDesign/Dialogue/CommonData/Data/DialogueDynamicMotionBankList_V09.user"
+        },
+        "_DialogueEvmPrefabList": {
+          "extern_path": "GameDesign/Dialogue/CommonData/Data/DialogueEvmPrefabList_V09.user"
+        },
+        "_HidePropsDataList": {
+          "extern_path": "GameDesign/Dialogue/CommonData/Data/DialogueHidePropsDataList_V09.user"
+        }
+      }
+    ]
+  }
+}

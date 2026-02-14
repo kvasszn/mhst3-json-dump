@@ -1,0 +1,48 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1816032362,
+      "name": "GameDesign/Player/CommonData/BattleData/Base/BtlPlBBoxDataBase.user"
+    },
+    {
+      "hash": 3266785460,
+      "name": "GameDesign/Enemy/Em0080/00/BattleData/BEm101_20_004_WipeCameraParam.user"
+    },
+    {
+      "hash": 1558326945,
+      "name": "GameDesign/Character/Humanoid/AnimationData/IK/RiderRigInfo.user"
+    },
+    {
+      "hash": 3083631360,
+      "name": "GameDesign/Character/Humanoid/AnimationData/IK/RiderIkCtrlSetup.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.BattlePlayerParamPack"
+    ],
+    "rsz": [
+      {
+        "_BattleAction": {},
+        "_BoundingBox": {
+          "extern_path": "GameDesign/Player/CommonData/BattleData/Base/BtlPlBBoxDataBase.user"
+        },
+        "_WipeCameraParam": {
+          "extern_path": "GameDesign/Enemy/Em0080/00/BattleData/BEm101_20_004_WipeCameraParam.user"
+        },
+        "_CharaCutData": {},
+        "_FbikRigInfo": {
+          "extern_path": "GameDesign/Character/Humanoid/AnimationData/IK/RiderRigInfo.user"
+        },
+        "_InertiaFbik": {},
+        "_IkCtrlSetupParam": {
+          "extern_path": "GameDesign/Character/Humanoid/AnimationData/IK/RiderIkCtrlSetup.user"
+        },
+        "_HeadControlParam": {},
+        "_BattlePlayerBasicParam": {}
+      }
+    ]
+  }
+}

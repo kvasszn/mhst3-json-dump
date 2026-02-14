@@ -1,0 +1,90 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 4621999,
+      "name": "GameDesign/AI/World/BTable/Enemy/TableAsset/World_EnemyBTable_Move.user"
+    },
+    {
+      "hash": 4621999,
+      "name": "GameDesign/AI/World/BTable/Enemy/TableAsset/World_EnemyBTable_ActionDictionary.user"
+    },
+    {
+      "hash": 3338310676,
+      "name": "GameDesign/AI/World/BTable/EmPredator/SettingData/World_PredatorBTableOrderBank.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "ace.btable.user_data.BTable"
+    ],
+    "rsz": [
+      {
+        "_Tables": {
+          "_DataArray": [
+            {
+              "_Rows": [
+                {
+                  "_OperatorHash": 9380642514848460048,
+                  "_OperatorArgument": {},
+                  "_CommandHash": 10300246910952600694,
+                  "_CommandArgument": {
+                    "_EnumFixed": {
+                      "v0": 14656
+                    },
+                    "_IsRetraceNavigation": {
+                      "v0": true
+                    }
+                  }
+                },
+                {
+                  "_OperatorHash": 667832976455454077,
+                  "_OperatorArgument": {
+                    "_EditImportBTableGuid": {
+                      "v0": "6be9bee7-b086-4388-8180-3bd200aced19|c9020aba-819f-4c9f-aefd-5aae5a3e9aaa\u0000"
+                    }
+                  },
+                  "_CommandHash": 0,
+                  "_CommandArgument": {}
+                },
+                {
+                  "_OperatorHash": 667832976455454077,
+                  "_OperatorArgument": {
+                    "_EditImportBTableGuid": {
+                      "v0": "c95f4386-d206-437e-bed9-2d4d1ce5f4e8|a994d98c-1547-4b29-8482-a01d04013d0a\u0000"
+                    }
+                  },
+                  "_CommandHash": 0,
+                  "_CommandArgument": {}
+                },
+                {
+                  "_OperatorHash": 11996412323559724264,
+                  "_OperatorArgument": {},
+                  "_CommandHash": 0,
+                  "_CommandArgument": {}
+                }
+              ],
+              "_Guid": "67ba7cea-89b5-4c87-8e63-240eee7f16bd"
+            }
+          ]
+        },
+        "_ImportBTableList": [
+          {
+            "extern_path": "GameDesign/AI/World/BTable/Enemy/TableAsset/World_EnemyBTable_Move.user"
+          },
+          {
+            "extern_path": "GameDesign/AI/World/BTable/Enemy/TableAsset/World_EnemyBTable_ActionDictionary.user"
+          }
+        ],
+        "_OrderBank": {
+          "extern_path": "GameDesign/AI/World/BTable/EmPredator/SettingData/World_PredatorBTableOrderBank.user"
+        },
+        "_ThisGuid": "4239a362-313b-0060-013e-dd4f8595045c",
+        "_ExportBTableType": "app.World_PredatorBTable_Damage_Export\u0000",
+        "_CommandArgArray": [],
+        "_UseExportArgData": false
+      }
+    ]
+  }
+}

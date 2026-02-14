@@ -1,0 +1,680 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.BattleCommentaryLogIdData"
+    ],
+    "rsz": [
+      {
+        "_Values": [
+          {
+            "_Index": 0,
+            "_ID": "BATTLE_START_PREEMPTIVE",
+            "_LogType": "BATTLE_START_01",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 1,
+            "_ID": "BATTLE_START_MELEE",
+            "_LogType": "BATTLE_START_00",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 2,
+            "_ID": "BATTLE_START_SURPRISE",
+            "_LogType": "BATTLE_START_02",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 3,
+            "_ID": "DESTORY_PARTS",
+            "_LogType": "PARTS_DIE",
+            "_Priority": 0,
+            "_VariationType": "UNIQUE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 4,
+            "_ID": "CHANGE_MORPH",
+            "_LogType": "CHANGE_MORPH",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 5,
+            "_ID": "CHANGE_MORPH_ATTACK",
+            "_LogType": "CHANGE_MORPH_ATTACK",
+            "_Priority": 1,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 6,
+            "_ID": "CHNAGE_MORPH_EXP",
+            "_LogType": "CHANGE_MORPH_EXP",
+            "_Priority": 0,
+            "_VariationType": "UNIQUE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 7,
+            "_ID": "MORPH_NORMAL",
+            "_LogType": "MORPH_NORMAL",
+            "_Priority": 1,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 8,
+            "_ID": "MORPH_NORMA_SP",
+            "_LogType": "MORPH_NORMAL_SP",
+            "_Priority": 1,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 9,
+            "_ID": "BREAK",
+            "_LogType": "BREAK",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 10,
+            "_ID": "FATIGUE_START",
+            "_LogType": "FATIGUE_START",
+            "_Priority": 1,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 11,
+            "_ID": "FATIGUE_END",
+            "_LogType": "FATIGUE_END",
+            "_Priority": 1,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 12,
+            "_ID": "SEALED_START",
+            "_LogType": "SEALED_START",
+            "_Priority": 1,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 13,
+            "_ID": "SEALED_END",
+            "_LogType": "SEALED_END",
+            "_Priority": 1,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 14,
+            "_ID": "TRACE_HINT",
+            "_LogType": "TRACE_HINT",
+            "_Priority": 0,
+            "_VariationType": "UNIQUE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 15,
+            "_ID": "RIDEON",
+            "_LogType": "RIDEON",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 16,
+            "_ID": "RIDEON_PARTNER",
+            "_LogType": "REIDEON_PARTNER",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 17,
+            "_ID": "KIZUNA_DAMAGE",
+            "_LogType": "KIZUNA_DAMAGE",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 18,
+            "_ID": "W_KIZUNA_DAMAGE",
+            "_LogType": "W_KIZUNA_DAMAGE",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 19,
+            "_ID": "ESCAPE_SUCCESS",
+            "_LogType": "ESCAPE_START",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 20,
+            "_ID": "DOUBLE_ACTION_RIDER_00",
+            "_LogType": "DOUBLE_ACTION",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 21,
+            "_ID": "PARTNER_DOUBLE_ACTION_00",
+            "_LogType": "PARTNER_DOUBLE_ACTION",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 22,
+            "_ID": "BATTLE_WIN_00",
+            "_LogType": "BATTLE_WIN_RULE_DEATH",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 23,
+            "_ID": "BATTLE_WIN_FINISH_SKILL",
+            "_LogType": "BATTLE_WIN_SKILL_FINISH",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 24,
+            "_ID": "BATTLE_WIN_FINISH_W_ACTION",
+            "_LogType": "BATTLE_WIN_W_ACTION_FINISH",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 25,
+            "_ID": "BATTLE_WIN_FINISH_RIDE",
+            "_LogType": "BATTLE_WIN_RIDE_ATTACK_FINISH",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 26,
+            "_ID": "BATTLE_WIN_FINISH_KIZUNA",
+            "_LogType": "BATTLE_WIN_KIZUNA_FINISH",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 27,
+            "_ID": "BATTLE_WIN_FINISH_W_KIZUNA",
+            "_LogType": "BATTLE_WIN_W_KIZUNA_FINISH",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 28,
+            "_ID": "PL_LOSTPOSTURE_RIDER",
+            "_LogType": "PL_LOSTPOSTURE",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 29,
+            "_ID": "OT_LOSTPOSTURE",
+            "_LogType": "OT_LOSTPOSTURE",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 30,
+            "_ID": "PARTNER_LOSTPOSTURE",
+            "_LogType": "PARTNER_LOSTPOSTURE",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 31,
+            "_ID": "EN_LOSTPOSTURE",
+            "_LogType": "EN_LOSTPOSTURE",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 32,
+            "_ID": "PL_REBUILD_RIDER",
+            "_LogType": "PL_REBUILD",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 33,
+            "_ID": "OT_REBUILD",
+            "_LogType": "OT_REBUILD",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 34,
+            "_ID": "PARTNER_REBUILD",
+            "_LogType": "PARTNER_REBUILD",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 35,
+            "_ID": "EN_REBUILD",
+            "_LogType": "EN_REBUILD",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 36,
+            "_ID": "BATTLE_LOSE_RIDER",
+            "_LogType": "BATTLE_LOSE",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 37,
+            "_ID": "HOMING_00",
+            "_LogType": "HOMING",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 38,
+            "_ID": "TRAP_INEFFECTIVE",
+            "_LogType": "TRAP_INEFFECTIVE",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 39,
+            "_ID": "TRAP_SOME_INEFFECTIVE",
+            "_LogType": "TRAP_TMP_SOME_INEFFECTIVE",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 40,
+            "_ID": "TRAP_TMP_INEFFECTIVE",
+            "_LogType": "TRAP_TMP_INEFFECTIVE",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 41,
+            "_ID": "TRAP_TRAPPED",
+            "_LogType": "TRAP_TRAPPED",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 42,
+            "_ID": "TRAP_END",
+            "_LogType": "TRAP_END",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 43,
+            "_ID": "ASLEEP_RIDER",
+            "_LogType": "PL_SLEEP",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 44,
+            "_ID": "ASLEEP_OT",
+            "_LogType": "OT_SLEEP",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 45,
+            "_ID": "ASLEEP_PARTNER",
+            "_LogType": "PARTNER_SLEEP",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 46,
+            "_ID": "ASLEEP_ENEMY",
+            "_LogType": "EN_SLEEP",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 47,
+            "_ID": "ASLEEP_REGAIN_RIDER",
+            "_LogType": "PL_SLEEP_REBUILD",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 48,
+            "_ID": "ASLEEP_REGAIN_OT",
+            "_LogType": "OT_SLEEP_REBUILD",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 49,
+            "_ID": "ASLEEP_REGAIN_PARTNER",
+            "_LogType": "PARTNER_SLEEP_REBUILD",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 50,
+            "_ID": "ASLEEP_REGAIN_ENEMY",
+            "_LogType": "EN_SLEEP_REBUILD",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 51,
+            "_ID": "STUCK_RIDER",
+            "_LogType": "PL_FAILACT",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 52,
+            "_ID": "STUCK_OT",
+            "_LogType": "OT_FAILACT",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 53,
+            "_ID": "STUCK_PARTNER",
+            "_LogType": "PARTNER_FAILACT",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 54,
+            "_ID": "STUCK_ENEMY",
+            "_LogType": "EN_FAILACT",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 55,
+            "_ID": "STAN_RIDER",
+            "_LogType": "PL_STUN",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 56,
+            "_ID": "STAN_OT",
+            "_LogType": "OT_STUN",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 57,
+            "_ID": "STAN_PARTNER",
+            "_LogType": "PARTNER_STUN",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 58,
+            "_ID": "STAN_ENEMY",
+            "_LogType": "EN_STUN",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 59,
+            "_ID": "PARALYSIS_RIDER",
+            "_LogType": "PL_MAHI",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 60,
+            "_ID": "PARALYSIS_OT",
+            "_LogType": "OT_MAHI",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 61,
+            "_ID": "PARALYSIS_PARTNER",
+            "_LogType": "PARTNER_MAHI",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 62,
+            "_ID": "PARALYSIS_ENEMY",
+            "_LogType": "EN_MAHI",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 63,
+            "_ID": "TRIGGER_SKILL",
+            "_LogType": "TRIGGER_SKILL",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 64,
+            "_ID": "ALLY_HUMAN_DOWN_DEAD",
+            "_LogType": "ALLY_HUMAN_DOWN_DEAD",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 65,
+            "_ID": "ALLY_HUMAN_DEAD",
+            "_LogType": "ALLY_HUMAN_DEAD",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 66,
+            "_ID": "PL_REGAIN",
+            "_LogType": "PL_REGAIN",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 67,
+            "_ID": "PARTNER_REGAIN",
+            "_LogType": "PARTNER_REGAIN",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 68,
+            "_ID": "ALLY_OT_DOWN_DEAD",
+            "_LogType": "ALLY_OT_DOWN_DEAD",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 69,
+            "_ID": "ALLY_OT_DEAD",
+            "_LogType": "ALLY_OT_DEAD",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 70,
+            "_ID": "ALLY_OT_REGAIN",
+            "_LogType": "ALLY_OT_REGAIN",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 71,
+            "_ID": "EM_SOLO_DEAD",
+            "_LogType": "EM_SOLO_DEAD",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 72,
+            "_ID": "EM_SOLO_ALL_DEAD",
+            "_LogType": "EM_SOLO_ALL_DEAD",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 73,
+            "_ID": "EM_MULTI_DEAD",
+            "_LogType": "EM_MULTI_DEAD",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 74,
+            "_ID": "EM_MULTI_ALL_DEAD",
+            "_LogType": "EM_MULTI_ALL_DEAD",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 75,
+            "_ID": "BARREl_SOLO_DEAD",
+            "_LogType": "BARREl_SOLO_DEAD",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 76,
+            "_ID": "BARREl_SOLO_ALL_DEAD",
+            "_LogType": "BARREl_SOLO_ALL_DEAD",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 77,
+            "_ID": "BARREl_MULTI_ALL_DEAD",
+            "_LogType": "BARREl_MULTI_ALL_DEAD",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 78,
+            "_ID": "REPEL_EM",
+            "_LogType": "REPEL_EM",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 79,
+            "_ID": "REPEL_ALLAY",
+            "_LogType": "REPEL_ALLAY",
+            "_Priority": 0,
+            "_VariationType": "NONE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 80,
+            "_ID": "ENCOUNT_EASY",
+            "_LogType": "ENCOUNT_EASY",
+            "_Priority": 0,
+            "_VariationType": "UNIQUE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 81,
+            "_ID": "ENCOUNT_NORMAL",
+            "_LogType": "ENCOUNT_NORAML",
+            "_Priority": 0,
+            "_VariationType": "UNIQUE",
+            "_BranchID": "NONE"
+          },
+          {
+            "_Index": 82,
+            "_ID": "ENCOUNT_HARD",
+            "_LogType": "ENCOUNT_HARD",
+            "_Priority": 0,
+            "_VariationType": "UNIQUE",
+            "_BranchID": "NONE"
+          }
+        ]
+      }
+    ]
+  }
+}

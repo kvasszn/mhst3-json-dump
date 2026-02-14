@@ -1,0 +1,85 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2942335085,
+      "name": "GameDesign/NPC/CommonData/MotionPack/MotionPackage/Common_Sd_Walk.user"
+    },
+    {
+      "hash": 2942335085,
+      "name": "GameDesign/NPC/CommonData/MotionPack/MotionPackage/Male_St_Ride_em1001.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.WalkNpcGenerateTable"
+    ],
+    "rsz": [
+      {
+        "_NpcGenTable": [
+          {
+            "_NpcId": "NPC500_A0_023_002",
+            "_MotionPackage": {
+              "extern_path": "GameDesign/NPC/CommonData/MotionPack/MotionPackage/Common_Sd_Walk.user"
+            },
+            "_GesturePack": {},
+            "_IsFirstGen": false,
+            "_FirstPos": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_GenInterval": 0.0,
+            "_IsRideMonster": true,
+            "_RiderNpcId": "NPC111_10_008_041",
+            "_RiderMotionPackage": {
+              "extern_path": "GameDesign/NPC/CommonData/MotionPack/MotionPackage/Male_St_Ride_em1001.user"
+            }
+          },
+          {
+            "_NpcId": "NPC500_A0_023_003",
+            "_MotionPackage": {
+              "extern_path": "GameDesign/NPC/CommonData/MotionPack/MotionPackage/Common_Sd_Walk.user"
+            },
+            "_GesturePack": {},
+            "_IsFirstGen": false,
+            "_FirstPos": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_GenInterval": 90.0,
+            "_IsRideMonster": true,
+            "_RiderNpcId": "NPC111_10_008_044",
+            "_RiderMotionPackage": {
+              "extern_path": "GameDesign/NPC/CommonData/MotionPack/MotionPackage/Male_St_Ride_em1001.user"
+            }
+          },
+          {
+            "_NpcId": "NPC500_A0_023_004",
+            "_MotionPackage": {
+              "extern_path": "GameDesign/NPC/CommonData/MotionPack/MotionPackage/Common_Sd_Walk.user"
+            },
+            "_GesturePack": {},
+            "_IsFirstGen": false,
+            "_FirstPos": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_GenInterval": 90.0,
+            "_IsRideMonster": true,
+            "_RiderNpcId": "NPC151_10_011_008",
+            "_RiderMotionPackage": {
+              "extern_path": "GameDesign/NPC/CommonData/MotionPack/MotionPackage/Male_St_Ride_em1001.user"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

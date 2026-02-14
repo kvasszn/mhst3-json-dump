@@ -1,0 +1,104 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.snd_user_data.SoundGUITriggerData"
+    ],
+    "rsz": [
+      {
+        "_GuiTriggerList": [
+          {
+            "_Operation": "Open",
+            "_DefaultTriggerId": 373440616,
+            "_ControlTriggerList": [],
+            "_OptionalControlTriggerList": []
+          },
+          {
+            "_Operation": "OptionalEvent",
+            "_DefaultTriggerId": 4294967295,
+            "_ControlTriggerList": [
+              {
+                "_NameHash": 2180083513,
+                "_TriggerId": 221795091,
+                "_OptionId": 1000,
+                "_NotManaged": true
+              },
+              {
+                "_NameHash": 2180083513,
+                "_TriggerId": 1238843771,
+                "_OptionId": 1001,
+                "_NotManaged": true
+              },
+              {
+                "_NameHash": 2180083513,
+                "_TriggerId": 934070917,
+                "_OptionId": 1002,
+                "_NotManaged": true
+              },
+              {
+                "_NameHash": 2180083513,
+                "_TriggerId": 3789256868,
+                "_OptionId": 0,
+                "_NotManaged": false
+              }
+            ],
+            "_OptionalControlTriggerList": []
+          },
+          {
+            "_Operation": "Decide",
+            "_DefaultTriggerId": 4294967295,
+            "_ControlTriggerList": [],
+            "_OptionalControlTriggerList": [
+              {
+                "_NameHash": 2546685799,
+                "_TriggerId": 282103999,
+                "_OptionId": -100,
+                "_NotManaged": false,
+                "_AdditionalId": -100
+              }
+            ]
+          },
+          {
+            "_Operation": "Cancel",
+            "_DefaultTriggerId": 1325999712,
+            "_ControlTriggerList": [],
+            "_OptionalControlTriggerList": []
+          },
+          {
+            "_Operation": "SelectionChanged",
+            "_DefaultTriggerId": 4294967295,
+            "_ControlTriggerList": [
+              {
+                "_NameHash": 2546685799,
+                "_TriggerId": 2620470176,
+                "_OptionId": -100,
+                "_NotManaged": false
+              },
+              {
+                "_NameHash": 3299214693,
+                "_TriggerId": 2082757818,
+                "_OptionId": -100,
+                "_NotManaged": false
+              },
+              {
+                "_NameHash": 3068892692,
+                "_TriggerId": 1052167261,
+                "_OptionId": -100,
+                "_NotManaged": false
+              },
+              {
+                "_NameHash": 1800310644,
+                "_TriggerId": 2940211162,
+                "_OptionId": -100,
+                "_NotManaged": false
+              }
+            ],
+            "_OptionalControlTriggerList": []
+          }
+        ]
+      }
+    ]
+  }
+}

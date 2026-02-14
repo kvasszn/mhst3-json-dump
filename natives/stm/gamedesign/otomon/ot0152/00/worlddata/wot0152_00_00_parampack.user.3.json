@@ -1,0 +1,215 @@
+{
+  "resource_names": [
+    "Art/Motion/02_Enemy_Otomon/em152/ot152_f_bank.motbank"
+  ],
+  "children": [
+    {
+      "hash": 4121874154,
+      "name": "Art/Motion/02_Enemy_Otomon/em152/ot152_f_bank_meb.user"
+    },
+    {
+      "hash": 3607999196,
+      "name": "Art/Motion/02_Enemy_Otomon/em152/ot152_f_bank_mcb.user"
+    },
+    {
+      "hash": 1579081934,
+      "name": "Art/Motion/02_Enemy_Otomon/em_common/_Decorate/JointMap/em_common_JointGroup.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Otomon/Ot0152/XX/ActionData/WOt0152_General_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Otomon/CommonData/ActionData/WorldOtomonActionID_General.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Otomon/Ot0152/XX/ActionData/WOt0152_Jump_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Otomon/CommonData/ActionData/WorldOtomonActionID_Jump.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Otomon/CommonData/ActionData/WorldOtomonSubActionParam_General.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Otomon/CommonData/ActionData/WorldOtomonSubActionID_General.user"
+    },
+    {
+      "hash": 1220375138,
+      "name": "GameDesign/Otomon/CommonData/ActionData/WOtCommonDetectTerrainParam_L.user"
+    },
+    {
+      "hash": 3552660267,
+      "name": "GameDesign/Otomon/CommonData/WorldData/WorldOtomonSpeedTreePusherCollision.user"
+    },
+    {
+      "hash": 3532980529,
+      "name": "GameDesign/Otomon/Ot0152/XX/CommonData/Ot0152_BasicParam.user"
+    },
+    {
+      "hash": 2807315995,
+      "name": "GameDesign/Otomon/Ot0152/XX/WorldData/WOt0152_BasicParam.user"
+    },
+    {
+      "hash": 2157073278,
+      "name": "GameDesign/Otomon/CommonData/WorldData/WorldOtomonCommonParam.user"
+    },
+    {
+      "hash": 4621999,
+      "name": "GameDesign/AI/World/BTable/Otomon/TableAsset/World_OtomonCommonBTable.user"
+    },
+    {
+      "hash": 3292512421,
+      "name": "GameDesign/AI/World/BTable/Otomon/SettingData/World_OtomonBTableVariableList.user"
+    },
+    {
+      "hash": 4145928079,
+      "name": "GameDesign/Monster/mo152/IK/mo152_IkCtrlSetupParam.user"
+    },
+    {
+      "hash": 1051956217,
+      "name": "GameDesign/Otomon/CommonData/WorldData/WorldOtomonShellCreatorInfo.user"
+    },
+    {
+      "hash": 2493715047,
+      "name": "GameDesign/Otomon/Ot0152/XX/CameraData/WOt0152_CameraParam.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.WorldOtomonParamPack"
+    ],
+    "rsz": [
+      {
+        "_MotionBankAssetsList": [
+          {
+            "_MotionBank": "Art/Motion/02_Enemy_Otomon/em152/ot152_f_bank.motbank\u0000",
+            "_MotionExtendBank": {
+              "extern_path": "Art/Motion/02_Enemy_Otomon/em152/ot152_f_bank_meb.user"
+            },
+            "_MotionConnectBank": {
+              "extern_path": "Art/Motion/02_Enemy_Otomon/em152/ot152_f_bank_mcb.user"
+            },
+            "_Order": 0
+          }
+        ],
+        "_JointGroup": {
+          "extern_path": "Art/Motion/02_Enemy_Otomon/em_common/_Decorate/JointMap/em_common_JointGroup.user"
+        },
+        "_ActionDataSetHolder": {
+          "_DataSet_Base": [
+            {
+              "_Param": {
+                "extern_path": "GameDesign/Otomon/Ot0152/XX/ActionData/WOt0152_General_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "extern_path": "GameDesign/Otomon/CommonData/ActionData/WorldOtomonActionID_General.user"
+                },
+                "_ExportGuid": "08c022f1-fa2b-4bd9-b1dc-ed317692d28b"
+              }
+            },
+            {
+              "_Param": {
+                "extern_path": "GameDesign/Otomon/Ot0152/XX/ActionData/WOt0152_Jump_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "extern_path": "GameDesign/Otomon/CommonData/ActionData/WorldOtomonActionID_Jump.user"
+                },
+                "_ExportGuid": "a725aed5-dfc2-4a0d-b988-a80babf1937c"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "a725aed5-dfc2-4a0d-b988-a80babf1937c"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "a725aed5-dfc2-4a0d-b988-a80babf1937c"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "a725aed5-dfc2-4a0d-b988-a80babf1937c"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "a725aed5-dfc2-4a0d-b988-a80babf1937c"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "a725aed5-dfc2-4a0d-b988-a80babf1937c"
+              }
+            }
+          ],
+          "_DataSet_Sub": [
+            {
+              "_Param": {
+                "extern_path": "GameDesign/Otomon/CommonData/ActionData/WorldOtomonSubActionParam_General.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "extern_path": "GameDesign/Otomon/CommonData/ActionData/WorldOtomonSubActionID_General.user"
+                },
+                "_ExportGuid": "085f6eb4-964a-4ce6-83b6-e533bb7c4c02"
+              }
+            }
+          ]
+        },
+        "_DetectTerrainParam": {
+          "extern_path": "GameDesign/Otomon/CommonData/ActionData/WOtCommonDetectTerrainParam_L.user"
+        },
+        "_InertiaFbik": {},
+        "_FbikRigInfo": {},
+        "_SpeedTreeCollision": {
+          "extern_path": "GameDesign/Otomon/CommonData/WorldData/WorldOtomonSpeedTreePusherCollision.user"
+        },
+        "_WorldCharacterAnimationLodParam": {},
+        "_OtomonBasicParam": {
+          "extern_path": "GameDesign/Otomon/Ot0152/XX/CommonData/Ot0152_BasicParam.user"
+        },
+        "_WorldOtomonBasicParam": {
+          "extern_path": "GameDesign/Otomon/Ot0152/XX/WorldData/WOt0152_BasicParam.user"
+        },
+        "_WorldOtomonCommonParam": {
+          "extern_path": "GameDesign/Otomon/CommonData/WorldData/WorldOtomonCommonParam.user"
+        },
+        "_BTable": {
+          "extern_path": "GameDesign/AI/World/BTable/Otomon/TableAsset/World_OtomonCommonBTable.user"
+        },
+        "_BTableVariableList": {
+          "extern_path": "GameDesign/AI/World/BTable/Otomon/SettingData/World_OtomonBTableVariableList.user"
+        },
+        "_IkCtrlSetupParam": {
+          "extern_path": "GameDesign/Monster/mo152/IK/mo152_IkCtrlSetupParam.user"
+        },
+        "_ShellCreatorInfo": {
+          "extern_path": "GameDesign/Otomon/CommonData/WorldData/WorldOtomonShellCreatorInfo.user"
+        },
+        "_RideCameraParamList": {
+          "extern_path": "GameDesign/Otomon/Ot0152/XX/CameraData/WOt0152_CameraParam.user"
+        }
+      }
+    ]
+  }
+}

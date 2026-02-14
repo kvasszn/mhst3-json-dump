@@ -1,0 +1,53 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.WorldAnimalRareParam"
+    ],
+    "rsz": [
+      {
+        "_InteractCamWorkIDs": [
+          "PICK_AM7610_00",
+          "PICK_AM7610_01",
+          "PICK_AM7610_02",
+          "PICK_AM7610_02"
+        ],
+        "_EndCond": "ACTION_END",
+        "_DelayDispNPCGuideSec": 0.30000001192092896,
+        "_DemoPlayMinSec": 3.5,
+        "_InteractDemoGuideDatas": [
+          {
+            "_StageID": "st100",
+            "_GuideDatas": [
+              {
+                "_NpcGuideID": "Animal_GUID_01",
+                "_ValidMotIds": []
+              },
+              {
+                "_NpcGuideID": "Animal_GUID_02",
+                "_ValidMotIds": [
+                  153
+                ]
+              }
+            ]
+          },
+          {
+            "_StageID": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[1834912896]",
+            "_GuideDatas": [
+              {
+                "_NpcGuideID": "Animal_GUID_03",
+                "_ValidMotIds": []
+              },
+              {
+                "_NpcGuideID": "Animal_GUID_04",
+                "_ValidMotIds": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

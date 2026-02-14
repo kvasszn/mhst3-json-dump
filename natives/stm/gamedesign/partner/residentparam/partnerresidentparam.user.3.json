@@ -1,0 +1,84 @@
+{
+  "resource_names": [
+    "Art/Model/character/ch04/900_0000/ch04_900_0000.fbxskel",
+    "Art/Motion/03_Npc/01_VariationPack/02_Original_Bone/U2001/U2001_Ride_Bank.motbank"
+  ],
+  "children": [
+    {
+      "hash": 4121874154,
+      "name": "Art/Motion/03_Npc/01_VariationPack/02_Original_Bone/U2001/U2001_Ride_Bank_meb.user"
+    },
+    {
+      "hash": 3607999196,
+      "name": "Art/Motion/03_Npc/01_VariationPack/02_Original_Bone/U2001/U2001_Ride_Bank_mcb.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Partner/ActionData/RideGround/PN_RideGround_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Partner/ActionData/RideGround/PN_RideGround_ActionID.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Partner/ActionData/RideGround/PnCat_RideGround_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Partner/ActionData/RideGround/PnCat_RideGround_ActionID.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.PartnerResidentParam"
+    ],
+    "rsz": [
+      {
+        "_Skeleton": [
+          "Art/Model/character/ch04/900_0000/ch04_900_0000.fbxskel\u0000"
+        ],
+        "_MotionBankAssetsList": [
+          {
+            "_MotionBank": "Art/Motion/03_Npc/01_VariationPack/02_Original_Bone/U2001/U2001_Ride_Bank.motbank\u0000",
+            "_MotionExtendBank": {
+              "extern_path": "Art/Motion/03_Npc/01_VariationPack/02_Original_Bone/U2001/U2001_Ride_Bank_meb.user"
+            },
+            "_MotionConnectBank": {
+              "extern_path": "Art/Motion/03_Npc/01_VariationPack/02_Original_Bone/U2001/U2001_Ride_Bank_mcb.user"
+            },
+            "_Order": 0
+          }
+        ],
+        "_ActionDataSetHolder": {
+          "_DataSet_Base": [
+            {
+              "_Param": {
+                "extern_path": "GameDesign/Partner/ActionData/RideGround/PN_RideGround_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "extern_path": "GameDesign/Partner/ActionData/RideGround/PN_RideGround_ActionID.user"
+                },
+                "_ExportGuid": "268413f8-9392-4375-98ec-b4ace8918dee"
+              }
+            },
+            {
+              "_Param": {
+                "extern_path": "GameDesign/Partner/ActionData/RideGround/PnCat_RideGround_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "extern_path": "GameDesign/Partner/ActionData/RideGround/PnCat_RideGround_ActionID.user"
+                },
+                "_ExportGuid": "88218806-da6e-4ed9-bf01-bb069ff14227"
+              }
+            }
+          ],
+          "_DataSet_Sub": []
+        }
+      }
+    ]
+  }
+}

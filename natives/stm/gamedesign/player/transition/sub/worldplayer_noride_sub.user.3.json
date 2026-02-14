@@ -1,0 +1,299 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3874994759,
+      "name": "GameDesign/Player/Transition/Sub/Command/Cmd_Sub_PickItem_PickItem.user"
+    },
+    {
+      "hash": 3874994759,
+      "name": "GameDesign/Player/Transition/Sub/Command/Cmd_Sub_Call_Call.user"
+    },
+    {
+      "hash": 2341853568,
+      "name": "GameDesign/Player/Transition/Sub/Condition/Cond_Sub_Stand_ActionEndStandBase.user"
+    },
+    {
+      "hash": 2341853568,
+      "name": "GameDesign/Player/Transition/Sub/Condition/Cond_Sub_StandNoMot_ActionEnd.user"
+    },
+    {
+      "hash": 2341853568,
+      "name": "GameDesign/Player/Transition/Sub/Condition/Cond_Sub_OnlyCallStand_ActionEnd.user"
+    },
+    {
+      "hash": 2341853568,
+      "name": "GameDesign/Player/Transition/Sub/Condition/Cond_Sub_OnlyNoMotCallStand_ActionEnd.user"
+    },
+    {
+      "hash": 2341853568,
+      "name": "GameDesign/Player/Transition/Sub/Condition/Cond_Sub_Stand_ActionEnd.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.ActionTransitionTable"
+    ],
+    "rsz": [
+      {
+        "_ActionTable": [
+          {
+            "_ActionGuid": "ce6017b3-5d1e-41e1-a95a-79e795da5729",
+            "_TransitionPatternList": [
+              {
+                "_TransitionList": []
+              }
+            ]
+          },
+          {
+            "_ActionGuid": "42cfa636-f5c3-46a3-a5e7-9778a6dbec49",
+            "_TransitionPatternList": [
+              {
+                "_TransitionList": [
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Command/Cmd_Sub_PickItem_PickItem.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Command/Cmd_Sub_Call_Call.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "CALL"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_ActionGuid": "54887812-83fc-41bd-b0c9-823a2ba52382",
+            "_TransitionPatternList": [
+              {
+                "_TransitionList": []
+              }
+            ]
+          },
+          {
+            "_ActionGuid": "f7bc14c5-1fea-4ec7-886f-c4cec95bb8cb",
+            "_TransitionPatternList": [
+              {
+                "_TransitionList": [
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Command/Cmd_Sub_Call_Call.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "CALL"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_ActionGuid": "a48ba338-360b-42a6-b264-8eb9ee487e3f",
+            "_TransitionPatternList": [
+              {
+                "_TransitionList": []
+              }
+            ]
+          },
+          {
+            "_ActionGuid": "284cca1b-cd3b-43e2-b6be-1a70fa40aeb5",
+            "_TransitionPatternList": [
+              {
+                "_TransitionList": [
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Command/Cmd_Sub_Call_Call.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "CALL"
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Condition/Cond_Sub_Stand_ActionEndStandBase.user"
+                    },
+                    "_IsDisable": false
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Condition/Cond_Sub_StandNoMot_ActionEnd.user"
+                    },
+                    "_IsDisable": false
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Condition/Cond_Sub_OnlyCallStand_ActionEnd.user"
+                    },
+                    "_IsDisable": false
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Condition/Cond_Sub_OnlyNoMotCallStand_ActionEnd.user"
+                    },
+                    "_IsDisable": false
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Condition/Cond_Sub_Stand_ActionEnd.user"
+                    },
+                    "_IsDisable": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_ActionGuid": "724123d6-83f0-4517-99f6-3e99e285989e",
+            "_TransitionPatternList": [
+              {
+                "_TransitionList": [
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Command/Cmd_Sub_PickItem_PickItem.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Command/Cmd_Sub_Call_Call.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "CALL"
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Condition/Cond_Sub_Stand_ActionEndStandBase.user"
+                    },
+                    "_IsDisable": false
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Condition/Cond_Sub_StandNoMot_ActionEnd.user"
+                    },
+                    "_IsDisable": false
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Condition/Cond_Sub_OnlyCallStand_ActionEnd.user"
+                    },
+                    "_IsDisable": false
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Condition/Cond_Sub_OnlyNoMotCallStand_ActionEnd.user"
+                    },
+                    "_IsDisable": false
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Condition/Cond_Sub_Stand_ActionEnd.user"
+                    },
+                    "_IsDisable": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_ActionGuid": "94ba4554-96ee-4f62-be3d-41ba1f09fc2b",
+            "_TransitionPatternList": [
+              {
+                "_TransitionList": [
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Command/Cmd_Sub_PickItem_PickItem.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Condition/Cond_Sub_Stand_ActionEndStandBase.user"
+                    },
+                    "_IsDisable": false
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Condition/Cond_Sub_StandNoMot_ActionEnd.user"
+                    },
+                    "_IsDisable": false
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Condition/Cond_Sub_OnlyCallStand_ActionEnd.user"
+                    },
+                    "_IsDisable": false
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Condition/Cond_Sub_OnlyNoMotCallStand_ActionEnd.user"
+                    },
+                    "_IsDisable": false
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Condition/Cond_Sub_Stand_ActionEnd.user"
+                    },
+                    "_IsDisable": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_ActionGuid": "7a1c2af4-4d5e-4dcd-ba17-708f79033711",
+            "_TransitionPatternList": [
+              {
+                "_TransitionList": [
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Command/Cmd_Sub_PickItem_PickItem.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Condition/Cond_Sub_Stand_ActionEndStandBase.user"
+                    },
+                    "_IsDisable": false
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Condition/Cond_Sub_StandNoMot_ActionEnd.user"
+                    },
+                    "_IsDisable": false
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Condition/Cond_Sub_OnlyCallStand_ActionEnd.user"
+                    },
+                    "_IsDisable": false
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Condition/Cond_Sub_OnlyNoMotCallStand_ActionEnd.user"
+                    },
+                    "_IsDisable": false
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Sub/Condition/Cond_Sub_Stand_ActionEnd.user"
+                    },
+                    "_IsDisable": false
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

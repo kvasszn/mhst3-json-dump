@@ -1,0 +1,119 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "ace.user_data.ActionID"
+    ],
+    "rsz": [
+      {
+        "_ActionIDArray": {
+          "_DataArray": [
+            {
+              "_Class": "cNone\u0000",
+              "_InstanceGuid": "fbd0a827-626a-4efb-826f-7f94100859a9",
+              "_OverrideOwnerClass": false,
+              "_BaseActionGuid": "00000000-0000-0000-0000-000000000000",
+              "_UpperGuid": "00000000-0000-0000-0000-000000000000",
+              "_LowerGuid": "b2465cef-abde-4600-90d4-215fe683f39a"
+            },
+            {
+              "_Class": "cIdleDefaultSwim\u0000",
+              "_InstanceGuid": "b2465cef-abde-4600-90d4-215fe683f39a",
+              "_OverrideOwnerClass": false,
+              "_BaseActionGuid": "00000000-0000-0000-0000-000000000000",
+              "_UpperGuid": "fbd0a827-626a-4efb-826f-7f94100859a9",
+              "_LowerGuid": "e02fec13-6c63-4581-8ff7-5b0bfcda8473"
+            },
+            {
+              "_Class": "cIdleSwim\u0000",
+              "_InstanceGuid": "e02fec13-6c63-4581-8ff7-5b0bfcda8473",
+              "_OverrideOwnerClass": false,
+              "_BaseActionGuid": "00000000-0000-0000-0000-000000000000",
+              "_UpperGuid": "b2465cef-abde-4600-90d4-215fe683f39a",
+              "_LowerGuid": "0d99cc48-7a31-4155-8009-1664ff63258d"
+            },
+            {
+              "_Class": "cMoveSwim\u0000",
+              "_InstanceGuid": "0d99cc48-7a31-4155-8009-1664ff63258d",
+              "_OverrideOwnerClass": false,
+              "_BaseActionGuid": "00000000-0000-0000-0000-000000000000",
+              "_UpperGuid": "e02fec13-6c63-4581-8ff7-5b0bfcda8473",
+              "_LowerGuid": "b3b89890-a722-4c0a-be83-f693f666344f"
+            },
+            {
+              "_Class": "cChaseSwim\u0000",
+              "_InstanceGuid": "b3b89890-a722-4c0a-be83-f693f666344f",
+              "_OverrideOwnerClass": false,
+              "_BaseActionGuid": "00000000-0000-0000-0000-000000000000",
+              "_UpperGuid": "0d99cc48-7a31-4155-8009-1664ff63258d",
+              "_LowerGuid": "210228e9-5182-4381-9432-6c4a53aa57da"
+            },
+            {
+              "_Class": "cThreatSwim\u0000",
+              "_InstanceGuid": "210228e9-5182-4381-9432-6c4a53aa57da",
+              "_OverrideOwnerClass": false,
+              "_BaseActionGuid": "00000000-0000-0000-0000-000000000000",
+              "_UpperGuid": "b3b89890-a722-4c0a-be83-f693f666344f",
+              "_LowerGuid": "3f00d61b-87ca-4796-a85e-d424d2e481c5"
+            },
+            {
+              "_Class": "cDamageMinSwim\u0000",
+              "_InstanceGuid": "3f00d61b-87ca-4796-a85e-d424d2e481c5",
+              "_OverrideOwnerClass": false,
+              "_BaseActionGuid": "00000000-0000-0000-0000-000000000000",
+              "_UpperGuid": "210228e9-5182-4381-9432-6c4a53aa57da",
+              "_LowerGuid": "a668f99f-b347-4c38-8887-893c96eb0267"
+            },
+            {
+              "_Class": "cBlowDamageSwim\u0000",
+              "_InstanceGuid": "a668f99f-b347-4c38-8887-893c96eb0267",
+              "_OverrideOwnerClass": false,
+              "_BaseActionGuid": "00000000-0000-0000-0000-000000000000",
+              "_UpperGuid": "3f00d61b-87ca-4796-a85e-d424d2e481c5",
+              "_LowerGuid": "02893545-d522-4b8f-9f81-7a93e187a95f"
+            },
+            {
+              "_Class": "cDieSwim\u0000",
+              "_InstanceGuid": "02893545-d522-4b8f-9f81-7a93e187a95f",
+              "_OverrideOwnerClass": false,
+              "_BaseActionGuid": "00000000-0000-0000-0000-000000000000",
+              "_UpperGuid": "a668f99f-b347-4c38-8887-893c96eb0267",
+              "_LowerGuid": "d56a7732-648a-4883-8e15-cd3a6e928f17"
+            },
+            {
+              "_Class": "cDeadSwim\u0000",
+              "_InstanceGuid": "d56a7732-648a-4883-8e15-cd3a6e928f17",
+              "_OverrideOwnerClass": false,
+              "_BaseActionGuid": "00000000-0000-0000-0000-000000000000",
+              "_UpperGuid": "02893545-d522-4b8f-9f81-7a93e187a95f",
+              "_LowerGuid": "20b957e2-6171-4e99-8e87-cb56c1d0ff6d"
+            },
+            {
+              "_Class": "cViewPointSwim\u0000",
+              "_InstanceGuid": "20b957e2-6171-4e99-8e87-cb56c1d0ff6d",
+              "_OverrideOwnerClass": false,
+              "_BaseActionGuid": "00000000-0000-0000-0000-000000000000",
+              "_UpperGuid": "d56a7732-648a-4883-8e15-cd3a6e928f17",
+              "_LowerGuid": "00000000-0000-0000-0000-000000000000"
+            }
+          ]
+        },
+        "_ExportSettingArray": {
+          "_DataArray": [
+            {
+              "_Guid": "7c7e04cd-04de-44ba-b476-38084686cfc1",
+              "_ClassName": "WorldEnemyAction_Swim\u0000",
+              "_ActionCategory": 1
+            }
+          ]
+        },
+        "_BaseActionID": {
+          "_ActionID": {},
+          "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+        }
+      }
+    ]
+  }
+}

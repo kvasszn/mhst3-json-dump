@@ -1,0 +1,102 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.snd_user_data.SoundMissionMusicActionData"
+    ],
+    "rsz": [
+      {
+        "_MainStoryTermActions": [
+          {
+            "_IsCheckTerm": true,
+            "_MainStoryFlagBegin": {
+              "_Value": "M_1D0"
+            },
+            "_MainStoryFlagEnd": {
+              "_Value": "M_4B0"
+            },
+            "_Actions": [
+              {
+                "_TriggerIdWithUserCue": 4294967295,
+                "_Action": {
+                  "_Value": 1
+                },
+                "_StateGroupId": 730459410,
+                "_StateId": 788884573,
+                "_TriggerId": 4294967295,
+                "_DelayTime": 0.0
+              }
+            ]
+          },
+          {
+            "_IsCheckTerm": false,
+            "_MainStoryFlagBegin": {
+              "_Value": "M_5A0_42"
+            },
+            "_MainStoryFlagEnd": {
+              "_Value": "INVALID"
+            },
+            "_Actions": [
+              {
+                "_TriggerIdWithUserCue": 4294967295,
+                "_Action": {
+                  "_Value": 1
+                },
+                "_StateGroupId": 730459410,
+                "_StateId": 788884573,
+                "_TriggerId": 4294967295,
+                "_DelayTime": 0.0
+              }
+            ]
+          },
+          {
+            "_IsCheckTerm": false,
+            "_MainStoryFlagBegin": {
+              "_Value": "CHARA_MAKE"
+            },
+            "_MainStoryFlagEnd": {
+              "_Value": "INVALID"
+            },
+            "_Actions": [
+              {
+                "_TriggerIdWithUserCue": 4294967295,
+                "_Action": {
+                  "_Value": 1
+                },
+                "_StateGroupId": 730459410,
+                "_StateId": 3011204530,
+                "_TriggerId": 4294967295,
+                "_DelayTime": 0.0
+              }
+            ]
+          }
+        ],
+        "_SideStoryTermActions": [
+          {
+            "_IsCheckTerm": false,
+            "_SideStoryFlagBegin": {
+              "_Value": "CHARA_MAKE"
+            },
+            "_SideStoryFlagEnd": {
+              "_Value": "INVALID"
+            },
+            "_Actions": [
+              {
+                "_TriggerIdWithUserCue": 4294967295,
+                "_Action": {
+                  "_Value": 1
+                },
+                "_StateGroupId": 730459410,
+                "_StateId": 3011204530,
+                "_TriggerId": 4294967295,
+                "_DelayTime": 0.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

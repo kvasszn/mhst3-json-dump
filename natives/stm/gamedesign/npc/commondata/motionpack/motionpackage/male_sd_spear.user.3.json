@@ -1,0 +1,61 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2347932537,
+      "name": "GameDesign/NPC/CommonData/MotionPack/BasePack/Base_Stand.user"
+    },
+    {
+      "hash": 1599746443,
+      "name": "GameDesign/NPC/CommonData/MotionPack/JobPack/Male/Male_Sd_Spear.user"
+    },
+    {
+      "hash": 3494296308,
+      "name": "GameDesign/NPC/CommonData/MotionPack/HoldPack/Male_Sd_SpearTraining.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.NpcMotionPackage"
+    ],
+    "rsz": [
+      {
+        "_BaseMotionPack": {
+          "extern_path": "GameDesign/NPC/CommonData/MotionPack/BasePack/Base_Stand.user"
+        },
+        "_JobMotionPack": {
+          "extern_path": "GameDesign/NPC/CommonData/MotionPack/JobPack/Male/Male_Sd_Spear.user"
+        },
+        "_HoldMotionPack": {
+          "extern_path": "GameDesign/NPC/CommonData/MotionPack/HoldPack/Male_Sd_SpearTraining.user"
+        },
+        "_IsUseMirror": false,
+        "_VariationSetting": {
+          "_IsNoUseVariation": true,
+          "_LoopCount_Var1": 4,
+          "_LoopCount_Var2": 4,
+          "_LoopCount_Var3": 4,
+          "_LoopCount_Var4": 4
+        },
+        "_GimmickOption": {
+          "_GimmickLinkType": "NONE",
+          "STRUCT__PosOffsetFromGimmick__HasValue": false,
+          "STRUCT__PosOffsetFromGimmick__Value": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "STRUCT__RotOffsetFromGimmick__HasValue": false,
+          "STRUCT__RotOffsetFromGimmick__Value": 0.0
+        },
+        "_IsSyncMotionFrame": true,
+        "_IsSyncRiderMotion": false,
+        "_SoundRangeOption": {
+          "_IsUseSoundRange": true
+        }
+      }
+    ]
+  }
+}

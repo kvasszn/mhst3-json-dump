@@ -1,0 +1,112 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.BowBottleData"
+    ],
+    "rsz": [
+      {
+        "_ParamList": [
+          {
+            "_BottleType": "POISON",
+            "_BottleCategory": "COND",
+            "_SetStatusType": {
+              "_Value": "SKL_STATUS_POISON"
+            },
+            "_StatusActiveTurn": 3
+          },
+          {
+            "_BottleType": "PARALYSIS",
+            "_BottleCategory": "COND",
+            "_SetStatusType": {
+              "_Value": "SKL_STATUS_PARALYSIS"
+            },
+            "_StatusActiveTurn": 3
+          },
+          {
+            "_BottleType": "SLEEP",
+            "_BottleCategory": "COND",
+            "_SetStatusType": {
+              "_Value": "SKL_STATUS_SLEEP"
+            },
+            "_StatusActiveTurn": 3
+          },
+          {
+            "_BottleType": "BOMB",
+            "_BottleCategory": "COND",
+            "_SetStatusType": {
+              "_Value": "SKL_STATUS_BLASTBLIGHT"
+            },
+            "_StatusActiveTurn": 3
+          },
+          {
+            "_BottleType": "VITALITY",
+            "_BottleCategory": "VITALITY",
+            "_SetStatusType": {
+              "_Value": "SKL_STATUS_NONE"
+            },
+            "_StatusActiveTurn": 0
+          },
+          {
+            "_BottleType": "LACERATION",
+            "_BottleCategory": "COND",
+            "_SetStatusType": {
+              "_Value": "SKL_STATUS_BLEEDING"
+            },
+            "_StatusActiveTurn": 3
+          },
+          {
+            "_BottleType": "FLASH",
+            "_BottleCategory": "COND",
+            "_SetStatusType": {
+              "_Value": "SKL_STATUS_BLINDING"
+            },
+            "_StatusActiveTurn": 3
+          },
+          {
+            "_BottleType": "STRENGTH",
+            "_BottleCategory": "STRENGTH",
+            "_SetStatusType": {
+              "_Value": "SKL_STATUS_NONE"
+            },
+            "_StatusActiveTurn": 0
+          },
+          {
+            "_BottleType": "ATK_DOWN",
+            "_BottleCategory": "DEBUFF",
+            "_SetStatusType": {
+              "_Value": "SKL_STATUS_ALL_ATK_DOWN"
+            },
+            "_StatusActiveTurn": 1
+          },
+          {
+            "_BottleType": "DEF_DOWN",
+            "_BottleCategory": "DEBUFF",
+            "_SetStatusType": {
+              "_Value": "SKL_STATUS_ALL_DEF_DOWN"
+            },
+            "_StatusActiveTurn": 1
+          },
+          {
+            "_BottleType": "HITRATE_DOWN",
+            "_BottleCategory": "DEBUFF",
+            "_SetStatusType": {
+              "_Value": "SKL_STATUS_HITRATE_DOWN"
+            },
+            "_StatusActiveTurn": 1
+          },
+          {
+            "_BottleType": "AVOIDRATE_DOWN",
+            "_BottleCategory": "DEBUFF",
+            "_SetStatusType": {
+              "_Value": "SKL_STATUS_EVADERATE_DOWN"
+            },
+            "_StatusActiveTurn": 1
+          }
+        ]
+      }
+    ]
+  }
+}

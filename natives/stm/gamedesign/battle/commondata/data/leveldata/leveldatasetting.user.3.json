@@ -1,0 +1,70 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 767131356,
+      "name": "GameDesign/Battle/CommonData/Data/LevelData/EmLevelBaseExp.user"
+    },
+    {
+      "hash": 557869070,
+      "name": "GameDesign/Battle/CommonData/Data/LevelData/LevelDiffExpBonus.user"
+    },
+    {
+      "hash": 2494888797,
+      "name": "GameDesign/Battle/CommonData/Data/LevelData/LevelExpRankData.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.LevelDataSetting"
+    ],
+    "rsz": [
+      {
+        "_EmLevelBaseExp": {
+          "extern_path": "GameDesign/Battle/CommonData/Data/LevelData/EmLevelBaseExp.user"
+        },
+        "_LevelDiffExpBonus": {
+          "extern_path": "GameDesign/Battle/CommonData/Data/LevelData/LevelDiffExpBonus.user"
+        },
+        "_LevelExpRankData": {
+          "extern_path": "GameDesign/Battle/CommonData/Data/LevelData/LevelExpRankData.user"
+        },
+        "_ProgressEnemyMaxLv": [
+          {
+            "_EmIDs": [
+              "EM1501_00_00",
+              "EM1501_00_01"
+            ],
+            "_ProgressLvDatas": [
+              {
+                "_StoryFlag": "CHARA_MAKE",
+                "_MaxLv": 16
+              },
+              {
+                "_StoryFlag": "M_1F0",
+                "_MaxLv": 28
+              },
+              {
+                "_StoryFlag": "M_2C0",
+                "_MaxLv": 40
+              },
+              {
+                "_StoryFlag": "M_3C0",
+                "_MaxLv": 52
+              },
+              {
+                "_StoryFlag": "M_4B0",
+                "_MaxLv": 98
+              },
+              {
+                "_StoryFlag": "M_5B0",
+                "_MaxLv": 99
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

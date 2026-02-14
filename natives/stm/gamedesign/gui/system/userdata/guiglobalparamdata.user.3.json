@@ -1,0 +1,4791 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3513117266,
+      "name": "GameDesign/GUI/Battle/UserData/BgTypeToBgNum.user"
+    },
+    {
+      "hash": 695698300,
+      "name": "GameDesign/GUI/Common/UserData/GUI030530UserData.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.GUIGlobalParamData"
+    ],
+    "rsz": [
+      {
+        "PadParam": {
+          "_StickScrollBarType": 2,
+          "_StickScrollBarSpeed": 0.5,
+          "_StickButtonThreshold": 0.5,
+          "_StickScrollAngle": 65.0,
+          "_StickScrollDeadZone": 0.5,
+          "_PadRepeatTime": 100.0,
+          "_PadRepeatTimeForSlider": 10.0
+        },
+        "MouseParam": {
+          "_MapDragSensitivity": 0.05000000074505806,
+          "_MapDragRawThreshold": 0.005499999970197678,
+          "_MapDragMoveMin": 6.0
+        },
+        "KeyboardParam": {
+          "_MkbRepeatTime": 100.0,
+          "_MkbRepeatTimeForSlider": 30.0
+        },
+        "ActionHelpOffset": 2.0999999046325684,
+        "TalkActionHelpOffset": [
+          150.0,
+          0.4000000059604645,
+          0.0,
+          0.0
+        ],
+        "NpcTalkActionHelpOffset": -70.0,
+        "ActionHelpDuplicateScreenOffset": [
+          -92.0,
+          90.0,
+          0.0,
+          0.0
+        ],
+        "EncountBlurMinTime": 0.5,
+        "EncountBlurMaxTime": 2.0,
+        "EncountBlurPower": 30.0,
+        "BattleEscapeChargeTime": 1.0,
+        "InfoLogDispTime": 0.800000011920929,
+        "_GUI030314Param": {
+          "_InfoLogDispMaxTime": 4.0,
+          "_InfoLogDispMinTime": 2.0
+        },
+        "MessageInfoDispTime": 5.0,
+        "InfoIntervalTime": 0.0,
+        "NPCGuideDispTime": 3.5,
+        "NPCGuideIntervalTime": 0.4000000059604645,
+        "NpcTalkBalloonIntervalTime": 2.0,
+        "NpcTalkBallonIconPos": [
+          3.0,
+          -45.0,
+          0.0,
+          0.0
+        ],
+        "_guideData": {
+          "_sizeMinMaxDist": [
+            100,
+            500
+          ],
+          "_sizeMinMax": [
+            0.699999988079071,
+            1.0
+          ],
+          "_alpha": 0.6000000238418579,
+          "_limitHeightMaxOffset": 5.0,
+          "_limitHeightMinOffset": 3.5,
+          "_DispAngle": 14.0,
+          "_HeightMoveRate": 0.44999998807907104
+        },
+        "_viewModeParam": {
+          "_viewModeCenterLength": 40.0,
+          "_TutorialviewModeCenterLength": 400.0,
+          "_viewModeRayLength": 2500.0,
+          "_viewModeWallDeg": 60.0,
+          "_sizeMinMaxDist": [
+            200,
+            1000
+          ],
+          "_sizeMinMax": [
+            1.2000000476837158,
+            1.2999999523162842
+          ],
+          "_pinIconDeletableAreaSize": [
+            25.0,
+            200.0,
+            0.0,
+            0.0
+          ]
+        },
+        "BattleResultWaitTime": 1.5,
+        "BattleResultLvupSpeed": 4.0,
+        "_TrialLvWaitTime": 2.0,
+        "_areaNameDispTime": 3.0,
+        "_RegionNameDispTime": 2.5,
+        "BattleLineParamData": {
+          "BattleLineOffsetY": 0.0,
+          "OneWayLineOffset": 0.0,
+          "OneWayLineLength": 0.0,
+          "StraightLineLength": 8.050000190734863,
+          "CharacterOffset": 0.0,
+          "LineLengthRate": 1.0
+        },
+        "BattleLogDispTime": 3.0,
+        "MoveUpTime": 0.30000001192092896,
+        "MoveUpDistance": 110.0,
+        "BattleLogEaseType": "InOutBack",
+        "BattleWinDispTime": 1.5,
+        "BattleWinPointUpMaxTime": 0.029999999329447746,
+        "STRUCT__predatorEffectDist_Item1": 20.0,
+        "STRUCT__predatorEffectDist_Item2": 50.0,
+        "STRUCT__predatorEffectWaitTime_Item1": 0.25,
+        "STRUCT__predatorEffectWaitTime_Item2": 1.0,
+        "_AllyGaugeGUILayoutData": {
+          "_LayoutDataList": [
+            {
+              "_DataList": [
+                {
+                  "_PlGaugeOffset": 170.0,
+                  "_OtGaugeOffset": -339.0,
+                  "_GaugePos": 960.0,
+                  "_RideOffset": 95.0
+                }
+              ]
+            },
+            {
+              "_DataList": [
+                {
+                  "_PlGaugeOffset": 170.0,
+                  "_OtGaugeOffset": -339.0,
+                  "_GaugePos": 480.0,
+                  "_RideOffset": 95.0
+                },
+                {
+                  "_PlGaugeOffset": -339.0,
+                  "_OtGaugeOffset": 170.0,
+                  "_GaugePos": 1440.0,
+                  "_RideOffset": -95.0
+                }
+              ]
+            }
+          ]
+        },
+        "_EmGaugeGUILayoutData": {
+          "_DefaultHeightPos": 60.0,
+          "_OffsetData_BossBattle_L": {
+            "_Offset": [
+              -210.0,
+              10.0,
+              0.0,
+              0.0
+            ]
+          },
+          "_OffsetData_BossBattle_M": {
+            "_Offset": [
+              -130.0,
+              10.0,
+              0.0,
+              0.0
+            ]
+          },
+          "_OffsetData_BossBattle_S": {
+            "_Offset": [
+              0.0,
+              10.0,
+              0.0,
+              0.0
+            ]
+          },
+          "_LayoutDataList": [
+            {
+              "_DataList": [
+                {
+                  "_GaugePos": 863.0
+                }
+              ]
+            },
+            {
+              "_DataList": [
+                {
+                  "_GaugePos": 450.0
+                },
+                {
+                  "_GaugePos": 1250.0
+                }
+              ]
+            },
+            {
+              "_DataList": [
+                {
+                  "_GaugePos": 300.0
+                },
+                {
+                  "_GaugePos": 863.0
+                },
+                {
+                  "_GaugePos": 1416.0
+                }
+              ]
+            }
+          ]
+        },
+        "BattleSkillNameLetterSpaceRate": 0.05000000074505806,
+        "_BreakGaugeOffset": 40.0,
+        "_BreakGaugeTailOffset": 35.0,
+        "_BreakGaugeDamageSpeed": 5.0,
+        "_BreakGaugeHealSpeed": 8.0,
+        "_BreakGaugeHealSpeed_Center": 3.799999952316284,
+        "_BreakGaugeCenterWaitHealTime": 1,
+        "_StGameWinAnimationFinishFrame": 100,
+        "_StGameLoseAnimationFinishFrame": 100,
+        "_StGameDrawAnimationFinishFrame": 100,
+        "_StGameResultTextAnimationStartFrame": 70,
+        "_StGameDrawTextAnimationStartFrame": 55,
+        "_StGameResultTextDispFrame": 40,
+        "_UnisonAttackAnimationFinishFrame": 50,
+        "_DoubleActionAnimationFinishFrame": 80,
+        "_FadeAnimationMaxFrame": 30,
+        "HpGaugeDecreaseStartTime": 0.30000001192092896,
+        "DamageUI_OffsetX": 100,
+        "DamageUI_OffsetY": 100,
+        "_DamageDispTime": 0.30000001192092896,
+        "_CenterDamageDispTime": 1.0,
+        "_LastCenterDamageDispTime": 0.20000000298023224,
+        "_TargetCursorParam": {
+          "_CursorPosHeightRate": 0.5,
+          "_MaxHeight": 370.0
+        },
+        "_HitMarkParam": {
+          "_HitMarkHeightRate": 0.800000011920929
+        },
+        "_StatusIconRotationWaitTime": 1.0,
+        "_BgTypeToBgNum": {
+          "extern_path": "GameDesign/GUI/Battle/UserData/BgTypeToBgNum.user"
+        },
+        "_CommonButtonAssignPos": [
+          30.0,
+          1047.0,
+          0.0,
+          0.0
+        ],
+        "_itemPorchLayout": {
+          "_defSize": 4823355202042593280,
+          "_contentSize": 4776067405955203072,
+          "_OffsetCat": 20.0,
+          "_OffsetDefault": 30.0
+        },
+        "_FormidableEnemyIconParam": {
+          "_YellowIconLv": 5,
+          "_RedIconLv": 10,
+          "_Distance": 90.0,
+          "_Offset": 4.300000190734863,
+          "_SizeMinMaxDist": [
+            5,
+            34
+          ],
+          "_SizeMinMax": [
+            0.699999988079071,
+            1.0
+          ],
+          "_QuestOfs": 25.0,
+          "_DataList": [
+            {
+              "_EmSize": "S",
+              "_Offset": [
+                0.0,
+                15.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "_EmSize": "M",
+              "_Offset": [
+                0.0,
+                -35.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "_EmSize": "M_TALL",
+              "_Offset": [
+                0.0,
+                -50.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "_EmSize": "L",
+              "_Offset": [
+                0.0,
+                -50.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "_EmSize": "L_TALL",
+              "_Offset": [
+                0.0,
+                -70.0,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "_EmDataList": []
+        },
+        "_SideStoryCompleteTime": 4.0,
+        "_PoogieRaceGUIParam": {
+          "CountDownWaitFrame": 190,
+          "ReverseMessageDispTime": 2.0,
+          "WinMessageDispTime": 2.0,
+          "MapTexSize": 4894709108649590784,
+          "IconTexSize": 4781696905473949696,
+          "MapOffset": [
+            -141.0,
+            -136.0,
+            0.0,
+            0.0
+          ]
+        },
+        "_FieldMinimapParam": {
+          "_ZoomRatio": 8.0,
+          "_ZoomUpRatio": 20.0,
+          "_DungeonZoomRatio": 7.0,
+          "_DungeonZoomUpRatio": 12.0,
+          "_VillageZoomRatio": 6.0,
+          "_VillageZoomUpRatio": 11.0,
+          "_ZoomCaveRatio": 15.0,
+          "_ZoomUpCaveRatio": 25.0,
+          "_MainAlpha": 122,
+          "_FootPrintDistance": 120.0,
+          "_TriggerKeyTime": 0.25,
+          "_GuideIconAlpha": 122,
+          "_GuideIconDifLength": 150,
+          "_UnVeilSize": 4805340803523149824,
+          "_UnveilCircleInterval": 32
+        },
+        "_MenumapParam": {
+          "_PlIconSize": 40,
+          "_IconSize": 45,
+          "_MaxTexSize": 4988721750892838912,
+          "_MinTexSize": 4938619205026676736,
+          "_InitPos": [
+            100.0,
+            -240.0,
+            0.0,
+            0.0
+          ],
+          "_InitZoomRate": 0.75,
+          "_MapMoveMinLimit": 14212093789895098368,
+          "_MapMoveMaxLimit": 5015954454899007488,
+          "_StickThreshhold": 0.30000001192092896,
+          "_CursorSpeed": 1080.0,
+          "_MouseCursorSpeed": 1.0,
+          "_CursorSpeedMax": 1500.0,
+          "_CursorSpeedMin": 480.0,
+          "_CursorMapMoveOfs": [
+            960.0,
+            540.0,
+            0.0,
+            0.0
+          ],
+          "_CursorMoveLimitMin": [
+            960.0,
+            540.0,
+            0.0,
+            0.0
+          ],
+          "_CursorMoveLimitMax": [
+            960.0,
+            540.0,
+            0.0,
+            0.0
+          ],
+          "_CursorIconDist": 35.0,
+          "_ZoomSpeed": 120,
+          "_ZoomSpeed_Guide": 20,
+          "_PinSetDialogDispSec": 1.0,
+          "_PadIconAttractParam": {
+            "_AttractRadius": 30.0,
+            "_AttractSpeed": 450.0,
+            "_AttractCoef": 30.0
+          },
+          "_KeyboardIconAttractParam": {
+            "_AttractRadius": 30.0,
+            "_AttractSpeed": 450.0,
+            "_AttractCoef": 30.0
+          },
+          "_MouseIconAttractParam": {
+            "_AttractRadius": 30.0,
+            "_AttractSpeed": 450.0,
+            "_AttractCoef": 30.0
+          }
+        },
+        "_RegionMapParam": {
+          "_OrderedDataList": [
+            {
+              "_IsMainStage": true,
+              "_IsOtherArea": false,
+              "_StageId": "st100",
+              "_AreaId": "NONE"
+            },
+            {
+              "_IsMainStage": true,
+              "_IsOtherArea": false,
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[884165440]",
+              "_AreaId": "NONE"
+            },
+            {
+              "_IsMainStage": true,
+              "_IsOtherArea": false,
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[1834912896]",
+              "_AreaId": "NONE"
+            },
+            {
+              "_IsMainStage": true,
+              "_IsOtherArea": false,
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[1491992832]",
+              "_AreaId": "NONE"
+            },
+            {
+              "_IsMainStage": false,
+              "_IsOtherArea": false,
+              "_StageId": "dg100",
+              "_AreaId": "A003"
+            },
+            {
+              "_IsMainStage": false,
+              "_IsOtherArea": false,
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[-1988936320]",
+              "_AreaId": "B000"
+            },
+            {
+              "_IsMainStage": false,
+              "_IsOtherArea": false,
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[537209216]",
+              "_AreaId": "B002"
+            },
+            {
+              "_IsMainStage": false,
+              "_IsOtherArea": false,
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[1139618688]",
+              "_AreaId": "C000"
+            },
+            {
+              "_IsMainStage": false,
+              "_IsOtherArea": false,
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[569959616]",
+              "_AreaId": "C002"
+            },
+            {
+              "_IsMainStage": false,
+              "_IsOtherArea": false,
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[-2115178880]",
+              "_AreaId": "D002"
+            },
+            {
+              "_IsMainStage": false,
+              "_IsOtherArea": false,
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[-107086272]",
+              "_AreaId": "A001"
+            },
+            {
+              "_IsMainStage": false,
+              "_IsOtherArea": false,
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[1600700416]",
+              "_AreaId": "B000"
+            },
+            {
+              "_IsMainStage": false,
+              "_IsOtherArea": false,
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[262072832]",
+              "_AreaId": "C001"
+            },
+            {
+              "_IsMainStage": false,
+              "_IsOtherArea": false,
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[1307689216]",
+              "_AreaId": "D000"
+            },
+            {
+              "_IsMainStage": false,
+              "_IsOtherArea": true,
+              "_StageId": "bc110",
+              "_AreaId": "NONE"
+            },
+            {
+              "_IsMainStage": false,
+              "_IsOtherArea": true,
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[1431998336]",
+              "_AreaId": "NONE"
+            },
+            {
+              "_IsMainStage": false,
+              "_IsOtherArea": true,
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[-874226944]",
+              "_AreaId": "NONE"
+            },
+            {
+              "_IsMainStage": false,
+              "_IsOtherArea": true,
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[1025871552]",
+              "_AreaId": "NONE"
+            }
+          ]
+        },
+        "_WorldMapParam": {
+          "_RegionData": [
+            {
+              "_Id": "R0",
+              "_IconUVSeqNo": 33
+            },
+            {
+              "_Id": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[1061872000]",
+              "_IconUVSeqNo": 34
+            },
+            {
+              "_Id": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[1928367104]",
+              "_IconUVSeqNo": 35
+            },
+            {
+              "_Id": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[-1514327552]",
+              "_IconUVSeqNo": 36
+            }
+          ]
+        },
+        "_MenuMapIconFilterData": {
+          "_DataList": [
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": false,
+              "_IconType": "PLAYER",
+              "_Order": 10,
+              "_Name": "ccb68936-7c08-4a8a-b584-197521c109d0"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": false,
+              "_IconType": "OTOMON",
+              "_Order": 20,
+              "_Name": "4090f72a-f9f8-4398-ac39-b2b8d4f0209b"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "RANGER",
+              "_Order": 30,
+              "_Name": "55665214-0efd-476a-b84f-8cfc6122c2e5"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "TALK_NPC",
+              "_Order": 40,
+              "_Name": "2eb8bdc0-59f5-4138-88fc-49b7405203cb"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "NO_TALK_NPC",
+              "_Order": 50,
+              "_Name": "40ce2def-8b34-45d4-a898-3ff5bf88963b"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "START_POINT",
+              "_Order": 1060,
+              "_Name": "ca68a02a-86e8-4673-be7f-6296cd4f42c7"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "PRIORITIZED_SUBQUEST_AVAILABLE",
+              "_Order": 1011,
+              "_Name": "c8f42d6f-c68d-45df-a18f-6cb34d10a009"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "MAIN_STORY_GUIDE",
+              "_Order": 1010,
+              "_Name": "692ba50f-8c26-4e29-a9c1-9ed334b22559"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "SIDE_STORY_GUIDE",
+              "_Order": 1010,
+              "_Name": "692ba50f-8c26-4e29-a9c1-9ed334b22559"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": false,
+              "_IconType": "PIN_RED",
+              "_Order": 1050,
+              "_Name": "7748a054-5b73-4a39-a109-06f24ad93209"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": false,
+              "_IconType": "PIN_BLUE",
+              "_Order": 1050,
+              "_Name": "7748a054-5b73-4a39-a109-06f24ad93209"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": false,
+              "_IconType": "PIN_GREEN",
+              "_Order": 1050,
+              "_Name": "7748a054-5b73-4a39-a109-06f24ad93209"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": false,
+              "_IconType": "PIN_YELLOW",
+              "_Order": 1050,
+              "_Name": "7748a054-5b73-4a39-a109-06f24ad93209"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "SUBQUEST_TARGET",
+              "_Order": 1030,
+              "_Name": "c8f42d6f-c68d-45df-a18f-6cb34d10a009"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "SIDE_STORY_START",
+              "_Order": 1040,
+              "_Name": "9735a15c-c4e4-4b4e-8f00-7246fcda1bce"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "SUBQUEST_AVAILABLE",
+              "_Order": 1020,
+              "_Name": "ca95e245-f22f-4985-8fe1-df4a3aecc066"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "ENEMY",
+              "_Order": 5040,
+              "_Name": "46f8f17a-9647-4b44-bfc7-7301a4f38625"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "PETRIFIED",
+              "_Order": 5030,
+              "_Name": "2b338749-e184-4503-89e8-619789103f80"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "PREDATOR",
+              "_Order": 5020,
+              "_Name": "091a99ca-4d8a-4b5d-af8c-98d3c86e90fa"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "ELDER",
+              "_Order": 5010,
+              "_Name": "2d68f645-7df9-4373-b3ac-80576bcd9cf3"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": false,
+              "_IconType": "BC110",
+              "_Order": 3010,
+              "_Name": "c18b282d-2f8d-4a03-b709-e0d18b133253"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": false,
+              "_IconType": "BC210",
+              "_Order": 3020,
+              "_Name": "aa948722-6fa3-4924-aea7-a98bce3a38b8"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": false,
+              "_IconType": "BC310",
+              "_Order": 3030,
+              "_Name": "2ce373a9-6fe7-43b3-9892-5220cd2d790d"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": false,
+              "_IconType": "ENTER",
+              "_Order": 3040,
+              "_Name": "c70e6b98-4ead-4a2e-81bb-b51cd764a63e"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "NEST_N",
+              "_Order": 3056,
+              "_Name": "a0e91f2d-36bd-4190-aeb1-1be0b839b34d"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "NEST_R",
+              "_Order": 3054,
+              "_Name": "1a1a0fa6-3d63-4ef4-8504-c9168de3b004"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "NEST_SR",
+              "_Order": 3052,
+              "_Name": "ef6ed486-3e40-4499-9b4b-85f2c56aa0b4"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "NEST_RH",
+              "_Order": 3050,
+              "_Name": "d1399f3d-685d-4951-9776-260660ff11bc"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "NEST_ED",
+              "_Order": 3060,
+              "_Name": "1cc3c662-566d-4f62-bc19-81498ad93321"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": true,
+              "_IconType": "GRASS",
+              "_Order": 4010,
+              "_Name": "14c3b310-85f8-4dcb-8411-c6100446cfbf"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": true,
+              "_IconType": "MUSHROOM",
+              "_Order": 4020,
+              "_Name": "4d8e3667-940f-4446-b6fc-14413bc10021"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": true,
+              "_IconType": "FRUIT",
+              "_Order": 4030,
+              "_Name": "87823200-7fef-42eb-8b0d-94c30cc14ca4"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": true,
+              "_IconType": "HONEY",
+              "_Order": 4040,
+              "_Name": "d1fc4665-819f-4d6e-95c3-113bec81e8b4"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": true,
+              "_IconType": "MINERAL",
+              "_Order": 4050,
+              "_Name": "8cbfdba5-3169-4dd9-83d8-25ace54e7221"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": true,
+              "_IconType": "BONE",
+              "_Order": 4060,
+              "_Name": "9c137af8-627d-4ad5-b2bc-aa3fd2f1d6a1"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": true,
+              "_IconType": "SPIDER_WEB",
+              "_Order": 4070,
+              "_Name": "ac6089d6-9582-4042-a296-fefb4149a285"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": true,
+              "_IconType": "BUG",
+              "_Order": 4080,
+              "_Name": "0bcceafa-9225-4fdf-8ccc-a1b8e3a611e7"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": true,
+              "_IconType": "JUNK",
+              "_Order": 4090,
+              "_Name": "ace1eb68-7bc5-4d89-8329-a3dcb4032e1f"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": true,
+              "_IconType": "KIRAKIRA",
+              "_Order": 4100,
+              "_Name": "25536541-7f10-446c-8fd8-c37a10d375fa"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": true,
+              "_IconType": "CHEST",
+              "_Order": 4110,
+              "_Name": "550de8f0-5631-4572-a0cb-efdd213897af"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": true,
+              "_IconType": "AIR_SMALL",
+              "_Order": 4150,
+              "_Name": "1dfbd501-8664-4a49-98ed-e2db1eb1061f"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": true,
+              "_IconType": "AIR_BIG",
+              "_Order": 4160,
+              "_Name": "cb359db5-79af-4f3d-af6b-b0cdbc7c06cd"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": true,
+              "_IconType": "BIG_TREE",
+              "_Order": 4120,
+              "_Name": "ba635a5b-92b6-4e13-833e-a9114058fe1e"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": true,
+              "_IconType": "BIG_ROCK",
+              "_Order": 4140,
+              "_Name": "80e73d52-6249-493b-9b41-a57b35af3002"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "VIEW_POINT",
+              "_Order": 2090,
+              "_Name": "d956bd5b-389c-485a-9156-90647c5ab5b5"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": false,
+              "_IconType": "SUB_CAMP",
+              "_Order": 2010,
+              "_Name": "560fefb3-73e0-44d5-a0c2-3dfb40fea1d8"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": false,
+              "_IconType": "NEKO_TAXI",
+              "_Order": 2020,
+              "_Name": "7e4f4fba-69f9-4064-a270-0d3dd41530f2"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "STABLE",
+              "_Order": 2030,
+              "_Name": "28b47ed7-b5be-4c45-b1a3-4c4c0bbd1ab3"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "EQUIP",
+              "_Order": 2040,
+              "_Name": "fbf06cbb-f8a4-4fdd-b282-27873fdf698e"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "SHOP",
+              "_Order": 2050,
+              "_Name": "ac79892a-d8c5-46d7-a0d2-ddbea266132e"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "GENERAL_SHOP",
+              "_Order": 2060,
+              "_Name": "3ac9ad63-a91e-417b-bde2-e56daf15b973"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "ITEM_BOX",
+              "_Order": 2070,
+              "_Name": "5dfe396f-b649-40bd-b264-64429bc10f74"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "KITCHEN",
+              "_Order": 2080,
+              "_Name": "2eb08c5b-3544-49ee-81e9-36e26e06b6c5"
+            },
+            {
+              "_IsDispCollect": false,
+              "_IsCollectIcon": false,
+              "_IconType": "SUBQUEST_COMPLETE",
+              "_Order": 1040,
+              "_Name": "f3482626-6e29-4863-a6b5-e5d37c7ad6ec"
+            },
+            {
+              "_IsDispCollect": true,
+              "_IsCollectIcon": false,
+              "_IconType": "NEKOTAXI_LIMIT",
+              "_Order": 2025,
+              "_Name": "86690fa2-a8ca-4aa6-a91e-e75a1e580ec4"
+            }
+          ]
+        },
+        "_MapVeilInitData": {
+          "_DataList": [
+            {
+              "_StageId": "st100",
+              "_MapIndexList": [
+                [
+                  16,
+                  12
+                ],
+                [
+                  17,
+                  12
+                ],
+                [
+                  18,
+                  12
+                ],
+                [
+                  16,
+                  13
+                ],
+                [
+                  17,
+                  13
+                ],
+                [
+                  18,
+                  13
+                ],
+                [
+                  16,
+                  14
+                ],
+                [
+                  17,
+                  14
+                ],
+                [
+                  18,
+                  14
+                ],
+                [
+                  16,
+                  15
+                ],
+                [
+                  17,
+                  15
+                ],
+                [
+                  18,
+                  15
+                ]
+              ]
+            }
+          ]
+        },
+        "_MapVeilViewpointAreaData": {
+          "_DataList": [
+            {
+              "_ViewpointId": "VIEWPOINT_00",
+              "_AreaIdList": [
+                "A002",
+                "A003"
+              ],
+              "_MapGridIndexList": [
+                [
+                  8,
+                  12
+                ],
+                [
+                  8,
+                  13
+                ],
+                [
+                  9,
+                  9
+                ],
+                [
+                  9,
+                  12
+                ],
+                [
+                  9,
+                  13
+                ],
+                [
+                  9,
+                  14
+                ],
+                [
+                  10,
+                  8
+                ],
+                [
+                  10,
+                  9
+                ],
+                [
+                  10,
+                  10
+                ],
+                [
+                  10,
+                  11
+                ],
+                [
+                  10,
+                  12
+                ],
+                [
+                  10,
+                  13
+                ],
+                [
+                  10,
+                  14
+                ],
+                [
+                  10,
+                  15
+                ],
+                [
+                  10,
+                  16
+                ],
+                [
+                  10,
+                  18
+                ],
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  9
+                ],
+                [
+                  11,
+                  10
+                ],
+                [
+                  11,
+                  11
+                ],
+                [
+                  11,
+                  12
+                ],
+                [
+                  11,
+                  13
+                ],
+                [
+                  11,
+                  14
+                ],
+                [
+                  11,
+                  15
+                ],
+                [
+                  11,
+                  16
+                ],
+                [
+                  11,
+                  17
+                ],
+                [
+                  11,
+                  18
+                ],
+                [
+                  11,
+                  19
+                ],
+                [
+                  12,
+                  9
+                ],
+                [
+                  12,
+                  10
+                ],
+                [
+                  12,
+                  11
+                ],
+                [
+                  12,
+                  12
+                ],
+                [
+                  12,
+                  13
+                ],
+                [
+                  12,
+                  14
+                ],
+                [
+                  12,
+                  15
+                ],
+                [
+                  12,
+                  16
+                ],
+                [
+                  12,
+                  17
+                ],
+                [
+                  12,
+                  18
+                ],
+                [
+                  12,
+                  19
+                ],
+                [
+                  12,
+                  20
+                ],
+                [
+                  13,
+                  9
+                ],
+                [
+                  13,
+                  10
+                ],
+                [
+                  13,
+                  11
+                ],
+                [
+                  13,
+                  12
+                ],
+                [
+                  13,
+                  13
+                ],
+                [
+                  13,
+                  14
+                ],
+                [
+                  13,
+                  15
+                ],
+                [
+                  13,
+                  16
+                ],
+                [
+                  13,
+                  17
+                ],
+                [
+                  13,
+                  18
+                ],
+                [
+                  13,
+                  19
+                ],
+                [
+                  13,
+                  20
+                ],
+                [
+                  14,
+                  10
+                ],
+                [
+                  14,
+                  11
+                ],
+                [
+                  14,
+                  12
+                ],
+                [
+                  14,
+                  13
+                ],
+                [
+                  14,
+                  14
+                ],
+                [
+                  14,
+                  15
+                ],
+                [
+                  14,
+                  16
+                ],
+                [
+                  14,
+                  17
+                ],
+                [
+                  14,
+                  18
+                ],
+                [
+                  14,
+                  19
+                ],
+                [
+                  15,
+                  9
+                ],
+                [
+                  15,
+                  10
+                ],
+                [
+                  15,
+                  11
+                ],
+                [
+                  15,
+                  12
+                ],
+                [
+                  15,
+                  13
+                ],
+                [
+                  15,
+                  14
+                ],
+                [
+                  15,
+                  15
+                ],
+                [
+                  15,
+                  16
+                ],
+                [
+                  15,
+                  17
+                ],
+                [
+                  15,
+                  18
+                ],
+                [
+                  15,
+                  19
+                ],
+                [
+                  16,
+                  9
+                ],
+                [
+                  16,
+                  10
+                ],
+                [
+                  16,
+                  11
+                ],
+                [
+                  16,
+                  12
+                ],
+                [
+                  16,
+                  13
+                ],
+                [
+                  16,
+                  14
+                ],
+                [
+                  16,
+                  15
+                ],
+                [
+                  16,
+                  16
+                ],
+                [
+                  16,
+                  17
+                ],
+                [
+                  16,
+                  18
+                ],
+                [
+                  16,
+                  19
+                ],
+                [
+                  17,
+                  9
+                ],
+                [
+                  17,
+                  10
+                ],
+                [
+                  17,
+                  11
+                ],
+                [
+                  17,
+                  12
+                ],
+                [
+                  17,
+                  13
+                ],
+                [
+                  17,
+                  14
+                ],
+                [
+                  17,
+                  15
+                ],
+                [
+                  17,
+                  16
+                ],
+                [
+                  17,
+                  17
+                ],
+                [
+                  17,
+                  18
+                ],
+                [
+                  17,
+                  19
+                ],
+                [
+                  18,
+                  7
+                ],
+                [
+                  18,
+                  8
+                ],
+                [
+                  18,
+                  9
+                ],
+                [
+                  18,
+                  10
+                ],
+                [
+                  18,
+                  11
+                ],
+                [
+                  18,
+                  12
+                ],
+                [
+                  18,
+                  13
+                ],
+                [
+                  18,
+                  14
+                ],
+                [
+                  18,
+                  15
+                ],
+                [
+                  18,
+                  16
+                ],
+                [
+                  18,
+                  17
+                ],
+                [
+                  18,
+                  18
+                ],
+                [
+                  19,
+                  6
+                ],
+                [
+                  19,
+                  7
+                ],
+                [
+                  19,
+                  8
+                ],
+                [
+                  19,
+                  9
+                ],
+                [
+                  19,
+                  10
+                ],
+                [
+                  19,
+                  11
+                ],
+                [
+                  19,
+                  12
+                ],
+                [
+                  19,
+                  13
+                ],
+                [
+                  19,
+                  14
+                ],
+                [
+                  19,
+                  15
+                ],
+                [
+                  20,
+                  6
+                ],
+                [
+                  20,
+                  7
+                ],
+                [
+                  20,
+                  8
+                ],
+                [
+                  20,
+                  9
+                ],
+                [
+                  20,
+                  10
+                ],
+                [
+                  20,
+                  12
+                ],
+                [
+                  20,
+                  13
+                ],
+                [
+                  20,
+                  14
+                ],
+                [
+                  21,
+                  9
+                ],
+                [
+                  21,
+                  10
+                ],
+                [
+                  22,
+                  9
+                ],
+                [
+                  22,
+                  10
+                ],
+                [
+                  23,
+                  9
+                ],
+                [
+                  12,
+                  7
+                ],
+                [
+                  12,
+                  8
+                ],
+                [
+                  13,
+                  7
+                ],
+                [
+                  13,
+                  8
+                ]
+              ]
+            },
+            {
+              "_ViewpointId": "VIEWPOINT_01",
+              "_AreaIdList": [
+                "A000"
+              ],
+              "_MapGridIndexList": [
+                [
+                  19,
+                  11
+                ],
+                [
+                  19,
+                  12
+                ],
+                [
+                  19,
+                  15
+                ],
+                [
+                  19,
+                  16
+                ],
+                [
+                  19,
+                  17
+                ],
+                [
+                  18,
+                  15
+                ],
+                [
+                  18,
+                  16
+                ],
+                [
+                  18,
+                  17
+                ],
+                [
+                  19,
+                  18
+                ],
+                [
+                  19,
+                  19
+                ],
+                [
+                  19,
+                  20
+                ],
+                [
+                  18,
+                  20
+                ],
+                [
+                  20,
+                  10
+                ],
+                [
+                  20,
+                  11
+                ],
+                [
+                  20,
+                  12
+                ],
+                [
+                  20,
+                  13
+                ],
+                [
+                  20,
+                  14
+                ],
+                [
+                  20,
+                  15
+                ],
+                [
+                  20,
+                  16
+                ],
+                [
+                  20,
+                  17
+                ],
+                [
+                  20,
+                  18
+                ],
+                [
+                  20,
+                  19
+                ],
+                [
+                  20,
+                  20
+                ],
+                [
+                  20,
+                  21
+                ],
+                [
+                  21,
+                  10
+                ],
+                [
+                  21,
+                  11
+                ],
+                [
+                  21,
+                  12
+                ],
+                [
+                  21,
+                  13
+                ],
+                [
+                  21,
+                  14
+                ],
+                [
+                  21,
+                  15
+                ],
+                [
+                  21,
+                  16
+                ],
+                [
+                  21,
+                  17
+                ],
+                [
+                  21,
+                  18
+                ],
+                [
+                  21,
+                  19
+                ],
+                [
+                  21,
+                  20
+                ],
+                [
+                  21,
+                  21
+                ],
+                [
+                  22,
+                  10
+                ],
+                [
+                  22,
+                  11
+                ],
+                [
+                  22,
+                  12
+                ],
+                [
+                  22,
+                  13
+                ],
+                [
+                  22,
+                  14
+                ],
+                [
+                  22,
+                  15
+                ],
+                [
+                  22,
+                  16
+                ],
+                [
+                  22,
+                  17
+                ],
+                [
+                  22,
+                  18
+                ],
+                [
+                  22,
+                  19
+                ],
+                [
+                  22,
+                  20
+                ],
+                [
+                  23,
+                  9
+                ],
+                [
+                  23,
+                  10
+                ],
+                [
+                  23,
+                  11
+                ],
+                [
+                  23,
+                  12
+                ],
+                [
+                  23,
+                  13
+                ],
+                [
+                  23,
+                  14
+                ],
+                [
+                  23,
+                  15
+                ],
+                [
+                  23,
+                  16
+                ],
+                [
+                  23,
+                  17
+                ],
+                [
+                  23,
+                  18
+                ],
+                [
+                  23,
+                  19
+                ],
+                [
+                  23,
+                  20
+                ],
+                [
+                  24,
+                  10
+                ],
+                [
+                  24,
+                  11
+                ],
+                [
+                  24,
+                  12
+                ],
+                [
+                  24,
+                  13
+                ],
+                [
+                  24,
+                  14
+                ],
+                [
+                  24,
+                  15
+                ],
+                [
+                  24,
+                  16
+                ],
+                [
+                  24,
+                  17
+                ],
+                [
+                  24,
+                  18
+                ],
+                [
+                  24,
+                  19
+                ],
+                [
+                  25,
+                  11
+                ],
+                [
+                  25,
+                  12
+                ],
+                [
+                  25,
+                  13
+                ],
+                [
+                  25,
+                  14
+                ],
+                [
+                  25,
+                  15
+                ],
+                [
+                  25,
+                  16
+                ],
+                [
+                  25,
+                  17
+                ],
+                [
+                  26,
+                  16
+                ],
+                [
+                  26,
+                  17
+                ],
+                [
+                  18,
+                  19
+                ],
+                [
+                  26,
+                  13
+                ]
+              ]
+            },
+            {
+              "_ViewpointId": "VIEWPOINT_02",
+              "_AreaIdList": [
+                "A001"
+              ],
+              "_MapGridIndexList": [
+                [
+                  6,
+                  18
+                ],
+                [
+                  6,
+                  19
+                ],
+                [
+                  6,
+                  20
+                ],
+                [
+                  7,
+                  17
+                ],
+                [
+                  7,
+                  18
+                ],
+                [
+                  7,
+                  19
+                ],
+                [
+                  7,
+                  20
+                ],
+                [
+                  7,
+                  21
+                ],
+                [
+                  8,
+                  17
+                ],
+                [
+                  8,
+                  18
+                ],
+                [
+                  8,
+                  19
+                ],
+                [
+                  8,
+                  20
+                ],
+                [
+                  9,
+                  14
+                ],
+                [
+                  9,
+                  15
+                ],
+                [
+                  9,
+                  16
+                ],
+                [
+                  9,
+                  17
+                ],
+                [
+                  10,
+                  14
+                ],
+                [
+                  10,
+                  15
+                ],
+                [
+                  10,
+                  16
+                ],
+                [
+                  10,
+                  17
+                ],
+                [
+                  10,
+                  18
+                ],
+                [
+                  10,
+                  19
+                ],
+                [
+                  10,
+                  20
+                ],
+                [
+                  10,
+                  21
+                ],
+                [
+                  11,
+                  19
+                ],
+                [
+                  11,
+                  20
+                ],
+                [
+                  11,
+                  21
+                ],
+                [
+                  11,
+                  22
+                ],
+                [
+                  12,
+                  19
+                ],
+                [
+                  12,
+                  20
+                ],
+                [
+                  12,
+                  21
+                ],
+                [
+                  12,
+                  22
+                ],
+                [
+                  13,
+                  19
+                ],
+                [
+                  13,
+                  20
+                ],
+                [
+                  13,
+                  21
+                ],
+                [
+                  14,
+                  19
+                ],
+                [
+                  14,
+                  20
+                ],
+                [
+                  14,
+                  21
+                ],
+                [
+                  15,
+                  19
+                ],
+                [
+                  15,
+                  20
+                ],
+                [
+                  15,
+                  21
+                ],
+                [
+                  15,
+                  22
+                ],
+                [
+                  16,
+                  19
+                ],
+                [
+                  16,
+                  20
+                ],
+                [
+                  16,
+                  21
+                ],
+                [
+                  16,
+                  22
+                ],
+                [
+                  16,
+                  23
+                ],
+                [
+                  16,
+                  24
+                ],
+                [
+                  17,
+                  19
+                ],
+                [
+                  17,
+                  20
+                ],
+                [
+                  17,
+                  21
+                ],
+                [
+                  17,
+                  22
+                ],
+                [
+                  17,
+                  23
+                ],
+                [
+                  17,
+                  24
+                ],
+                [
+                  18,
+                  17
+                ],
+                [
+                  18,
+                  18
+                ],
+                [
+                  18,
+                  19
+                ],
+                [
+                  18,
+                  20
+                ],
+                [
+                  18,
+                  21
+                ],
+                [
+                  18,
+                  22
+                ],
+                [
+                  18,
+                  23
+                ],
+                [
+                  18,
+                  24
+                ],
+                [
+                  19,
+                  20
+                ],
+                [
+                  19,
+                  21
+                ],
+                [
+                  19,
+                  22
+                ],
+                [
+                  19,
+                  23
+                ],
+                [
+                  20,
+                  20
+                ],
+                [
+                  20,
+                  21
+                ],
+                [
+                  20,
+                  22
+                ],
+                [
+                  21,
+                  21
+                ],
+                [
+                  19,
+                  17
+                ],
+                [
+                  19,
+                  18
+                ],
+                [
+                  19,
+                  19
+                ],
+                [
+                  11,
+                  17
+                ],
+                [
+                  11,
+                  18
+                ],
+                [
+                  17,
+                  18
+                ]
+              ]
+            },
+            {
+              "_ViewpointId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[-1119180544]",
+              "_AreaIdList": [
+                "B001"
+              ],
+              "_MapGridIndexList": [
+                [
+                  7,
+                  12
+                ],
+                [
+                  7,
+                  13
+                ],
+                [
+                  8,
+                  12
+                ],
+                [
+                  8,
+                  13
+                ],
+                [
+                  8,
+                  14
+                ],
+                [
+                  8,
+                  15
+                ],
+                [
+                  8,
+                  16
+                ],
+                [
+                  9,
+                  14
+                ],
+                [
+                  9,
+                  15
+                ],
+                [
+                  9,
+                  16
+                ],
+                [
+                  9,
+                  17
+                ],
+                [
+                  10,
+                  15
+                ],
+                [
+                  10,
+                  16
+                ],
+                [
+                  10,
+                  17
+                ],
+                [
+                  11,
+                  15
+                ],
+                [
+                  11,
+                  16
+                ],
+                [
+                  12,
+                  15
+                ],
+                [
+                  12,
+                  16
+                ],
+                [
+                  12,
+                  17
+                ],
+                [
+                  12,
+                  18
+                ],
+                [
+                  12,
+                  19
+                ],
+                [
+                  13,
+                  15
+                ],
+                [
+                  13,
+                  16
+                ],
+                [
+                  13,
+                  17
+                ],
+                [
+                  13,
+                  18
+                ],
+                [
+                  13,
+                  19
+                ],
+                [
+                  13,
+                  20
+                ],
+                [
+                  13,
+                  21
+                ],
+                [
+                  14,
+                  15
+                ],
+                [
+                  14,
+                  16
+                ],
+                [
+                  14,
+                  17
+                ],
+                [
+                  14,
+                  18
+                ],
+                [
+                  14,
+                  19
+                ],
+                [
+                  14,
+                  20
+                ],
+                [
+                  14,
+                  21
+                ],
+                [
+                  15,
+                  15
+                ],
+                [
+                  15,
+                  16
+                ],
+                [
+                  15,
+                  17
+                ],
+                [
+                  15,
+                  18
+                ],
+                [
+                  15,
+                  19
+                ],
+                [
+                  15,
+                  20
+                ],
+                [
+                  16,
+                  17
+                ],
+                [
+                  16,
+                  18
+                ],
+                [
+                  16,
+                  19
+                ],
+                [
+                  16,
+                  20
+                ],
+                [
+                  17,
+                  17
+                ],
+                [
+                  17,
+                  18
+                ],
+                [
+                  17,
+                  19
+                ]
+              ]
+            },
+            {
+              "_ViewpointId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[-1701664896]",
+              "_AreaIdList": [
+                "B002"
+              ],
+              "_MapGridIndexList": [
+                [
+                  8,
+                  12
+                ],
+                [
+                  8,
+                  13
+                ],
+                [
+                  8,
+                  14
+                ],
+                [
+                  9,
+                  11
+                ],
+                [
+                  9,
+                  12
+                ],
+                [
+                  9,
+                  13
+                ],
+                [
+                  9,
+                  14
+                ],
+                [
+                  9,
+                  15
+                ],
+                [
+                  10,
+                  11
+                ],
+                [
+                  10,
+                  12
+                ],
+                [
+                  10,
+                  13
+                ],
+                [
+                  10,
+                  14
+                ],
+                [
+                  10,
+                  15
+                ],
+                [
+                  11,
+                  11
+                ],
+                [
+                  11,
+                  12
+                ],
+                [
+                  11,
+                  13
+                ],
+                [
+                  11,
+                  14
+                ],
+                [
+                  11,
+                  15
+                ],
+                [
+                  12,
+                  11
+                ],
+                [
+                  12,
+                  12
+                ],
+                [
+                  12,
+                  13
+                ],
+                [
+                  12,
+                  14
+                ],
+                [
+                  12,
+                  15
+                ],
+                [
+                  13,
+                  11
+                ],
+                [
+                  13,
+                  12
+                ],
+                [
+                  13,
+                  13
+                ],
+                [
+                  13,
+                  14
+                ],
+                [
+                  13,
+                  15
+                ],
+                [
+                  13,
+                  16
+                ],
+                [
+                  14,
+                  12
+                ],
+                [
+                  14,
+                  13
+                ],
+                [
+                  14,
+                  14
+                ],
+                [
+                  14,
+                  15
+                ],
+                [
+                  14,
+                  16
+                ],
+                [
+                  13,
+                  10
+                ],
+                [
+                  14,
+                  10
+                ],
+                [
+                  14,
+                  11
+                ],
+                [
+                  12,
+                  10
+                ]
+              ]
+            },
+            {
+              "_ViewpointId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[307647200]",
+              "_AreaIdList": [
+                "B000",
+                "B003"
+              ],
+              "_MapGridIndexList": [
+                [
+                  13,
+                  8
+                ],
+                [
+                  13,
+                  9
+                ],
+                [
+                  13,
+                  10
+                ],
+                [
+                  14,
+                  8
+                ],
+                [
+                  14,
+                  9
+                ],
+                [
+                  13,
+                  21
+                ],
+                [
+                  13,
+                  23
+                ],
+                [
+                  13,
+                  24
+                ],
+                [
+                  13,
+                  25
+                ],
+                [
+                  14,
+                  10
+                ],
+                [
+                  14,
+                  11
+                ],
+                [
+                  14,
+                  12
+                ],
+                [
+                  14,
+                  13
+                ],
+                [
+                  14,
+                  14
+                ],
+                [
+                  14,
+                  15
+                ],
+                [
+                  14,
+                  20
+                ],
+                [
+                  14,
+                  21
+                ],
+                [
+                  14,
+                  22
+                ],
+                [
+                  14,
+                  23
+                ],
+                [
+                  14,
+                  24
+                ],
+                [
+                  14,
+                  25
+                ],
+                [
+                  15,
+                  8
+                ],
+                [
+                  15,
+                  9
+                ],
+                [
+                  15,
+                  10
+                ],
+                [
+                  15,
+                  11
+                ],
+                [
+                  15,
+                  12
+                ],
+                [
+                  15,
+                  13
+                ],
+                [
+                  15,
+                  14
+                ],
+                [
+                  15,
+                  15
+                ],
+                [
+                  15,
+                  16
+                ],
+                [
+                  15,
+                  17
+                ],
+                [
+                  15,
+                  20
+                ],
+                [
+                  15,
+                  21
+                ],
+                [
+                  15,
+                  22
+                ],
+                [
+                  15,
+                  23
+                ],
+                [
+                  15,
+                  24
+                ],
+                [
+                  16,
+                  8
+                ],
+                [
+                  16,
+                  9
+                ],
+                [
+                  16,
+                  10
+                ],
+                [
+                  16,
+                  11
+                ],
+                [
+                  16,
+                  12
+                ],
+                [
+                  16,
+                  13
+                ],
+                [
+                  16,
+                  14
+                ],
+                [
+                  16,
+                  15
+                ],
+                [
+                  16,
+                  16
+                ],
+                [
+                  16,
+                  17
+                ],
+                [
+                  16,
+                  18
+                ],
+                [
+                  16,
+                  19
+                ],
+                [
+                  16,
+                  20
+                ],
+                [
+                  16,
+                  21
+                ],
+                [
+                  16,
+                  22
+                ],
+                [
+                  16,
+                  23
+                ],
+                [
+                  16,
+                  24
+                ],
+                [
+                  17,
+                  8
+                ],
+                [
+                  17,
+                  9
+                ],
+                [
+                  17,
+                  10
+                ],
+                [
+                  17,
+                  11
+                ],
+                [
+                  17,
+                  12
+                ],
+                [
+                  17,
+                  13
+                ],
+                [
+                  17,
+                  14
+                ],
+                [
+                  17,
+                  15
+                ],
+                [
+                  17,
+                  16
+                ],
+                [
+                  17,
+                  17
+                ],
+                [
+                  17,
+                  18
+                ],
+                [
+                  17,
+                  19
+                ],
+                [
+                  17,
+                  20
+                ],
+                [
+                  17,
+                  21
+                ],
+                [
+                  17,
+                  22
+                ],
+                [
+                  17,
+                  23
+                ],
+                [
+                  17,
+                  24
+                ],
+                [
+                  17,
+                  25
+                ],
+                [
+                  18,
+                  8
+                ],
+                [
+                  18,
+                  9
+                ],
+                [
+                  18,
+                  10
+                ],
+                [
+                  18,
+                  11
+                ],
+                [
+                  18,
+                  12
+                ],
+                [
+                  18,
+                  13
+                ],
+                [
+                  18,
+                  14
+                ],
+                [
+                  18,
+                  15
+                ],
+                [
+                  18,
+                  16
+                ],
+                [
+                  18,
+                  17
+                ],
+                [
+                  18,
+                  18
+                ],
+                [
+                  18,
+                  19
+                ],
+                [
+                  18,
+                  20
+                ],
+                [
+                  18,
+                  21
+                ],
+                [
+                  18,
+                  22
+                ],
+                [
+                  18,
+                  23
+                ],
+                [
+                  18,
+                  24
+                ],
+                [
+                  18,
+                  25
+                ],
+                [
+                  18,
+                  26
+                ],
+                [
+                  19,
+                  10
+                ],
+                [
+                  19,
+                  11
+                ],
+                [
+                  19,
+                  12
+                ],
+                [
+                  19,
+                  13
+                ],
+                [
+                  19,
+                  14
+                ],
+                [
+                  19,
+                  15
+                ],
+                [
+                  19,
+                  16
+                ],
+                [
+                  19,
+                  17
+                ],
+                [
+                  19,
+                  18
+                ],
+                [
+                  19,
+                  19
+                ],
+                [
+                  19,
+                  20
+                ],
+                [
+                  19,
+                  21
+                ],
+                [
+                  19,
+                  22
+                ],
+                [
+                  19,
+                  23
+                ],
+                [
+                  19,
+                  24
+                ],
+                [
+                  19,
+                  25
+                ],
+                [
+                  20,
+                  11
+                ],
+                [
+                  20,
+                  12
+                ],
+                [
+                  20,
+                  13
+                ],
+                [
+                  20,
+                  14
+                ],
+                [
+                  20,
+                  15
+                ],
+                [
+                  20,
+                  16
+                ],
+                [
+                  20,
+                  17
+                ],
+                [
+                  20,
+                  18
+                ],
+                [
+                  20,
+                  19
+                ],
+                [
+                  20,
+                  20
+                ],
+                [
+                  20,
+                  21
+                ],
+                [
+                  20,
+                  22
+                ],
+                [
+                  20,
+                  23
+                ],
+                [
+                  21,
+                  12
+                ],
+                [
+                  21,
+                  13
+                ],
+                [
+                  21,
+                  14
+                ],
+                [
+                  21,
+                  17
+                ],
+                [
+                  21,
+                  18
+                ],
+                [
+                  21,
+                  20
+                ],
+                [
+                  21,
+                  21
+                ],
+                [
+                  21,
+                  22
+                ],
+                [
+                  22,
+                  20
+                ],
+                [
+                  22,
+                  21
+                ],
+                [
+                  22,
+                  22
+                ]
+              ]
+            },
+            {
+              "_ViewpointId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[240969648]",
+              "_AreaIdList": [
+                "C001"
+              ],
+              "_MapGridIndexList": [
+                [
+                  17,
+                  13
+                ],
+                [
+                  17,
+                  14
+                ],
+                [
+                  17,
+                  15
+                ],
+                [
+                  17,
+                  16
+                ],
+                [
+                  18,
+                  12
+                ],
+                [
+                  18,
+                  13
+                ],
+                [
+                  18,
+                  14
+                ],
+                [
+                  18,
+                  15
+                ],
+                [
+                  18,
+                  16
+                ],
+                [
+                  18,
+                  17
+                ],
+                [
+                  19,
+                  12
+                ],
+                [
+                  19,
+                  13
+                ],
+                [
+                  19,
+                  14
+                ],
+                [
+                  19,
+                  15
+                ],
+                [
+                  19,
+                  16
+                ],
+                [
+                  19,
+                  17
+                ],
+                [
+                  19,
+                  18
+                ],
+                [
+                  20,
+                  10
+                ],
+                [
+                  20,
+                  11
+                ],
+                [
+                  20,
+                  12
+                ],
+                [
+                  20,
+                  13
+                ],
+                [
+                  20,
+                  14
+                ],
+                [
+                  20,
+                  15
+                ],
+                [
+                  20,
+                  16
+                ],
+                [
+                  20,
+                  17
+                ],
+                [
+                  20,
+                  18
+                ],
+                [
+                  21,
+                  10
+                ],
+                [
+                  21,
+                  11
+                ],
+                [
+                  21,
+                  12
+                ],
+                [
+                  21,
+                  13
+                ],
+                [
+                  21,
+                  14
+                ],
+                [
+                  21,
+                  15
+                ],
+                [
+                  21,
+                  16
+                ],
+                [
+                  21,
+                  17
+                ],
+                [
+                  21,
+                  18
+                ],
+                [
+                  22,
+                  10
+                ],
+                [
+                  22,
+                  11
+                ],
+                [
+                  22,
+                  12
+                ],
+                [
+                  22,
+                  13
+                ],
+                [
+                  22,
+                  14
+                ],
+                [
+                  22,
+                  15
+                ],
+                [
+                  22,
+                  16
+                ],
+                [
+                  22,
+                  17
+                ],
+                [
+                  22,
+                  18
+                ],
+                [
+                  25,
+                  13
+                ],
+                [
+                  25,
+                  14
+                ],
+                [
+                  23,
+                  9
+                ],
+                [
+                  23,
+                  10
+                ],
+                [
+                  23,
+                  11
+                ],
+                [
+                  23,
+                  12
+                ],
+                [
+                  23,
+                  13
+                ],
+                [
+                  23,
+                  14
+                ],
+                [
+                  23,
+                  15
+                ],
+                [
+                  23,
+                  16
+                ],
+                [
+                  23,
+                  17
+                ],
+                [
+                  23,
+                  18
+                ],
+                [
+                  24,
+                  9
+                ],
+                [
+                  24,
+                  10
+                ],
+                [
+                  24,
+                  11
+                ],
+                [
+                  24,
+                  12
+                ],
+                [
+                  24,
+                  13
+                ],
+                [
+                  24,
+                  14
+                ],
+                [
+                  24,
+                  15
+                ],
+                [
+                  24,
+                  16
+                ],
+                [
+                  24,
+                  17
+                ],
+                [
+                  25,
+                  9
+                ],
+                [
+                  25,
+                  10
+                ],
+                [
+                  25,
+                  11
+                ],
+                [
+                  25,
+                  12
+                ]
+              ]
+            },
+            {
+              "_ViewpointId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[-415200320]",
+              "_AreaIdList": [
+                "C002"
+              ],
+              "_MapGridIndexList": [
+                [
+                  10,
+                  8
+                ],
+                [
+                  10,
+                  9
+                ],
+                [
+                  10,
+                  10
+                ],
+                [
+                  10,
+                  11
+                ],
+                [
+                  10,
+                  12
+                ],
+                [
+                  10,
+                  13
+                ],
+                [
+                  11,
+                  7
+                ],
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  9
+                ],
+                [
+                  11,
+                  10
+                ],
+                [
+                  11,
+                  11
+                ],
+                [
+                  11,
+                  12
+                ],
+                [
+                  11,
+                  13
+                ],
+                [
+                  11,
+                  14
+                ],
+                [
+                  12,
+                  7
+                ],
+                [
+                  12,
+                  8
+                ],
+                [
+                  12,
+                  9
+                ],
+                [
+                  12,
+                  10
+                ],
+                [
+                  12,
+                  11
+                ],
+                [
+                  12,
+                  12
+                ],
+                [
+                  12,
+                  13
+                ],
+                [
+                  12,
+                  14
+                ],
+                [
+                  12,
+                  15
+                ],
+                [
+                  13,
+                  7
+                ],
+                [
+                  13,
+                  8
+                ],
+                [
+                  13,
+                  9
+                ],
+                [
+                  13,
+                  10
+                ],
+                [
+                  13,
+                  11
+                ],
+                [
+                  13,
+                  12
+                ],
+                [
+                  13,
+                  13
+                ],
+                [
+                  13,
+                  14
+                ],
+                [
+                  13,
+                  15
+                ],
+                [
+                  14,
+                  6
+                ],
+                [
+                  14,
+                  7
+                ],
+                [
+                  14,
+                  8
+                ],
+                [
+                  14,
+                  9
+                ],
+                [
+                  14,
+                  10
+                ],
+                [
+                  14,
+                  11
+                ],
+                [
+                  14,
+                  12
+                ],
+                [
+                  14,
+                  13
+                ],
+                [
+                  14,
+                  14
+                ],
+                [
+                  14,
+                  15
+                ],
+                [
+                  15,
+                  6
+                ],
+                [
+                  15,
+                  7
+                ],
+                [
+                  15,
+                  8
+                ],
+                [
+                  15,
+                  9
+                ],
+                [
+                  15,
+                  10
+                ],
+                [
+                  15,
+                  11
+                ],
+                [
+                  15,
+                  12
+                ],
+                [
+                  15,
+                  13
+                ],
+                [
+                  15,
+                  14
+                ],
+                [
+                  15,
+                  15
+                ],
+                [
+                  16,
+                  6
+                ],
+                [
+                  16,
+                  7
+                ],
+                [
+                  16,
+                  8
+                ],
+                [
+                  16,
+                  9
+                ],
+                [
+                  16,
+                  10
+                ],
+                [
+                  16,
+                  11
+                ],
+                [
+                  16,
+                  12
+                ],
+                [
+                  16,
+                  13
+                ],
+                [
+                  16,
+                  14
+                ],
+                [
+                  16,
+                  15
+                ],
+                [
+                  17,
+                  7
+                ],
+                [
+                  17,
+                  8
+                ],
+                [
+                  17,
+                  9
+                ],
+                [
+                  17,
+                  10
+                ],
+                [
+                  17,
+                  11
+                ],
+                [
+                  17,
+                  12
+                ],
+                [
+                  17,
+                  13
+                ],
+                [
+                  17,
+                  14
+                ],
+                [
+                  17,
+                  15
+                ],
+                [
+                  18,
+                  7
+                ],
+                [
+                  18,
+                  8
+                ],
+                [
+                  18,
+                  9
+                ],
+                [
+                  18,
+                  10
+                ],
+                [
+                  18,
+                  11
+                ],
+                [
+                  18,
+                  12
+                ],
+                [
+                  18,
+                  13
+                ],
+                [
+                  19,
+                  7
+                ],
+                [
+                  19,
+                  8
+                ],
+                [
+                  19,
+                  9
+                ],
+                [
+                  19,
+                  10
+                ],
+                [
+                  19,
+                  11
+                ],
+                [
+                  19,
+                  12
+                ],
+                [
+                  20,
+                  10
+                ],
+                [
+                  20,
+                  11
+                ],
+                [
+                  20,
+                  12
+                ],
+                [
+                  9,
+                  11
+                ],
+                [
+                  1,
+                  19
+                ],
+                [
+                  1,
+                  20
+                ],
+                [
+                  1,
+                  21
+                ],
+                [
+                  1,
+                  22
+                ],
+                [
+                  1,
+                  23
+                ],
+                [
+                  1,
+                  24
+                ],
+                [
+                  2,
+                  19
+                ],
+                [
+                  2,
+                  20
+                ],
+                [
+                  2,
+                  21
+                ],
+                [
+                  2,
+                  22
+                ],
+                [
+                  2,
+                  23
+                ],
+                [
+                  2,
+                  24
+                ],
+                [
+                  3,
+                  19
+                ],
+                [
+                  3,
+                  20
+                ],
+                [
+                  3,
+                  21
+                ],
+                [
+                  3,
+                  22
+                ],
+                [
+                  3,
+                  23
+                ],
+                [
+                  4,
+                  22
+                ],
+                [
+                  4,
+                  23
+                ],
+                [
+                  4,
+                  24
+                ],
+                [
+                  4,
+                  25
+                ],
+                [
+                  4,
+                  26
+                ],
+                [
+                  5,
+                  25
+                ],
+                [
+                  20,
+                  9
+                ],
+                [
+                  3,
+                  25
+                ]
+              ]
+            },
+            {
+              "_ViewpointId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[-932986432]",
+              "_AreaIdList": [
+                "C000"
+              ],
+              "_MapGridIndexList": [
+                [
+                  10,
+                  21
+                ],
+                [
+                  10,
+                  22
+                ],
+                [
+                  11,
+                  21
+                ],
+                [
+                  11,
+                  22
+                ],
+                [
+                  12,
+                  15
+                ],
+                [
+                  12,
+                  16
+                ],
+                [
+                  12,
+                  21
+                ],
+                [
+                  12,
+                  22
+                ],
+                [
+                  12,
+                  23
+                ],
+                [
+                  13,
+                  15
+                ],
+                [
+                  13,
+                  16
+                ],
+                [
+                  13,
+                  17
+                ],
+                [
+                  13,
+                  18
+                ],
+                [
+                  13,
+                  19
+                ],
+                [
+                  13,
+                  20
+                ],
+                [
+                  13,
+                  21
+                ],
+                [
+                  13,
+                  22
+                ],
+                [
+                  13,
+                  23
+                ],
+                [
+                  14,
+                  15
+                ],
+                [
+                  14,
+                  16
+                ],
+                [
+                  14,
+                  17
+                ],
+                [
+                  14,
+                  18
+                ],
+                [
+                  14,
+                  19
+                ],
+                [
+                  14,
+                  20
+                ],
+                [
+                  14,
+                  21
+                ],
+                [
+                  14,
+                  22
+                ],
+                [
+                  14,
+                  23
+                ],
+                [
+                  15,
+                  14
+                ],
+                [
+                  15,
+                  15
+                ],
+                [
+                  15,
+                  16
+                ],
+                [
+                  15,
+                  17
+                ],
+                [
+                  15,
+                  18
+                ],
+                [
+                  15,
+                  19
+                ],
+                [
+                  15,
+                  20
+                ],
+                [
+                  15,
+                  21
+                ],
+                [
+                  15,
+                  22
+                ],
+                [
+                  16,
+                  15
+                ],
+                [
+                  16,
+                  16
+                ],
+                [
+                  16,
+                  17
+                ],
+                [
+                  16,
+                  18
+                ],
+                [
+                  16,
+                  19
+                ],
+                [
+                  16,
+                  20
+                ],
+                [
+                  16,
+                  21
+                ],
+                [
+                  17,
+                  15
+                ],
+                [
+                  17,
+                  16
+                ],
+                [
+                  17,
+                  17
+                ],
+                [
+                  17,
+                  18
+                ],
+                [
+                  17,
+                  19
+                ],
+                [
+                  17,
+                  20
+                ],
+                [
+                  17,
+                  21
+                ],
+                [
+                  17,
+                  22
+                ],
+                [
+                  17,
+                  23
+                ],
+                [
+                  18,
+                  16
+                ],
+                [
+                  18,
+                  17
+                ],
+                [
+                  18,
+                  18
+                ],
+                [
+                  18,
+                  19
+                ],
+                [
+                  18,
+                  20
+                ],
+                [
+                  18,
+                  21
+                ],
+                [
+                  18,
+                  22
+                ],
+                [
+                  18,
+                  23
+                ],
+                [
+                  19,
+                  17
+                ],
+                [
+                  19,
+                  18
+                ],
+                [
+                  19,
+                  19
+                ],
+                [
+                  19,
+                  20
+                ],
+                [
+                  19,
+                  21
+                ],
+                [
+                  19,
+                  22
+                ],
+                [
+                  19,
+                  23
+                ],
+                [
+                  20,
+                  18
+                ],
+                [
+                  20,
+                  19
+                ],
+                [
+                  20,
+                  20
+                ],
+                [
+                  20,
+                  21
+                ],
+                [
+                  20,
+                  22
+                ],
+                [
+                  21,
+                  18
+                ],
+                [
+                  21,
+                  19
+                ],
+                [
+                  22,
+                  18
+                ],
+                [
+                  22,
+                  19
+                ],
+                [
+                  14,
+                  14
+                ]
+              ]
+            },
+            {
+              "_ViewpointId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[-1199662976]",
+              "_AreaIdList": [
+                "D000",
+                "D001"
+              ],
+              "_MapGridIndexList": [
+                [
+                  9,
+                  19
+                ],
+                [
+                  9,
+                  20
+                ],
+                [
+                  10,
+                  18
+                ],
+                [
+                  10,
+                  19
+                ],
+                [
+                  10,
+                  20
+                ],
+                [
+                  10,
+                  21
+                ],
+                [
+                  11,
+                  19
+                ],
+                [
+                  11,
+                  19
+                ],
+                [
+                  11,
+                  20
+                ],
+                [
+                  11,
+                  21
+                ],
+                [
+                  12,
+                  19
+                ],
+                [
+                  12,
+                  20
+                ],
+                [
+                  12,
+                  21
+                ],
+                [
+                  12,
+                  24
+                ],
+                [
+                  12,
+                  25
+                ],
+                [
+                  13,
+                  18
+                ],
+                [
+                  13,
+                  19
+                ],
+                [
+                  13,
+                  20
+                ],
+                [
+                  13,
+                  21
+                ],
+                [
+                  13,
+                  23
+                ],
+                [
+                  13,
+                  24
+                ],
+                [
+                  13,
+                  25
+                ],
+                [
+                  13,
+                  26
+                ],
+                [
+                  14,
+                  18
+                ],
+                [
+                  14,
+                  19
+                ],
+                [
+                  14,
+                  20
+                ],
+                [
+                  14,
+                  21
+                ],
+                [
+                  14,
+                  22
+                ],
+                [
+                  14,
+                  23
+                ],
+                [
+                  14,
+                  24
+                ],
+                [
+                  14,
+                  25
+                ],
+                [
+                  14,
+                  26
+                ],
+                [
+                  14,
+                  27
+                ],
+                [
+                  15,
+                  14
+                ],
+                [
+                  15,
+                  15
+                ],
+                [
+                  15,
+                  16
+                ],
+                [
+                  15,
+                  17
+                ],
+                [
+                  15,
+                  18
+                ],
+                [
+                  15,
+                  19
+                ],
+                [
+                  15,
+                  20
+                ],
+                [
+                  15,
+                  21
+                ],
+                [
+                  15,
+                  22
+                ],
+                [
+                  15,
+                  23
+                ],
+                [
+                  15,
+                  24
+                ],
+                [
+                  15,
+                  25
+                ],
+                [
+                  15,
+                  26
+                ],
+                [
+                  15,
+                  27
+                ],
+                [
+                  16,
+                  14
+                ],
+                [
+                  16,
+                  15
+                ],
+                [
+                  16,
+                  16
+                ],
+                [
+                  16,
+                  17
+                ],
+                [
+                  16,
+                  18
+                ],
+                [
+                  16,
+                  19
+                ],
+                [
+                  16,
+                  20
+                ],
+                [
+                  16,
+                  21
+                ],
+                [
+                  16,
+                  22
+                ],
+                [
+                  16,
+                  23
+                ],
+                [
+                  16,
+                  24
+                ],
+                [
+                  16,
+                  25
+                ],
+                [
+                  16,
+                  26
+                ],
+                [
+                  17,
+                  14
+                ],
+                [
+                  17,
+                  15
+                ],
+                [
+                  17,
+                  16
+                ],
+                [
+                  17,
+                  17
+                ],
+                [
+                  17,
+                  18
+                ],
+                [
+                  17,
+                  19
+                ],
+                [
+                  17,
+                  20
+                ],
+                [
+                  17,
+                  21
+                ],
+                [
+                  17,
+                  22
+                ],
+                [
+                  17,
+                  23
+                ],
+                [
+                  17,
+                  24
+                ],
+                [
+                  17,
+                  25
+                ],
+                [
+                  17,
+                  26
+                ],
+                [
+                  18,
+                  19
+                ],
+                [
+                  18,
+                  20
+                ],
+                [
+                  18,
+                  21
+                ],
+                [
+                  18,
+                  22
+                ],
+                [
+                  18,
+                  23
+                ],
+                [
+                  18,
+                  24
+                ],
+                [
+                  18,
+                  25
+                ],
+                [
+                  19,
+                  19
+                ],
+                [
+                  19,
+                  20
+                ],
+                [
+                  19,
+                  21
+                ],
+                [
+                  19,
+                  22
+                ],
+                [
+                  19,
+                  23
+                ],
+                [
+                  19,
+                  24
+                ],
+                [
+                  19,
+                  25
+                ],
+                [
+                  20,
+                  19
+                ],
+                [
+                  20,
+                  20
+                ],
+                [
+                  20,
+                  21
+                ],
+                [
+                  20,
+                  22
+                ],
+                [
+                  20,
+                  23
+                ],
+                [
+                  20,
+                  24
+                ],
+                [
+                  21,
+                  19
+                ],
+                [
+                  21,
+                  20
+                ],
+                [
+                  21,
+                  21
+                ],
+                [
+                  21,
+                  22
+                ]
+              ]
+            }
+          ]
+        },
+        "_NekoTaxiStageMapPosData": {
+          "_DataList": [
+            {
+              "_StageId": "st100",
+              "_Pos": [
+                550.0,
+                -50.0,
+                0.0,
+                0.0
+              ],
+              "_Size": 4944952392004141056
+            },
+            {
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[884165440]",
+              "_Pos": [
+                550.0,
+                -50.0,
+                0.0,
+                0.0
+              ],
+              "_Size": 4944952392004141056
+            },
+            {
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[1834912896]",
+              "_Pos": [
+                550.0,
+                -50.0,
+                0.0,
+                0.0
+              ],
+              "_Size": 4944952392004141056
+            },
+            {
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[1491992832]",
+              "_Pos": [
+                550.0,
+                -50.0,
+                0.0,
+                0.0
+              ],
+              "_Size": 4944952392004141056
+            },
+            {
+              "_StageId": "dg100",
+              "_Pos": [
+                550.0,
+                -50.0,
+                0.0,
+                0.0
+              ],
+              "_Size": 4944952392004141056
+            },
+            {
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[-1988936320]",
+              "_Pos": [
+                550.0,
+                -50.0,
+                0.0,
+                0.0
+              ],
+              "_Size": 4944952392004141056
+            },
+            {
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[537209216]",
+              "_Pos": [
+                550.0,
+                -50.0,
+                0.0,
+                0.0
+              ],
+              "_Size": 4944952392004141056
+            },
+            {
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[1139618688]",
+              "_Pos": [
+                550.0,
+                -50.0,
+                0.0,
+                0.0
+              ],
+              "_Size": 4944952392004141056
+            },
+            {
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[569959616]",
+              "_Pos": [
+                550.0,
+                -50.0,
+                0.0,
+                0.0
+              ],
+              "_Size": 4944952392004141056
+            },
+            {
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[154105472]",
+              "_Pos": [
+                550.0,
+                -50.0,
+                0.0,
+                0.0
+              ],
+              "_Size": 4944952392004141056
+            },
+            {
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[-2115178880]",
+              "_Pos": [
+                550.0,
+                -50.0,
+                0.0,
+                0.0
+              ],
+              "_Size": 4944952392004141056
+            },
+            {
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[-107086272]",
+              "_Pos": [
+                550.0,
+                -50.0,
+                0.0,
+                0.0
+              ],
+              "_Size": 4944952392004141056
+            },
+            {
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[1600700416]",
+              "_Pos": [
+                550.0,
+                -50.0,
+                0.0,
+                0.0
+              ],
+              "_Size": 4944952392004141056
+            },
+            {
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[262072832]",
+              "_Pos": [
+                550.0,
+                -50.0,
+                0.0,
+                0.0
+              ],
+              "_Size": 4944952392004141056
+            },
+            {
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[1307689216]",
+              "_Pos": [
+                550.0,
+                -50.0,
+                0.0,
+                0.0
+              ],
+              "_Size": 4944952392004141056
+            },
+            {
+              "_StageId": "bc110",
+              "_Pos": [
+                550.0,
+                -50.0,
+                0.0,
+                0.0
+              ],
+              "_Size": 4944952392004141056
+            },
+            {
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[1431998336]",
+              "_Pos": [
+                550.0,
+                -50.0,
+                0.0,
+                0.0
+              ],
+              "_Size": 4944952392004141056
+            },
+            {
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[-874226944]",
+              "_Pos": [
+                550.0,
+                -50.0,
+                0.0,
+                0.0
+              ],
+              "_Size": 4944952392004141056
+            },
+            {
+              "_StageId": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[1025871552]",
+              "_Pos": [
+                550.0,
+                -50.0,
+                0.0,
+                0.0
+              ],
+              "_Size": 4944952392004141056
+            }
+          ]
+        },
+        "_ShortcutInfologParam": {
+          "_WaitTime": 3.0,
+          "_OnKeyTime": 0.5,
+          "_TriggerKeyTime": 0.25
+        },
+        "_LoadStartFadeTimer": 0.0,
+        "_DemoSkipParam": {
+          "_ButtonPushTime": 1.0,
+          "_SkipDelayTime": 0.0,
+          "_ButtonDispTIme": 3.0
+        },
+        "_ModelTurnSpeed": 50.0,
+        "_EffectPauseFrame": 40,
+        "_TutorialGuideData": {
+          "extern_path": "GameDesign/GUI/Common/UserData/GUI030530UserData.user"
+        },
+        "_ResultGUIData": {
+          "_StartTime": 0.5,
+          "_AllPos": [
+            240.0,
+            45.0,
+            0.0,
+            0.0
+          ]
+        },
+        "_CharaMakeGUIParameter": {
+          "_ModelRotateSpeed": 100.0,
+          "_ZoomSpeed": 25.0,
+          "_ZoomSpeed_Wheel": 4.0,
+          "_ColorMeterSliderSpeed": 4.0,
+          "_FadeInTime": 0.20000000298023224,
+          "_FadeOutTime": 0.20000000298023224,
+          "_ColorMeter00LeftTopPosOffset": [
+            12.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "_ColorMeter00RightBottomOffset": [
+            -10.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "_ColorMeter01LeftTopPosOffset": [
+            22.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "_ColorMeter01RightBottomOffset": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "_OtomonCircleParam": {
+          "_CTRLOpenTime": 1.0
+        },
+        "_TutorialPhaseInterval": 1.0,
+        "_TutorialEmphasisWaitTime": 2.0,
+        "_ItemMixGUIParam": {
+          "GoodResultParcent": 10,
+          "GoodResultAddItemRate": 1.7999999523162842
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,680 @@
+{
+  "resource_names": [
+    "GameDesign/Camera/_Prefab/Wipe/WipeCamera.pfb",
+    "GameDesign/Camera/_Prefab/Wipe/EventWipeCamera.pfb",
+    "GameDesign/Camera/_Prefab/Wipe/WipeBookCamera.pfb",
+    "GameDesign/Camera/_Prefab/CameraFarClipCtrlFromFog.pfb",
+    "GameDesign/Camera/_Prefab/PlayerCamera.pfb",
+    "GameDesign/Camera/_Prefab/InterpolationCamera.pfb",
+    "GameDesign/Camera/_Prefab/CutSceneCamera.pfb",
+    "GameDesign/Camera/_Prefab/CutSceneInCamera.pfb",
+    "GameDesign/Camera/_Prefab/CutSceneOutCamera.pfb",
+    "GameDesign/Camera/_Prefab/DialogueCamera.pfb",
+    "GameDesign/Camera/_Prefab/SubCampMotionCamera.pfb",
+    "GameDesign/Camera/_Prefab/FieldMotionCamera.pfb",
+    "GameDesign/Camera/_Prefab/RailCamera.pfb",
+    "GameDesign/Camera/_Prefab/WorkCamera.pfb",
+    "GameDesign/Camera/_Prefab/BattleCamera.pfb",
+    "GameDesign/Camera/_Prefab/ViewPointCamera.pfb",
+    "GameDesign/Camera/_Prefab/CharamakeCamera.pfb",
+    "GameDesign/Camera/_Prefab/Wipe/BattleWipeCamera_1.pfb",
+    "GameDesign/Camera/_Prefab/Wipe/BattleWipeCamera_2.pfb",
+    "GameDesign/Camera/_Prefab/Wipe/BattleWipeCamera_3.pfb",
+    "GameDesign/Camera/_Prefab/Wipe/BattleWipeCamera_4.pfb",
+    "GameDesign/Camera/_Prefab/Wipe/CutSceneSubCamera_1.pfb",
+    "GameDesign/Camera/_Prefab/Wipe/CutSceneSubCamera_2.pfb",
+    "GameDesign/Camera/_Prefab/ConstViewCameraMain.pfb",
+    "GameDesign/Camera/_Prefab/Wipe/ConstViewWipeCamera_1.pfb",
+    "GameDesign/Camera/_Prefab/Wipe/ConstViewWipeCamera_2.pfb",
+    "GameDesign/Camera/_Prefab/Wipe/ConstViewWipeCamera_3.pfb",
+    "GameDesign/Camera/_Prefab/Wipe/ConstViewWipeCamera_4.pfb",
+    "GameDesign/Camera/_Prefab/Wipe/WipePreviewCameraController1.pfb",
+    "GameDesign/Camera/_Prefab/Wipe/WipePreviewCameraController2.pfb",
+    "GameDesign/Camera/_Prefab/Wipe/WipeBookCameraController.pfb"
+  ],
+  "children": [
+    {
+      "hash": 3170901342,
+      "name": "GameDesign/Camera/Param/PlayerCameraParam.user"
+    },
+    {
+      "hash": 4148520265,
+      "name": "GameDesign/Camera/Param/ViewPointCameraParam.user"
+    },
+    {
+      "hash": 2493715047,
+      "name": "GameDesign/Camera/Param/CameraCommonParam.user"
+    },
+    {
+      "hash": 2493715047,
+      "name": "GameDesign/Camera/Param/RideCameraParamBase.user"
+    },
+    {
+      "hash": 2493715047,
+      "name": "GameDesign/Camera/Param/AddCameraParam.user"
+    },
+    {
+      "hash": 2493715047,
+      "name": "GameDesign/Camera/Param/ConstViewCameraParam.user"
+    },
+    {
+      "hash": 2493715047,
+      "name": "GameDesign/Dialogue/Camera/Dialogue_CameraParam.user"
+    },
+    {
+      "hash": 1580933105,
+      "name": "GameDesign/Camera/Param/SubCamp/SubCampCameraCutTableData.user"
+    },
+    {
+      "hash": 2671557515,
+      "name": "GameDesign/Camera/Param/InterpolationCameraData.user"
+    },
+    {
+      "hash": 3724427631,
+      "name": "GameDesign/Camera/Param/CameraShakeData.user"
+    },
+    {
+      "hash": 1321977096,
+      "name": "GameDesign/Camera/CameraWork/CommonCameraWorkData.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.CameraManagerSetting"
+    ],
+    "rsz": [
+      {
+        "_WipeCameraPrefab": {
+          "v0": {
+            "data": [
+              1
+            ]
+          },
+          "v1": "GameDesign/Camera/_Prefab/Wipe/WipeCamera.pfb\u0000"
+        },
+        "_EventWipeCameraPrefab": {
+          "v0": {
+            "data": [
+              1
+            ]
+          },
+          "v1": "GameDesign/Camera/_Prefab/Wipe/EventWipeCamera.pfb\u0000"
+        },
+        "_WipeBookCameraPrefab": {
+          "v0": {
+            "data": [
+              1
+            ]
+          },
+          "v1": "GameDesign/Camera/_Prefab/Wipe/WipeBookCamera.pfb\u0000"
+        },
+        "_FarClipCtrlFromFogPrefab": {
+          "v0": {
+            "data": [
+              1
+            ]
+          },
+          "v1": "GameDesign/Camera/_Prefab/CameraFarClipCtrlFromFog.pfb\u0000"
+        },
+        "_Param": {
+          "_PlayerCameraParam": {
+            "extern_path": "GameDesign/Camera/Param/PlayerCameraParam.user"
+          },
+          "_ViewPointCameraParam": {
+            "extern_path": "GameDesign/Camera/Param/ViewPointCameraParam.user"
+          },
+          "_CameraParamDataList": {
+            "extern_path": "GameDesign/Camera/Param/CameraCommonParam.user"
+          },
+          "_RideCameraParamDataList": {
+            "extern_path": "GameDesign/Camera/Param/RideCameraParamBase.user"
+          },
+          "_AddCameraParamDataList": {
+            "extern_path": "GameDesign/Camera/Param/AddCameraParam.user"
+          },
+          "_ConstCameraParamDataList": {
+            "extern_path": "GameDesign/Camera/Param/ConstViewCameraParam.user"
+          },
+          "_DialogueCameraParamDataCollectionList": {
+            "extern_path": "GameDesign/Dialogue/Camera/Dialogue_CameraParam.user"
+          },
+          "_SubCampCameraCutTableData": {
+            "extern_path": "GameDesign/Camera/Param/SubCamp/SubCampCameraCutTableData.user"
+          },
+          "_InterpolationCamData": {
+            "extern_path": "GameDesign/Camera/Param/InterpolationCameraData.user"
+          },
+          "_CameraShakeData": {
+            "extern_path": "GameDesign/Camera/Param/CameraShakeData.user"
+          },
+          "_CommonCameraWorkData": {
+            "extern_path": "GameDesign/Camera/CameraWork/CommonCameraWorkData.user"
+          },
+          "_PickUpItemCamOffs_Eye": [
+            0.0,
+            1.2000000476837158,
+            3.5,
+            0.0
+          ],
+          "_PickUpItemCamOffs_Lookat": [
+            0.0,
+            1.2000000476837158,
+            -0.5,
+            0.0
+          ],
+          "_FarClipControlMinFogDensity": 0.949999988079071,
+          "_FarClipControlMaxFogDensity": 1.0,
+          "_FarClipControlMinClip": 1000.0
+        },
+        "_CamCtrlPrefabs": {
+          "_PlayerCameraPrefab": {
+            "v0": {
+              "data": [
+                1
+              ]
+            },
+            "v1": "GameDesign/Camera/_Prefab/PlayerCamera.pfb\u0000"
+          },
+          "_InterpolationCameraPrefab": {
+            "v0": {
+              "data": [
+                1
+              ]
+            },
+            "v1": "GameDesign/Camera/_Prefab/InterpolationCamera.pfb\u0000"
+          },
+          "_CutsceneCameraPrefab": {
+            "v0": {
+              "data": [
+                1
+              ]
+            },
+            "v1": "GameDesign/Camera/_Prefab/CutSceneCamera.pfb\u0000"
+          },
+          "_CutsceneInCameraPrefab": {
+            "v0": {
+              "data": [
+                1
+              ]
+            },
+            "v1": "GameDesign/Camera/_Prefab/CutSceneInCamera.pfb\u0000"
+          },
+          "_CutsceneOutCameraPrefab": {
+            "v0": {
+              "data": [
+                1
+              ]
+            },
+            "v1": "GameDesign/Camera/_Prefab/CutSceneOutCamera.pfb\u0000"
+          },
+          "_DialogueCameraPrefab": {
+            "v0": {
+              "data": [
+                1
+              ]
+            },
+            "v1": "GameDesign/Camera/_Prefab/DialogueCamera.pfb\u0000"
+          },
+          "_SubCampMotionCameraPrefab": {
+            "v0": {
+              "data": [
+                1
+              ]
+            },
+            "v1": "GameDesign/Camera/_Prefab/SubCampMotionCamera.pfb\u0000"
+          },
+          "_FieldMotionCameraPrefab": {
+            "v0": {
+              "data": [
+                1
+              ]
+            },
+            "v1": "GameDesign/Camera/_Prefab/FieldMotionCamera.pfb\u0000"
+          },
+          "_RailCameraPrefab": {
+            "v0": {
+              "data": [
+                1
+              ]
+            },
+            "v1": "GameDesign/Camera/_Prefab/RailCamera.pfb\u0000"
+          },
+          "_WorkCameraPrefab": {
+            "v0": {
+              "data": [
+                1
+              ]
+            },
+            "v1": "GameDesign/Camera/_Prefab/WorkCamera.pfb\u0000"
+          },
+          "_BattleCameraPrefab": {
+            "v0": {
+              "data": [
+                1
+              ]
+            },
+            "v1": "GameDesign/Camera/_Prefab/BattleCamera.pfb\u0000"
+          },
+          "_ViewPointCameraPrefab": {
+            "v0": {
+              "data": [
+                1
+              ]
+            },
+            "v1": "GameDesign/Camera/_Prefab/ViewPointCamera.pfb\u0000"
+          },
+          "_CharamakeCameraPrefab": {
+            "v0": {
+              "data": [
+                1
+              ]
+            },
+            "v1": "GameDesign/Camera/_Prefab/CharamakeCamera.pfb\u0000"
+          },
+          "_BattleWipeCameraPrefabArray": [
+            {
+              "v0": {
+                "data": [
+                  1
+                ]
+              },
+              "v1": "GameDesign/Camera/_Prefab/Wipe/BattleWipeCamera_1.pfb\u0000"
+            },
+            {
+              "v0": {
+                "data": [
+                  1
+                ]
+              },
+              "v1": "GameDesign/Camera/_Prefab/Wipe/BattleWipeCamera_2.pfb\u0000"
+            },
+            {
+              "v0": {
+                "data": [
+                  1
+                ]
+              },
+              "v1": "GameDesign/Camera/_Prefab/Wipe/BattleWipeCamera_3.pfb\u0000"
+            },
+            {
+              "v0": {
+                "data": [
+                  1
+                ]
+              },
+              "v1": "GameDesign/Camera/_Prefab/Wipe/BattleWipeCamera_4.pfb\u0000"
+            }
+          ],
+          "_CutSceneSubCameraPrefabArray": [
+            {
+              "v0": {
+                "data": [
+                  1
+                ]
+              },
+              "v1": "GameDesign/Camera/_Prefab/Wipe/CutSceneSubCamera_1.pfb\u0000"
+            },
+            {
+              "v0": {
+                "data": [
+                  1
+                ]
+              },
+              "v1": "GameDesign/Camera/_Prefab/Wipe/CutSceneSubCamera_2.pfb\u0000"
+            }
+          ],
+          "_ConstViewCameraPrefabArray": [
+            {
+              "v0": {
+                "data": [
+                  1
+                ]
+              },
+              "v1": "GameDesign/Camera/_Prefab/ConstViewCameraMain.pfb\u0000"
+            },
+            {
+              "v0": {
+                "data": [
+                  1
+                ]
+              },
+              "v1": "GameDesign/Camera/_Prefab/Wipe/ConstViewWipeCamera_1.pfb\u0000"
+            },
+            {
+              "v0": {
+                "data": [
+                  1
+                ]
+              },
+              "v1": "GameDesign/Camera/_Prefab/Wipe/ConstViewWipeCamera_2.pfb\u0000"
+            },
+            {
+              "v0": {
+                "data": [
+                  1
+                ]
+              },
+              "v1": "GameDesign/Camera/_Prefab/Wipe/ConstViewWipeCamera_3.pfb\u0000"
+            },
+            {
+              "v0": {
+                "data": [
+                  1
+                ]
+              },
+              "v1": "GameDesign/Camera/_Prefab/Wipe/ConstViewWipeCamera_4.pfb\u0000"
+            }
+          ],
+          "_PreViewCameraPrefabArray": [
+            {
+              "v0": {
+                "data": [
+                  1
+                ]
+              },
+              "v1": "GameDesign/Camera/_Prefab/Wipe/WipePreviewCameraController1.pfb\u0000"
+            },
+            {
+              "v0": {
+                "data": [
+                  1
+                ]
+              },
+              "v1": "GameDesign/Camera/_Prefab/Wipe/WipePreviewCameraController2.pfb\u0000"
+            }
+          ],
+          "_BookCameraControllerPrefab": {
+            "v0": {
+              "data": [
+                1
+              ]
+            },
+            "v1": "GameDesign/Camera/_Prefab/Wipe/WipeBookCameraController.pfb\u0000"
+          }
+        },
+        "_DyResources": {
+          "_RTTPrefabTbl": [
+            {
+              "_Hash": 13443,
+              "_Prefab": {
+                "v0": {
+                  "data": [
+                    0
+                  ]
+                },
+                "v1": "GameDesign/Camera/_Prefab/Resource/RTT/WipeRTT_1.pfb\u0000"
+              }
+            },
+            {
+              "_Hash": 32057,
+              "_Prefab": {
+                "v0": {
+                  "data": [
+                    0
+                  ]
+                },
+                "v1": "GameDesign/Camera/_Prefab/Resource/RTT/WipeRTT_2.pfb\u0000"
+              }
+            },
+            {
+              "_Hash": 21106,
+              "_Prefab": {
+                "v0": {
+                  "data": [
+                    0
+                  ]
+                },
+                "v1": "GameDesign/Camera/_Prefab/Resource/RTT/WipeRTT_3.pfb\u0000"
+              }
+            },
+            {
+              "_Hash": 26541,
+              "_Prefab": {
+                "v0": {
+                  "data": [
+                    0
+                  ]
+                },
+                "v1": "GameDesign/Camera/_Prefab/Resource/RTT/WipeRTT_4.pfb\u0000"
+              }
+            },
+            {
+              "_Hash": 4635,
+              "_Prefab": {
+                "v0": {
+                  "data": [
+                    0
+                  ]
+                },
+                "v1": "GameDesign/Camera/_Prefab/Resource/RTT/EventRTT_1.pfb\u0000"
+              }
+            },
+            {
+              "_Hash": 24943,
+              "_Prefab": {
+                "v0": {
+                  "data": [
+                    0
+                  ]
+                },
+                "v1": "GameDesign/Camera/_Prefab/Resource/RTT/EventRTT_2.pfb\u0000"
+              }
+            },
+            {
+              "_Hash": 20319,
+              "_Prefab": {
+                "v0": {
+                  "data": [
+                    0
+                  ]
+                },
+                "v1": "GameDesign/Camera/_Prefab/Resource/RTT/WKinsipRTT_1.pfb\u0000"
+              }
+            },
+            {
+              "_Hash": 19233,
+              "_Prefab": {
+                "v0": {
+                  "data": [
+                    0
+                  ]
+                },
+                "v1": "GameDesign/Camera/_Prefab/Resource/RTT/WKinsipRTT_2.pfb\u0000"
+              }
+            },
+            {
+              "_Hash": 29055,
+              "_Prefab": {
+                "v0": {
+                  "data": [
+                    0
+                  ]
+                },
+                "v1": "GameDesign/Camera/_Prefab/Resource/RTT/WipeRtt_Preview_1.pfb\u0000"
+              }
+            },
+            {
+              "_Hash": 12925,
+              "_Prefab": {
+                "v0": {
+                  "data": [
+                    0
+                  ]
+                },
+                "v1": "GameDesign/Camera/_Prefab/Resource/RTT/WipeRtt_Preview_2.pfb\u0000"
+              }
+            },
+            {
+              "_Hash": 25933,
+              "_Prefab": {
+                "v0": {
+                  "data": [
+                    0
+                  ]
+                },
+                "v1": "GameDesign/Camera/_Prefab/Resource/RTT/SynchroRTT_1.pfb\u0000"
+              }
+            },
+            {
+              "_Hash": 24109,
+              "_Prefab": {
+                "v0": {
+                  "data": [
+                    0
+                  ]
+                },
+                "v1": "GameDesign/Camera/_Prefab/Resource/RTT/SynchroRTT_2.pfb\u0000"
+              }
+            },
+            {
+              "_Hash": 15078,
+              "_Prefab": {
+                "v0": {
+                  "data": [
+                    0
+                  ]
+                },
+                "v1": "GameDesign/Camera/_Prefab/Resource/RTT/SynchroRTT_3.pfb\u0000"
+              }
+            },
+            {
+              "_Hash": 30508,
+              "_Prefab": {
+                "v0": {
+                  "data": [
+                    0
+                  ]
+                },
+                "v1": "GameDesign/Camera/_Prefab/Resource/RTT/SynchroRTT_4.pfb\u0000"
+              }
+            },
+            {
+              "_Hash": 32715,
+              "_Prefab": {
+                "v0": {
+                  "data": [
+                    0
+                  ]
+                },
+                "v1": "GameDesign/Camera/_Prefab/Resource/RTT/CharaCaptureRTT_1.pfb\u0000"
+              }
+            },
+            {
+              "_Hash": 6772,
+              "_Prefab": {
+                "v0": {
+                  "data": [
+                    0
+                  ]
+                },
+                "v1": "GameDesign/Camera/_Prefab/Resource/RTT/CharaCaptureRTT_2.pfb\u0000"
+              }
+            },
+            {
+              "_Hash": 31961,
+              "_Prefab": {
+                "v0": {
+                  "data": [
+                    0
+                  ]
+                },
+                "v1": "GameDesign/Camera/_Prefab/Resource/RTT/CharaCaptureRTT_3.pfb\u0000"
+              }
+            },
+            {
+              "_Hash": 9282,
+              "_Prefab": {
+                "v0": {
+                  "data": [
+                    0
+                  ]
+                },
+                "v1": "GameDesign/Camera/_Prefab/Resource/RTT/CharaCaptureRTT_4.pfb\u0000"
+              }
+            },
+            {
+              "_Hash": 19868,
+              "_Prefab": {
+                "v0": {
+                  "data": [
+                    0
+                  ]
+                },
+                "v1": "GameDesign/Camera/_Prefab/Resource/RTT/CharaCaptureRTT_5.pfb\u0000"
+              }
+            },
+            {
+              "_Hash": 23096,
+              "_Prefab": {
+                "v0": {
+                  "data": [
+                    0
+                  ]
+                },
+                "v1": "GameDesign/Camera/_Prefab/Resource/RTT/CharaCaptureRTT_6.pfb\u0000"
+              }
+            },
+            {
+              "_Hash": 22635,
+              "_Prefab": {
+                "v0": {
+                  "data": [
+                    0
+                  ]
+                },
+                "v1": "GameDesign/Camera/_Prefab/Resource/RTT/CharaCaptureRTT_7.pfb\u0000"
+              }
+            }
+          ],
+          "_MotCamBankPrefabTbl": [
+            {
+              "_Hash": -1793885039,
+              "_Prefab": {
+                "v0": {
+                  "data": [
+                    0
+                  ]
+                },
+                "v1": "GameDesign/Camera/_Prefab/Resource/MotionCameraBank/BattleMotCamBank.pfb\u0000"
+              }
+            },
+            {
+              "_Hash": -906488853,
+              "_Prefab": {
+                "v0": {
+                  "data": [
+                    0
+                  ]
+                },
+                "v1": "GameDesign/Camera/_Prefab/Resource/MotionCameraBank/SubCampMotCamBank.pfb\u0000"
+              }
+            },
+            {
+              "_Hash": 608754887,
+              "_Prefab": {
+                "v0": {
+                  "data": [
+                    0
+                  ]
+                },
+                "v1": "GameDesign/Camera/_Prefab/Resource/MotionCameraBank/ReturnMotCamBank.pfb\u0000"
+              }
+            },
+            {
+              "_Hash": -980738029,
+              "_Prefab": {
+                "v0": {
+                  "data": [
+                    0
+                  ]
+                },
+                "v1": "GameDesign/Camera/_Prefab/Resource/MotionCameraBank/BattleMotCamExtV1Bank.pfb\u0000"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

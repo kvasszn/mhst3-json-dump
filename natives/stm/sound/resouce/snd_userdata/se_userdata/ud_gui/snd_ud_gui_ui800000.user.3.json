@@ -1,0 +1,54 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.snd_user_data.SoundGUITriggerData"
+    ],
+    "rsz": [
+      {
+        "_GuiTriggerList": [
+          {
+            "_Operation": "Open",
+            "_DefaultTriggerId": 471213460,
+            "_ControlTriggerList": [],
+            "_OptionalControlTriggerList": []
+          },
+          {
+            "_Operation": "Close",
+            "_DefaultTriggerId": 4294967295,
+            "_ControlTriggerList": [
+              {
+                "_NameHash": 2180083513,
+                "_TriggerId": 632513221,
+                "_OptionId": -100,
+                "_NotManaged": true
+              }
+            ],
+            "_OptionalControlTriggerList": []
+          },
+          {
+            "_Operation": "Decide",
+            "_DefaultTriggerId": 1124264105,
+            "_ControlTriggerList": [
+              {
+                "_NameHash": 2180083513,
+                "_TriggerId": 632513221,
+                "_OptionId": -100,
+                "_NotManaged": true
+              }
+            ],
+            "_OptionalControlTriggerList": []
+          },
+          {
+            "_Operation": "Cancel",
+            "_DefaultTriggerId": 4172807191,
+            "_ControlTriggerList": [],
+            "_OptionalControlTriggerList": []
+          }
+        ]
+      }
+    ]
+  }
+}

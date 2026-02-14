@@ -1,0 +1,181 @@
+{
+  "resource_names": [
+    "System/Collision/Filter/EffectTerrain_SoundCharacter/EffectTerrain_SoundCharacter_Default.cfil"
+  ],
+  "children": [
+    {
+      "hash": 1132901271,
+      "name": "Sound/Resouce/snd_Switch/snd_switch_material_type.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.SoundBattleExtensionData_GroundMaterial"
+    ],
+    "rsz": [
+      {
+        "_MaterialSwitch": {
+          "extern_path": "Sound/Resouce/snd_Switch/snd_switch_material_type.user"
+        },
+        "_Data": [
+          {
+            "_StageId": "bt100",
+            "_Material": "Id_Soil_00"
+          },
+          {
+            "_StageId": "bt103",
+            "_Material": "Id_Petrifaction_00"
+          },
+          {
+            "_StageId": "bt104",
+            "_Material": "Id_Petrifaction_00"
+          },
+          {
+            "_StageId": "bt105",
+            "_Material": "Id_Grass_00"
+          },
+          {
+            "_StageId": "bt106",
+            "_Material": "Id_Soil_00"
+          },
+          {
+            "_StageId": "bt107",
+            "_Material": "Id_Grass_00"
+          },
+          {
+            "_StageId": "bt108",
+            "_Material": "Id_Grass_00"
+          },
+          {
+            "_StageId": "bt109",
+            "_Material": "Id_Petrifaction_00"
+          },
+          {
+            "_StageId": "bt110",
+            "_Material": "Id_Rock_00"
+          },
+          {
+            "_StageId": "bt111",
+            "_Material": "Id_Grass_00"
+          },
+          {
+            "_StageId": "bt112",
+            "_Material": "Id_Soil_00"
+          },
+          {
+            "_StageId": "bt113",
+            "_Material": "Id_Rock_00"
+          },
+          {
+            "_StageId": "bt114",
+            "_Material": "Id_Rock_00"
+          },
+          {
+            "_StageId": "bt115",
+            "_Material": "Id_Rock_00"
+          },
+          {
+            "_StageId": "bt116",
+            "_Material": "Id_Petrifaction_00"
+          },
+          {
+            "_StageId": "bt117",
+            "_Material": "Id_Mud_00"
+          },
+          {
+            "_StageId": "bt118",
+            "_Material": "Id_Mud_00"
+          },
+          {
+            "_StageId": "bt119",
+            "_Material": "Id_Sand_00"
+          },
+          {
+            "_StageId": "bt120",
+            "_Material": "Id_Sand_00"
+          },
+          {
+            "_StageId": "bt121",
+            "_Material": "Id_Sand_00"
+          },
+          {
+            "_StageId": "bt123",
+            "_Material": "Id_Rock_00"
+          },
+          {
+            "_StageId": "bt125",
+            "_Material": "Id_Petrifaction_00"
+          },
+          {
+            "_StageId": "bt126",
+            "_Material": "Id_Petrifaction_00"
+          },
+          {
+            "_StageId": "bt127",
+            "_Material": "Id_Ice_00"
+          },
+          {
+            "_StageId": "bt128",
+            "_Material": "Id_Soil_00"
+          },
+          {
+            "_StageId": "bt129",
+            "_Material": "Id_Stone_00"
+          },
+          {
+            "_StageId": "bt130",
+            "_Material": "Id_Petrifaction_00"
+          },
+          {
+            "_StageId": "bt131",
+            "_Material": "Id_Ice_00"
+          },
+          {
+            "_StageId": "bt132",
+            "_Material": "Id_Petrifaction_00"
+          },
+          {
+            "_StageId": "bt133",
+            "_Material": "Id_Petrifaction_00"
+          },
+          {
+            "_StageId": "bt134",
+            "_Material": "Id_Stone_00"
+          },
+          {
+            "_StageId": "bt135",
+            "_Material": "Id_Petrifaction_00"
+          },
+          {
+            "_StageId": "bt138",
+            "_Material": "Id_Soil_00"
+          },
+          {
+            "_StageId": "bt136",
+            "_Material": "Id_Soil_00"
+          },
+          {
+            "_StageId": "bt137",
+            "_Material": "Id_Petrifaction_00"
+          },
+          {
+            "_StageId": "bt139",
+            "_Material": "Id_Rock_00"
+          }
+        ],
+        "_RayCastSettings": {
+          "_RayCastId": 4294967295,
+          "_Filter": "System/Collision/Filter/EffectTerrain_SoundCharacter/EffectTerrain_SoundCharacter_Default.cfil\u0000",
+          "_CastShape": "Ray",
+          "_Length": 2.0,
+          "_CastDirection": "Down",
+          "_OffsetValue": 0.0,
+          "_CastOptions": {
+            "_CastRayOption": "AllHits|FrontFacingTriangleHits"
+          }
+        }
+      }
+    ]
+  }
+}

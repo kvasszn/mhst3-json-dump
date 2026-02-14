@@ -1,0 +1,43 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3869995144,
+      "name": "GameDesign/Story/SubQuest/Q_909/MissionScenarioDataList_Q_909.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.AppMissionData"
+    ],
+    "rsz": [
+      {
+        "_MissionID": 128,
+        "_MissionPrefab": {
+          "v0": {
+            "data": [
+              0
+            ]
+          },
+          "v1": "GameDesign/Story/SubQuest/Q_909/MissionPrefab_Q_909.pfb\u0000"
+        },
+        "_StartCondition": {
+          "_JudgeType": 0,
+          "_ConditionDataList": [
+            {
+              "_Condition": {
+                "_MainStoryMissionID": {
+                  "_Value": "M_1C0"
+                }
+              }
+            }
+          ]
+        },
+        "_ScenarioDataList": {
+          "extern_path": "GameDesign/Story/SubQuest/Q_909/MissionScenarioDataList_Q_909.user"
+        }
+      }
+    ]
+  }
+}

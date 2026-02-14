@@ -1,0 +1,67 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2426322425,
+      "name": "GameDesign/NPC/CommonData/AnimationLODData/NpcAnimationLodParameter.user"
+    },
+    {
+      "hash": 1704671964,
+      "name": "GameDesign/NPC/CommonData/AnimationLODData/NpcIkCtrlLodConfigParameter.user"
+    },
+    {
+      "hash": 410753244,
+      "name": "GameDesign/NPC/CommonData/AnimationLODData/NpcAnimationIntervalLodConfigParameter.user"
+    },
+    {
+      "hash": 3361098810,
+      "name": "GameDesign/NPC/CommonData/AnimationLODData/NpcMotionLodConfigParameter.user"
+    },
+    {
+      "hash": 3361098810,
+      "name": "GameDesign/NPC/CommonData/AnimationLODData/NpcFacialMotionLodConfigParameter.user"
+    },
+    {
+      "hash": 3361098810,
+      "name": "GameDesign/NPC/CommonData/AnimationLODData/NpcItemMotionLodConfigParameter.user"
+    },
+    {
+      "hash": 1645259444,
+      "name": "GameDesign/NPC/CommonData/AnimationLODData/NpcMotionAddFilterLodConfigParameter.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.WorldCharacterAnimationLodParameter"
+    ],
+    "rsz": [
+      {
+        "_AnimationLodParam": {
+          "extern_path": "GameDesign/NPC/CommonData/AnimationLODData/NpcAnimationLodParameter.user"
+        },
+        "_IkLegCtrlLodParam": {
+          "extern_path": "GameDesign/NPC/CommonData/AnimationLODData/NpcIkCtrlLodConfigParameter.user"
+        },
+        "_IkMultiBoneCtrlLodParam": {},
+        "_FullBodyIkRigCtrlLodParam": {},
+        "_IkLegLodParam": {
+          "extern_path": "GameDesign/NPC/CommonData/AnimationLODData/NpcAnimationIntervalLodConfigParameter.user"
+        },
+        "_IkMultiBoneLodParam": {},
+        "_MotionLodParam": {
+          "extern_path": "GameDesign/NPC/CommonData/AnimationLODData/NpcMotionLodConfigParameter.user"
+        },
+        "_FacialMotionLodParam": {
+          "extern_path": "GameDesign/NPC/CommonData/AnimationLODData/NpcFacialMotionLodConfigParameter.user"
+        },
+        "_ItemMotionLodParam": {
+          "extern_path": "GameDesign/NPC/CommonData/AnimationLODData/NpcItemMotionLodConfigParameter.user"
+        },
+        "_AddMotionFilgerLodParam": {
+          "extern_path": "GameDesign/NPC/CommonData/AnimationLODData/NpcMotionAddFilterLodConfigParameter.user"
+        }
+      }
+    ]
+  }
+}

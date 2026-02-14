@@ -1,0 +1,69 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.snd_user_data.SoundGUITriggerData"
+    ],
+    "rsz": [
+      {
+        "_GuiTriggerList": [
+          {
+            "_Operation": "Open",
+            "_DefaultTriggerId": 388686384,
+            "_ControlTriggerList": [],
+            "_OptionalControlTriggerList": []
+          },
+          {
+            "_Operation": "OptionalEvent",
+            "_DefaultTriggerId": 4294967295,
+            "_ControlTriggerList": [
+              {
+                "_NameHash": 4047108575,
+                "_TriggerId": 1650521652,
+                "_OptionId": 0,
+                "_NotManaged": false
+              },
+              {
+                "_NameHash": 4047108575,
+                "_TriggerId": 1325999712,
+                "_OptionId": 1,
+                "_NotManaged": false
+              }
+            ],
+            "_OptionalControlTriggerList": [
+              {
+                "_NameHash": 282201156,
+                "_TriggerId": 2026737724,
+                "_OptionId": 0,
+                "_NotManaged": false,
+                "_AdditionalId": -100
+              },
+              {
+                "_NameHash": 282201156,
+                "_TriggerId": 3656399573,
+                "_OptionId": 1,
+                "_NotManaged": false,
+                "_AdditionalId": -100
+              }
+            ]
+          },
+          {
+            "_Operation": "SelectionChanged",
+            "_DefaultTriggerId": 4294967295,
+            "_ControlTriggerList": [
+              {
+                "_NameHash": 2441586530,
+                "_TriggerId": 3116255693,
+                "_OptionId": -100,
+                "_NotManaged": false
+              }
+            ],
+            "_OptionalControlTriggerList": []
+          }
+        ]
+      }
+    ]
+  }
+}

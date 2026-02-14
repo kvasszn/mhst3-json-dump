@@ -1,0 +1,131 @@
+{
+  "resource_names": [
+    "Art/Motion/01_Player/plm_FieldBase.motbank",
+    "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/01_Unique/U0005/U0005_Ride_Bank.motbank"
+  ],
+  "children": [
+    {
+      "hash": 4121874154,
+      "name": "Art/Motion/01_Player/plm_FieldBase_meb.user"
+    },
+    {
+      "hash": 3607999196,
+      "name": "Art/Motion/01_Player/plm_FieldBase_mcb.user"
+    },
+    {
+      "hash": 4121874154,
+      "name": "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/01_Unique/U0005/U0005_Ride_Bank_meb.user"
+    },
+    {
+      "hash": 3607999196,
+      "name": "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/01_Unique/U0005/U0005_Ride_Bank_mcb.user"
+    },
+    {
+      "hash": 1579081934,
+      "name": "Art/Motion/01_Player/00_Decorate/01_JointGroup/PlJointGroup.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Partner/ActionData/RideGround/PN_RideGround_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Partner/ActionData/RideGround/PN_RideGround_ActionID.user"
+    },
+    {
+      "hash": 1220375138,
+      "name": "GameDesign/Partner/ActionData/Common/PartnerDetectTerrainParam.user"
+    },
+    {
+      "hash": 1353874836,
+      "name": "GameDesign/Character/Humanoid/AnimationData/IK/RiderFbikParam.user"
+    },
+    {
+      "hash": 1558326945,
+      "name": "GameDesign/Character/Humanoid/AnimationData/IK/RiderRigInfo.user"
+    },
+    {
+      "hash": 3083631360,
+      "name": "GameDesign/Character/Humanoid/AnimationData/IK/RiderIkCtrlSetup.user"
+    },
+    {
+      "hash": 3238596883,
+      "name": "GameDesign/Player/CommonData/LookAtData/PlayerHeadControlParam.user"
+    },
+    {
+      "hash": 929940722,
+      "name": "GameDesign/Partner/PN101_10_004/CommonData/PN101_10_004_BasicParam.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.WorldPartnerHumanParamPack"
+    ],
+    "rsz": [
+      {
+        "_MotionBankAssetsList": [
+          {
+            "_MotionBank": "Art/Motion/01_Player/plm_FieldBase.motbank\u0000",
+            "_MotionExtendBank": {
+              "extern_path": "Art/Motion/01_Player/plm_FieldBase_meb.user"
+            },
+            "_MotionConnectBank": {
+              "extern_path": "Art/Motion/01_Player/plm_FieldBase_mcb.user"
+            },
+            "_Order": 0
+          },
+          {
+            "_MotionBank": "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/01_Unique/U0005/U0005_Ride_Bank.motbank\u0000",
+            "_MotionExtendBank": {
+              "extern_path": "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/01_Unique/U0005/U0005_Ride_Bank_meb.user"
+            },
+            "_MotionConnectBank": {
+              "extern_path": "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/01_Unique/U0005/U0005_Ride_Bank_mcb.user"
+            },
+            "_Order": 0
+          }
+        ],
+        "_JointGroup": {
+          "extern_path": "Art/Motion/01_Player/00_Decorate/01_JointGroup/PlJointGroup.user"
+        },
+        "_ActionDataSetHolder": {
+          "_DataSet_Base": [
+            {
+              "_Param": {
+                "extern_path": "GameDesign/Partner/ActionData/RideGround/PN_RideGround_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "extern_path": "GameDesign/Partner/ActionData/RideGround/PN_RideGround_ActionID.user"
+                },
+                "_ExportGuid": "268413f8-9392-4375-98ec-b4ace8918dee"
+              }
+            }
+          ],
+          "_DataSet_Sub": []
+        },
+        "_DetectTerrainParam": {
+          "extern_path": "GameDesign/Partner/ActionData/Common/PartnerDetectTerrainParam.user"
+        },
+        "_InertiaFbik": {
+          "extern_path": "GameDesign/Character/Humanoid/AnimationData/IK/RiderFbikParam.user"
+        },
+        "_FbikRigInfo": {
+          "extern_path": "GameDesign/Character/Humanoid/AnimationData/IK/RiderRigInfo.user"
+        },
+        "_SpeedTreeCollision": {},
+        "_WorldCharacterAnimationLodParam": {},
+        "_IkCtrlSetupParam": {
+          "extern_path": "GameDesign/Character/Humanoid/AnimationData/IK/RiderIkCtrlSetup.user"
+        },
+        "_HeadControlParam": {
+          "extern_path": "GameDesign/Player/CommonData/LookAtData/PlayerHeadControlParam.user"
+        },
+        "_PartnerBasicParam": {
+          "extern_path": "GameDesign/Partner/PN101_10_004/CommonData/PN101_10_004_BasicParam.user"
+        }
+      }
+    ]
+  }
+}

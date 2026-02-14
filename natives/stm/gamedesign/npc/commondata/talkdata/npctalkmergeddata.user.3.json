@@ -1,0 +1,118 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1818989128,
+      "name": "GameDesign/NPC/CommonData/TalkData/BC110/NpcTalk_BC110_1A.user"
+    },
+    {
+      "hash": 1818989128,
+      "name": "GameDesign/NPC/CommonData/TalkData/BC110/NpcTalk_BC110_1B.user"
+    },
+    {
+      "hash": 1818989128,
+      "name": "GameDesign/NPC/CommonData/TalkData/BC110/NpcTalk_BC110_1C.user"
+    },
+    {
+      "hash": 1818989128,
+      "name": "GameDesign/NPC/CommonData/TalkData/SubQuest/NpcTalk_SQ_BC110.user"
+    },
+    {
+      "hash": 1818989128,
+      "name": "GameDesign/NPC/CommonData/TalkData/ST100/NpcTalk_ST100_1A.user"
+    },
+    {
+      "hash": 1818989128,
+      "name": "GameDesign/NPC/CommonData/TalkData/ST100/NpcTalk_ST100_1B.user"
+    },
+    {
+      "hash": 1818989128,
+      "name": "GameDesign/NPC/CommonData/TalkData/ST100/NpcTalk_ST100_1C.user"
+    },
+    {
+      "hash": 1818989128,
+      "name": "GameDesign/NPC/CommonData/TalkData/SubQuest/NpcTalk_SQ_ST100.user"
+    },
+    {
+      "hash": 1818989128,
+      "name": "GameDesign/NPC/CommonData/TalkData/Common/NpcTalk_CatShop.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.NpcTalkMergedData"
+    ],
+    "rsz": [
+      {
+        "_TalkData_BC110": {
+          "_MainTalkData": [
+            {
+              "_TalkData": {
+                "extern_path": "GameDesign/NPC/CommonData/TalkData/BC110/NpcTalk_BC110_1A.user"
+              },
+              "_StoryFlag": {
+                "_Value": "M_0A0"
+              }
+            },
+            {
+              "_TalkData": {
+                "extern_path": "GameDesign/NPC/CommonData/TalkData/BC110/NpcTalk_BC110_1B.user"
+              },
+              "_StoryFlag": {
+                "_Value": "M_1A0"
+              }
+            },
+            {
+              "_TalkData": {
+                "extern_path": "GameDesign/NPC/CommonData/TalkData/BC110/NpcTalk_BC110_1C.user"
+              },
+              "_StoryFlag": {
+                "_Value": "M_1B0"
+              }
+            }
+          ],
+          "_SubQuestTalkData": {
+            "extern_path": "GameDesign/NPC/CommonData/TalkData/SubQuest/NpcTalk_SQ_BC110.user"
+          }
+        },
+        "_TalkData_ST100": {
+          "_MainTalkData": [
+            {
+              "_TalkData": {
+                "extern_path": "GameDesign/NPC/CommonData/TalkData/ST100/NpcTalk_ST100_1A.user"
+              },
+              "_StoryFlag": {
+                "_Value": "M_0A0"
+              }
+            },
+            {
+              "_TalkData": {
+                "extern_path": "GameDesign/NPC/CommonData/TalkData/ST100/NpcTalk_ST100_1B.user"
+              },
+              "_StoryFlag": {
+                "_Value": "M_1A0"
+              }
+            },
+            {
+              "_TalkData": {
+                "extern_path": "GameDesign/NPC/CommonData/TalkData/ST100/NpcTalk_ST100_1C.user"
+              },
+              "_StoryFlag": {
+                "_Value": "M_1B0"
+              }
+            }
+          ],
+          "_SubQuestTalkData": {
+            "extern_path": "GameDesign/NPC/CommonData/TalkData/SubQuest/NpcTalk_SQ_ST100.user"
+          }
+        },
+        "_CommonTalkDataList": [
+          {
+            "extern_path": "GameDesign/NPC/CommonData/TalkData/Common/NpcTalk_CatShop.user"
+          }
+        ]
+      }
+    ]
+  }
+}

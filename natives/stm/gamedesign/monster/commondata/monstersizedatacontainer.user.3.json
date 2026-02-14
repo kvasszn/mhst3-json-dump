@@ -1,0 +1,99 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2501061888,
+      "name": "GameDesign/Monster/CommonData/EnemyColliderSize_Encount.user"
+    },
+    {
+      "hash": 2501061888,
+      "name": "GameDesign/Monster/CommonData/OtomonColliderSize_Encount.user"
+    },
+    {
+      "hash": 2501061888,
+      "name": "GameDesign/Monster/CommonData/MonsterColliderSize_Press.user"
+    },
+    {
+      "hash": 2501061888,
+      "name": "GameDesign/Otomon/CommonData/Data/OtomonColliderSize_Press.user"
+    },
+    {
+      "hash": 2501061888,
+      "name": "GameDesign/Monster/CommonData/MonsterColliderSize_Damage.user"
+    },
+    {
+      "hash": 2501061888,
+      "name": "GameDesign/Monster/CommonData/MonsterColliderSize_RideMarker.user"
+    },
+    {
+      "hash": 894780535,
+      "name": "GameDesign/Monster/CommonData/MonsterTerrainColliderSize.user"
+    },
+    {
+      "hash": 715823301,
+      "name": "GameDesign/Monster/CommonData/MonsterDetectTerrainParamData.user"
+    },
+    {
+      "hash": 2501061888,
+      "name": "GameDesign/Otomon/CommonData/Data/OtomonColliderSize_Attack.user"
+    },
+    {
+      "hash": 2501061888,
+      "name": "GameDesign/Monster/CommonData/MonsterColliderSize_NpcApproachMarker.user"
+    },
+    {
+      "hash": 2501061888,
+      "name": "GameDesign/Monster/CommonData/MonsterColliderSize_NpcPress.user"
+    },
+    {
+      "hash": 2005761489,
+      "name": "GameDesign/Monster/CommonData/MonsterCameraOverlapTransparencyConditionParamData.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.MonsterSizeDataContainer"
+    ],
+    "rsz": [
+      {
+        "_EmEncountSizeParam": {
+          "extern_path": "GameDesign/Monster/CommonData/EnemyColliderSize_Encount.user"
+        },
+        "_OtEncountSizeParam": {
+          "extern_path": "GameDesign/Monster/CommonData/OtomonColliderSize_Encount.user"
+        },
+        "_EmPressSizeData": {
+          "extern_path": "GameDesign/Monster/CommonData/MonsterColliderSize_Press.user"
+        },
+        "_OtPressSizeData": {
+          "extern_path": "GameDesign/Otomon/CommonData/Data/OtomonColliderSize_Press.user"
+        },
+        "_DamageSizeData": {
+          "extern_path": "GameDesign/Monster/CommonData/MonsterColliderSize_Damage.user"
+        },
+        "_RideMarkerSizeData": {
+          "extern_path": "GameDesign/Monster/CommonData/MonsterColliderSize_RideMarker.user"
+        },
+        "_TerrainSizeData": {
+          "extern_path": "GameDesign/Monster/CommonData/MonsterTerrainColliderSize.user"
+        },
+        "_DetectTerrainParamData": {
+          "extern_path": "GameDesign/Monster/CommonData/MonsterDetectTerrainParamData.user"
+        },
+        "_AttackSizeData": {
+          "extern_path": "GameDesign/Otomon/CommonData/Data/OtomonColliderSize_Attack.user"
+        },
+        "_NpcApproachMarkerSizeData": {
+          "extern_path": "GameDesign/Monster/CommonData/MonsterColliderSize_NpcApproachMarker.user"
+        },
+        "_NpcPressSizeData": {
+          "extern_path": "GameDesign/Monster/CommonData/MonsterColliderSize_NpcPress.user"
+        },
+        "_CameraOverlapTransparencyConditionParamData": {
+          "extern_path": "GameDesign/Monster/CommonData/MonsterCameraOverlapTransparencyConditionParamData.user"
+        }
+      }
+    ]
+  }
+}

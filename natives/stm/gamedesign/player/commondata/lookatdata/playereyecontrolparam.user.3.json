@@ -1,0 +1,117 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.EyeControlParam"
+    ],
+    "rsz": [
+      {
+        "_Interpolation": {
+          "_FadeInSpeed": 2.0,
+          "_FadeOutSpeed": 2.0,
+          "_DampingX": {
+            "_Damping": 0.9900000095367432,
+            "_TimeScale": 1.0
+          },
+          "_DampingY": {
+            "_Damping": 0.9900000095367432,
+            "_TimeScale": 1.0
+          },
+          "_DampingBasisAxis": {
+            "_Damping": 1.0,
+            "_TimeScale": 1.0
+          },
+          "_DampingMotionBasis": {
+            "_Damping": 0.949999988079071,
+            "_TimeScale": 1.0
+          },
+          "_MaxBasisErrorRad": 0.5235987901687622
+        },
+        "_Limit": {
+          "_LeftY": 50.0,
+          "_RightY": 50.0,
+          "_UpX": 20.0,
+          "_DownX": 20.0,
+          "_UpX_MinRate": 0.20000000298023224,
+          "_DownX_MinRate": 0.20000000298023224,
+          "_MaxMoveSpeed": 0.0
+        },
+        "_LRChangeOffsetDeg": 20.0,
+        "_UseFacial": true,
+        "_LeftJoints": {
+          "_EyeJoint": {
+            "_Hash": 74550293
+          },
+          "_UpMotionID": 10,
+          "_DownMotionID": 12,
+          "_LeftMotionID": 14,
+          "_RightMotionID": 16
+        },
+        "_RightJoints": {
+          "_EyeJoint": {
+            "_Hash": 1830544139
+          },
+          "_UpMotionID": 10,
+          "_DownMotionID": 12,
+          "_LeftMotionID": 14,
+          "_RightMotionID": 16
+        },
+        "_Detail": {
+          "_BlendRateMax": 1.0,
+          "_MoveDegX": 0.0,
+          "_MoveDegY": 0.0,
+          "_MotionRateX": 0.0,
+          "_MotionRateY": 0.0,
+          "_MotionRateZ": 1.0,
+          "_BlendRatePattern": "EaseType",
+          "_EaseType": "Linear",
+          "_EasingSpeed": 1.0,
+          "_SpringConst": 5.5,
+          "_DampingConst": 4.75,
+          "_AnimationCurve": {
+            "keys": [
+              {
+                "value": 0.0,
+                "curve_type": 0,
+                "time": 0.0,
+                "in_normal_x": 0.0,
+                "in_normal_y": 0.0,
+                "out_normal_x": 0.0,
+                "out_normal_y": 0.0
+              },
+              {
+                "value": 0.0,
+                "curve_type": 0,
+                "time": 2.0,
+                "in_normal_x": 0.0,
+                "in_normal_y": 0.0,
+                "out_normal_x": 0.0,
+                "out_normal_y": 0.0
+              }
+            ],
+            "min_value": 0.0,
+            "max_value": 1.0,
+            "min_time": 0.0,
+            "max_time": 2.0,
+            "loop_count": 0,
+            "loop_wrap_no": 2
+          }
+        },
+        "_LeftEyeOffset": [
+          0.0,
+          -6.0,
+          0.0,
+          0.0
+        ],
+        "_RightEyeOffset": [
+          0.0,
+          -6.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/90-common/50-skill-cm/cm_3way_em_cam.user"
+    },
+    {
+      "hash": 3592686796,
+      "name": "GameDesign/Battle/BattleCutData/mo043/3way/em043_3power_mot.user"
+    },
+    {
+      "hash": 947447025,
+      "name": "GameDesign/Battle/BattleCutData/mo043/3way/em043_3power_eff.user"
+    },
+    {
+      "hash": 3592686796,
+      "name": "GameDesign/Battle/BattleCutData/mo043/3way/em043_3speed_mot.user"
+    },
+    {
+      "hash": 947447025,
+      "name": "GameDesign/Battle/BattleCutData/mo043/3way/em043_3speed_eff.user"
+    },
+    {
+      "hash": 3592686796,
+      "name": "GameDesign/Battle/BattleCutData/mo043/3way/em043_3technic_mot.user"
+    },
+    {
+      "hash": 947447025,
+      "name": "GameDesign/Battle/BattleCutData/mo043/3way/em043_3technic_eff.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/mo043/unique/em043_atk3-blaster_cam.user"
+    },
+    {
+      "hash": 3592686796,
+      "name": "GameDesign/Battle/BattleCutData/mo043/unique/em043_atk3-blaster_mot.user"
+    },
+    {
+      "hash": 947447025,
+      "name": "GameDesign/Battle/BattleCutData/90-common/00_skill-com/hit_breath_all_eff.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/mo043/unique/em043_atk4-dra-eat_cam.user"
+    },
+    {
+      "hash": 3592686796,
+      "name": "GameDesign/Battle/BattleCutData/mo043/unique/em043_atk4-dra-eat_mot.user"
+    },
+    {
+      "hash": 947447025,
+      "name": "GameDesign/Battle/BattleCutData/mo043/unique/em043_atk4-dra-eat_eff.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/mo043/unique/em043_atk1-pump-up_cam.user"
+    },
+    {
+      "hash": 3592686796,
+      "name": "GameDesign/Battle/BattleCutData/mo043/unique/em043_atk1-pump-up_mot.user"
+    },
+    {
+      "hash": 947447025,
+      "name": "GameDesign/Battle/BattleCutData/mo043/unique/em043_atk1-pump-up_eff.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/mo043/unique/em043_atk2-hungry_cam.user"
+    },
+    {
+      "hash": 3592686796,
+      "name": "GameDesign/Battle/BattleCutData/mo043/unique/em043_atk2-hungry_mot.user"
+    },
+    {
+      "hash": 947447025,
+      "name": "GameDesign/Battle/BattleCutData/mo043/unique/em043_atk2-hungry_eff.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.BattleActionData"
+    ],
+    "rsz": [
+      {
+        "_BtlActDataList": [
+          {
+            "_Guid": "7510dc03-1280-44f4-82f6-1516845632c7",
+            "_ActType": "USE_SKILL",
+            "_LoreCutType": "INVALID",
+            "_IsUseUniqueCutData": false,
+            "_CutCameraData": {},
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_EffectAttribute": "A00_Normal\u0000",
+            "_CutSoundData": {}
+          },
+          {
+            "_Guid": "12893fe7-e06d-4595-ab9d-ef6a10b2c573",
+            "_ActType": "BASIC_ATTACK",
+            "_LoreCutType": "INVALID",
+            "_IsUseUniqueCutData": true,
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/90-common/50-skill-cm/cm_3way_em_cam.user"
+            },
+            "_CutMotData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/mo043/3way/em043_3power_mot.user"
+            },
+            "_CutEffectData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/mo043/3way/em043_3power_eff.user"
+            },
+            "_EffectAttribute": "A99_Auto\u0000",
+            "_CutSoundData": {}
+          },
+          {
+            "_Guid": "a4ac248d-643c-4990-9887-10d5f5e5e788",
+            "_ActType": "BASIC_ATTACK",
+            "_LoreCutType": "INVALID",
+            "_IsUseUniqueCutData": true,
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/90-common/50-skill-cm/cm_3way_em_cam.user"
+            },
+            "_CutMotData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/mo043/3way/em043_3speed_mot.user"
+            },
+            "_CutEffectData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/mo043/3way/em043_3speed_eff.user"
+            },
+            "_EffectAttribute": "A99_Auto\u0000",
+            "_CutSoundData": {}
+          },
+          {
+            "_Guid": "50d98a70-a243-4ca1-bf3c-17731de534da",
+            "_ActType": "BASIC_ATTACK",
+            "_LoreCutType": "INVALID",
+            "_IsUseUniqueCutData": true,
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/90-common/50-skill-cm/cm_3way_em_cam.user"
+            },
+            "_CutMotData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/mo043/3way/em043_3technic_mot.user"
+            },
+            "_CutEffectData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/mo043/3way/em043_3technic_eff.user"
+            },
+            "_EffectAttribute": "A99_Auto\u0000",
+            "_CutSoundData": {}
+          },
+          {
+            "_Guid": "5a8edb79-2808-4166-ac85-8f020d42252e",
+            "_ActType": "USE_SKILL",
+            "_LoreCutType": "INVALID",
+            "_IsUseUniqueCutData": true,
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/mo043/unique/em043_atk3-blaster_cam.user"
+            },
+            "_CutMotData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/mo043/unique/em043_atk3-blaster_mot.user"
+            },
+            "_CutEffectData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/90-common/00_skill-com/hit_breath_all_eff.user"
+            },
+            "_EffectAttribute": "A05_Dragon\u0000",
+            "_CutSoundData": {}
+          },
+          {
+            "_Guid": "d6a150ab-5073-4edb-8ff5-ea00ded1838f",
+            "_ActType": "USE_SKILL",
+            "_LoreCutType": "INVALID",
+            "_IsUseUniqueCutData": true,
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/mo043/unique/em043_atk4-dra-eat_cam.user"
+            },
+            "_CutMotData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/mo043/unique/em043_atk4-dra-eat_mot.user"
+            },
+            "_CutEffectData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/mo043/unique/em043_atk4-dra-eat_eff.user"
+            },
+            "_EffectAttribute": "A05_Dragon\u0000",
+            "_CutSoundData": {}
+          },
+          {
+            "_Guid": "12a2b85c-50c1-4b48-8e80-70f7083721cc",
+            "_ActType": "USE_SKILL",
+            "_LoreCutType": "INVALID",
+            "_IsUseUniqueCutData": true,
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/mo043/unique/em043_atk4-dra-eat_cam.user"
+            },
+            "_CutMotData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/mo043/unique/em043_atk4-dra-eat_mot.user"
+            },
+            "_CutEffectData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/mo043/unique/em043_atk4-dra-eat_eff.user"
+            },
+            "_EffectAttribute": "A00_Normal\u0000",
+            "_CutSoundData": {}
+          },
+          {
+            "_Guid": "021f3f29-73fe-4b81-90e8-f603e512a5b8",
+            "_ActType": "USE_SKILL",
+            "_LoreCutType": "INVALID",
+            "_IsUseUniqueCutData": true,
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/mo043/unique/em043_atk1-pump-up_cam.user"
+            },
+            "_CutMotData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/mo043/unique/em043_atk1-pump-up_mot.user"
+            },
+            "_CutEffectData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/mo043/unique/em043_atk1-pump-up_eff.user"
+            },
+            "_EffectAttribute": "A05_Dragon\u0000",
+            "_CutSoundData": {}
+          },
+          {
+            "_Guid": "ffa26397-d006-44e4-84be-c899c3a68fa7",
+            "_ActType": "USE_SKILL",
+            "_LoreCutType": "INVALID",
+            "_IsUseUniqueCutData": true,
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/mo043/unique/em043_atk2-hungry_cam.user"
+            },
+            "_CutMotData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/mo043/unique/em043_atk2-hungry_mot.user"
+            },
+            "_CutEffectData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/mo043/unique/em043_atk2-hungry_eff.user"
+            },
+            "_EffectAttribute": "A00_Normal\u0000",
+            "_CutSoundData": {}
+          }
+        ]
+      }
+    ]
+  }
+}

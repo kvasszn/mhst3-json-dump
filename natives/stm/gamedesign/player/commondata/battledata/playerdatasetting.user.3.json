@@ -1,0 +1,29 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3522744884,
+      "name": "GameDesign/Player/CommonData/BattleData/PlayerData.user"
+    },
+    {
+      "hash": 3497716877,
+      "name": "GameDesign/Player/CommonData/BattleData/PlayerLevelData.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.PlayerDataSetting"
+    ],
+    "rsz": [
+      {
+        "_PlayerData": {
+          "extern_path": "GameDesign/Player/CommonData/BattleData/PlayerData.user"
+        },
+        "_PlayerLevelData": {
+          "extern_path": "GameDesign/Player/CommonData/BattleData/PlayerLevelData.user"
+        }
+      }
+    ]
+  }
+}

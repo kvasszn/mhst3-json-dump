@@ -1,0 +1,161 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1321977096,
+      "name": "GameDesign/Story/Common/MissionDemo/PM_1A_002/MissionCameraWorkData_PM_1A_002.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.MissionDemoData"
+    ],
+    "rsz": [
+      {
+        "_MissionDemoID": "PM_1A_002",
+        "_IsCreateAnimal": false,
+        "_PlayerSetting": {
+          "_Position": [
+            412.5960388183594,
+            188.72708129882812,
+            -249.59266662597656,
+            0.0
+          ],
+          "_Rotation": [
+            0.0,
+            0.7618971467018127,
+            0.0,
+            0.6476981043815613
+          ],
+          "_IsKeepPosRot": false,
+          "_DisableLookAt": false
+        },
+        "_NpcSettings": [
+          {
+            "_Position": [
+              414.41717529296875,
+              188.60000610351562,
+              -248.62225341796875,
+              0.0
+            ],
+            "_Rotation": [
+              0.0,
+              -0.8277294039726257,
+              0.0,
+              0.5611274838447571
+            ],
+            "_NpcID": "NPC102_10_007_000",
+            "_IgnoreHideItem": false,
+            "_DisableLookAt": false
+          },
+          {
+            "_Position": [
+              412.5899963378906,
+              188.76185607910156,
+              -249.00233459472656,
+              0.0
+            ],
+            "_Rotation": [
+              0.0,
+              0.6760948896408081,
+              0.0,
+              0.736814558506012
+            ],
+            "_NpcID": "NPC301_10_010_000",
+            "_IgnoreHideItem": false,
+            "_DisableLookAt": false
+          },
+          {
+            "_Position": [
+              413.8417053222656,
+              188.6901397705078,
+              -248.04612731933594,
+              0.0
+            ],
+            "_Rotation": [
+              0.0,
+              0.9258203506469727,
+              0.0,
+              -0.3779641091823578
+            ],
+            "_NpcID": "NPC101_20_002_000",
+            "_IgnoreHideItem": false,
+            "_DisableLookAt": false
+          }
+        ],
+        "_EnemySettings": [],
+        "_CameraWorkData": {
+          "extern_path": "GameDesign/Story/Common/MissionDemo/PM_1A_002/MissionCameraWorkData_PM_1A_002.user"
+        },
+        "_FirstCameraGroupGuid": "7ab2f531-da9c-4d77-8874-bb2a70f620e7",
+        "_ActionSettings": [
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_CameraGroupGuid": "7ab2f531-da9c-4d77-8874-bb2a70f620e7"
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_MessageTextId": "ce5aa742-b6aa-4da0-b1cc-fa684ab2c8ff"
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_CameraGroupGuid": "bd07e6f5-15af-43a0-8615-b509bcd22f5f"
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_WaitSecound": 1.0
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_MessageTextId": "a8c2bb84-276d-4520-a400-67bd25b1e28b"
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_WaitSecound": 0.5
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_MessageTextId": "1cc7b750-8066-439e-b7e2-87fc9f4da45c"
+                }
+              }
+            ]
+          }
+        ],
+        "_HighQualityGraphicsOBBs": []
+      }
+    ]
+  }
+}

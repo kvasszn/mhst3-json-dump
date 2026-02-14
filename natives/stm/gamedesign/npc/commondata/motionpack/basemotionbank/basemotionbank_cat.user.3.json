@@ -1,0 +1,47 @@
+{
+  "resource_names": [
+    "Art/Motion/03_Npc/01_VariationPack/01_Cat_Bone/00_Mob/Cat_Stand_Bank.motbank"
+  ],
+  "children": [
+    {
+      "hash": 4121874154,
+      "name": "Art/Motion/03_Npc/01_VariationPack/01_Cat_Bone/00_Mob/Cat_Stand_Bank_meb.user"
+    },
+    {
+      "hash": 3607999196,
+      "name": "Art/Motion/03_Npc/01_VariationPack/01_Cat_Bone/00_Mob/Cat_Stand_Bank_mcb.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.NpcBaseMotionBankPack"
+    ],
+    "rsz": [
+      {
+        "_StandMotBank": {
+          "_MotionBank": "Art/Motion/03_Npc/01_VariationPack/01_Cat_Bone/00_Mob/Cat_Stand_Bank.motbank\u0000",
+          "_MotionExtendBank": {
+            "extern_path": "Art/Motion/03_Npc/01_VariationPack/01_Cat_Bone/00_Mob/Cat_Stand_Bank_meb.user"
+          },
+          "_MotionConnectBank": {
+            "extern_path": "Art/Motion/03_Npc/01_VariationPack/01_Cat_Bone/00_Mob/Cat_Stand_Bank_mcb.user"
+          },
+          "_Order": 0
+        },
+        "_SitMotBank": {
+          "_MotionBank": "",
+          "_MotionExtendBank": {},
+          "_MotionConnectBank": {},
+          "_Order": 0
+        },
+        "_GroundMotBank": {
+          "_MotionBank": "",
+          "_MotionExtendBank": {},
+          "_MotionConnectBank": {},
+          "_Order": 0
+        }
+      }
+    ]
+  }
+}

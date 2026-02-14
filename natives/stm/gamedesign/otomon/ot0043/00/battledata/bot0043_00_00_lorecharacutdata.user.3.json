@@ -1,0 +1,597 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_000_eat_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_001_breath-single_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_002_breath-all_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_003_liquid-single_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_004_liquid-all_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_026_throw-obj_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_008_beam_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_009_charge_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_010_physical-attack-fang_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_011_physical-attack-tail_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_012_physical-attack-body_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_013_physical-attack-claw_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_016_roar-debuff_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_015_roar-buff-heal_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_018_crossing-attack_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_019_ground-attack_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_022_summon-attack_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_023_wear-attribute_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_028_gas-scatter_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_030_rage-rush-overall_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_038_crush-ground-punch_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_032_supernova_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_033_absolute-zero-space_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_035_horn-attack_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_037_boisterous-dance_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_040_physical-attack-strongfang_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_042_physical-attack-strongtail_cam.user"
+    },
+    {
+      "hash": 3502772914,
+      "name": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_045_roar-2_cam.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.LoreBattleCharaCutData"
+    ],
+    "rsz": [
+      {
+        "_ParamList": [
+          {
+            "_SkillMotType": "EAT",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_000_eat_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "BREATH_SINGLE",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_001_breath-single_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "BREATH_ALL",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_002_breath-all_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "LIQUID_SINGLE",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_003_liquid-single_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "LIQUID_ALL",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_004_liquid-all_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "STRONG_BREATH_SINGLE",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_001_breath-single_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "STRONG_BREATH_ALL",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_002_breath-all_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "TRAP",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_026_throw-obj_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "BEAM",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_008_beam_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "CHARGE",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_009_charge_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "PHYSICAL_ATTACK_FANG",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_010_physical-attack-fang_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "PHYSICAL_ATTACK_TAIL",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_011_physical-attack-tail_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "PHYSICAL_ATTACK_BODY",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_012_physical-attack-body_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "PHYSICAL_ATTACK_CLAW",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_013_physical-attack-claw_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "LOUD_ROAR_ATTACK",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_016_roar-debuff_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "ROAR_BUFF_HEAL",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_015_roar-buff-heal_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "ROAR_DEBUFF",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_016_roar-debuff_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "ROAR_FLASH",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_016_roar-debuff_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "CROSSING_ATTACK",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_018_crossing-attack_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "GROUND_ATTACK",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_019_ground-attack_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "ABSORB_ATTACK",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_010_physical-attack-fang_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "THROW",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_026_throw-obj_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "SUMMON_ATTACK",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_022_summon-attack_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "WEAR_ATTRIBUTE",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_023_wear-attribute_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "SONG_BUFF_HEAL",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_015_roar-buff-heal_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "SONG_DEBUFF",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_016_roar-debuff_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "THROW_MUD",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_026_throw-obj_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "TORNADO",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_001_breath-single_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "GAS_SCATTER",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_028_gas-scatter_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "THROW_SPINE",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_026_throw-obj_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "RAGE_RUSH_OVERALL",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_030_rage-rush-overall_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "CALAMITY_SLASH",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_038_crush-ground-punch_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "SUPERNOVA",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_032_supernova_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "ABSOLUTE_ZERO_SPACE",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_033_absolute-zero-space_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "FLOOD",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_026_throw-obj_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "HORN_ATTACK",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_035_horn-attack_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "ELDER_DRAGON_PRESSURE",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_016_roar-debuff_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "BOISTEROUS_DANCE",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_037_boisterous-dance_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "CRUSH_GROUND_PUNCH",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_038_crush-ground-punch_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "PHYSICAL_FANG_ALL",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_010_physical-attack-fang_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "FANG_STRENGTH_ATTACK",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_040_physical-attack-strongfang_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "PHYSICAL_TAIL_ALL",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_011_physical-attack-tail_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "TAIL_STRENGTH_ATTACK",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_042_physical-attack-strongtail_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "QUEEN_VENOM",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_011_physical-attack-tail_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "PHYSICAL_CLAW_ALL",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_013_physical-attack-claw_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "ROAR_BUFF",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_045_roar-2_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "ROAR_BARRIER",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_045_roar-2_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "ROAR_HIDE_PRESENCE",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_009_charge_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "HEART_GIFT",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_015_roar-buff-heal_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "THROW_SINGLE_ALL",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_026_throw-obj_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "ROAR_DMG",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_016_roar-debuff_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          },
+          {
+            "_SkillMotType": "ROAR_BUFF_MYSELF",
+            "_CutCameraData": {
+              "extern_path": "GameDesign/Battle/BattleCutData/skill/sk011/3/sk011_3_045_roar-2_cam.user"
+            },
+            "_CutMotData": {},
+            "_CutEffectData": {},
+            "_CutSoundData": {}
+          }
+        ]
+      }
+    ]
+  }
+}

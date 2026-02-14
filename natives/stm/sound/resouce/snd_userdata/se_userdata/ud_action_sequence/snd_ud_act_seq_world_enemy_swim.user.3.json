@@ -1,0 +1,86 @@
+{
+  "resource_names": [
+    "Sound/Resouce/snd_UserCurve/snd_uc_enemy_action_run_now.ucurve",
+    "Sound/Resouce/snd_UserCurve/snd_uc_enemy_action_run.ucurve"
+  ],
+  "children": [
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Enemy/CommonData/ActionData/WorldEnemyActionID_Swim.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.snd_user_data.SoundActionUserCurveListData"
+    ],
+    "rsz": [
+      {
+        "_ActionUserCurveList": [
+          {
+            "_UserCurveConditionList": [],
+            "_Action": "fbd0a827-626a-4efb-826f-7f94100859a9"
+          },
+          {
+            "_UserCurveConditionList": [],
+            "_Action": "b2465cef-abde-4600-90d4-215fe683f39a"
+          },
+          {
+            "_UserCurveConditionList": [],
+            "_Action": "e02fec13-6c63-4581-8ff7-5b0bfcda8473"
+          },
+          {
+            "_UserCurveConditionList": [
+              {
+                "_Condition": "Common",
+                "_UserCurveInfoList": [
+                  {
+                    "_UserCurveResourceInfoList": [
+                      {
+                        "_LoopFrame": 0.0,
+                        "_UserCurveAsset": "Sound/Resouce/snd_UserCurve/snd_uc_enemy_action_run_now.ucurve\u0000"
+                      }
+                    ],
+                    "_OnEndUserCurveList": []
+                  }
+                ],
+                "_ActionList": []
+              }
+            ],
+            "_Action": "0d99cc48-7a31-4155-8009-1664ff63258d"
+          },
+          {
+            "_UserCurveConditionList": [
+              {
+                "_Condition": "Common",
+                "_UserCurveInfoList": [
+                  {
+                    "_UserCurveResourceInfoList": [
+                      {
+                        "_LoopFrame": -1.0,
+                        "_UserCurveAsset": "Sound/Resouce/snd_UserCurve/snd_uc_enemy_action_run.ucurve\u0000"
+                      },
+                      {
+                        "_LoopFrame": 0.0,
+                        "_UserCurveAsset": "Sound/Resouce/snd_UserCurve/snd_uc_enemy_action_run_now.ucurve\u0000"
+                      }
+                    ],
+                    "_OnEndUserCurveList": []
+                  }
+                ],
+                "_ActionList": []
+              }
+            ],
+            "_Action": "b3b89890-a722-4c0a-be83-f693f666344f"
+          }
+        ],
+        "_ActionIDHolder": {
+          "_ActionID": {
+            "extern_path": "GameDesign/Enemy/CommonData/ActionData/WorldEnemyActionID_Swim.user"
+          },
+          "_ExportGuid": "7c7e04cd-04de-44ba-b476-38084686cfc1"
+        }
+      }
+    ]
+  }
+}

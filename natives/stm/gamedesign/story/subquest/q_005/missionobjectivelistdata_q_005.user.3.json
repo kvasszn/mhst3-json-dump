@@ -1,0 +1,82 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.AppMissionObjectiveListDataSubQuest"
+    ],
+    "rsz": [
+      {
+        "v0": [
+          {
+            "v0": 0,
+            "v1": {
+              "v0": {
+                "data": [
+                  0
+                ]
+              },
+              "v1": "GameDesign/Story/SubQuest/Q_005/Objective/ObjectivePrefab_Q_005_00.pfb\u0000"
+            },
+            "v2": {
+              "_JudgeType": 0,
+              "_ConditionDataList": [
+                {
+                  "_Condition": {}
+                }
+              ]
+            },
+            "v3": {
+              "_JudgeType": 0,
+              "_ConditionDataList": []
+            },
+            "_IsDemoStart": false,
+            "_ScenarioID": {
+              "_UniqueID": 1194176384
+            },
+            "_OnStoryFlagID": -1,
+            "_SubQuestObjectiveInfo": {
+              "_SubQuestProgress": "IS_UNLOCK"
+            }
+          },
+          {
+            "v0": 1,
+            "v1": {
+              "v0": {
+                "data": [
+                  0
+                ]
+              },
+              "v1": "GameDesign/Story/SubQuest/Q_005/Objective/ObjectivePrefab_Q_005_01.pfb\u0000"
+            },
+            "v2": {
+              "_JudgeType": 0,
+              "_ConditionDataList": [
+                {
+                  "_Condition": {
+                    "_SuccessObjectiveIDList": [
+                      0
+                    ]
+                  }
+                }
+              ]
+            },
+            "v3": {
+              "_JudgeType": 0,
+              "_ConditionDataList": []
+            },
+            "_IsDemoStart": false,
+            "_ScenarioID": {
+              "_UniqueID": 1194176384
+            },
+            "_OnStoryFlagID": -1,
+            "_SubQuestObjectiveInfo": {
+              "_SubQuestProgress": "CAN_SUCCESS"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

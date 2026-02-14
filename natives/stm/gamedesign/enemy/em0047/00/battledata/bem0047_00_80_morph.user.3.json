@@ -1,0 +1,988 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.MorphParamData"
+    ],
+    "rsz": [
+      {
+        "_MorphParamList": [
+          {
+            "_IsEnable": true,
+            "_MorphID": "ID_BTL_MORPH_CHG_NORMAL",
+            "_MorphMessage": "10d8a689-f44d-4ff6-8474-fbc59167c2f9",
+            "_MorphType": "GROUND",
+            "_ThreeWayType": {
+              "_Value": "THREE_WAY_TYPE_POWER"
+            },
+            "_LinkedMorphID": "ID_BTL_MORPH_CHG_NONE",
+            "_PartsInfoList": [
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              }
+            ],
+            "_PassiveSkillList": [],
+            "_VoidCondition": [],
+            "_BreakDamageRate": -100,
+            "_IsOverwriteResist": false,
+            "_NormalResist": "NORMAL",
+            "_FireResist": "NORMAL",
+            "_WaterResist": "NORMAL",
+            "_ThunderResist": "NORMAL",
+            "_IceResist": "NORMAL",
+            "_DragonResist": "NORMAL",
+            "_IsEnableAttackDisasterStone": false,
+            "_UniqueProcessBit": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[0]",
+            "_PartsInitHpRateByChildkillCountSetting": {
+              "TargetParts": "UNIT_PARTS_INVALID",
+              "TargetCandidate": "PARTS_NORMAL",
+              "HpRateInfo": [
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                },
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                },
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                }
+              ]
+            },
+            "_PartsInitHpRateByPartsBreakSetting": {
+              "TargetParts": "UNIT_PARTS_INVALID",
+              "TargetCandidate": "PARTS_NORMAL",
+              "BreakPartsInfo": [],
+              "HpRateInfo": []
+            },
+            "_InitBreakGauge": 100,
+            "_MorphCountAlignmentSetting": {
+              "ChangeType": "RIGHT",
+              "InitPosition": 1
+            }
+          },
+          {
+            "_IsEnable": true,
+            "_MorphID": "ID_BTL_MORPH_CHG_ANGRY1",
+            "_MorphMessage": "f9cadd02-1f9f-457e-98b7-46678fdac5ac",
+            "_MorphType": "GROUND",
+            "_ThreeWayType": {
+              "_Value": "THREE_WAY_TYPE_TECHNIQUE"
+            },
+            "_LinkedMorphID": "ID_BTL_MORPH_CHG_NONE",
+            "_PartsInfoList": [
+              {
+                "_PartsOn": true,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": true,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": true,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              }
+            ],
+            "_PassiveSkillList": [
+              {
+                "_FixedID": "EM_ATK_UP",
+                "_Level": 3
+              }
+            ],
+            "_VoidCondition": [],
+            "_BreakDamageRate": 0,
+            "_IsOverwriteResist": false,
+            "_NormalResist": "NORMAL",
+            "_FireResist": "NORMAL",
+            "_WaterResist": "NORMAL",
+            "_ThunderResist": "NORMAL",
+            "_IceResist": "NORMAL",
+            "_DragonResist": "NORMAL",
+            "_IsEnableAttackDisasterStone": false,
+            "_UniqueProcessBit": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[0]",
+            "_PartsInitHpRateByChildkillCountSetting": {
+              "TargetParts": "UNIT_PARTS_INVALID",
+              "TargetCandidate": "PARTS_NORMAL",
+              "HpRateInfo": [
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                },
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                },
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                }
+              ]
+            },
+            "_PartsInitHpRateByPartsBreakSetting": {
+              "TargetParts": "UNIT_PARTS_INVALID",
+              "TargetCandidate": "PARTS_NORMAL",
+              "BreakPartsInfo": [],
+              "HpRateInfo": []
+            },
+            "_InitBreakGauge": 100,
+            "_MorphCountAlignmentSetting": {
+              "ChangeType": "RIGHT",
+              "InitPosition": 1
+            }
+          },
+          {
+            "_IsEnable": false,
+            "_MorphID": "ID_BTL_MORPH_CNG_ANGRY2",
+            "_MorphMessage": "f9cadd02-1f9f-457e-98b7-46678fdac5ac",
+            "_MorphType": "GROUND",
+            "_ThreeWayType": {
+              "_Value": "THREE_WAY_TYPE_NONE"
+            },
+            "_LinkedMorphID": "ID_BTL_MORPH_CHG_NONE",
+            "_PartsInfoList": [
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              }
+            ],
+            "_PassiveSkillList": [],
+            "_VoidCondition": [],
+            "_BreakDamageRate": 0,
+            "_IsOverwriteResist": false,
+            "_NormalResist": "NORMAL",
+            "_FireResist": "NORMAL",
+            "_WaterResist": "NORMAL",
+            "_ThunderResist": "NORMAL",
+            "_IceResist": "NORMAL",
+            "_DragonResist": "NORMAL",
+            "_IsEnableAttackDisasterStone": false,
+            "_UniqueProcessBit": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[0]",
+            "_PartsInitHpRateByChildkillCountSetting": {
+              "TargetParts": "UNIT_PARTS_INVALID",
+              "TargetCandidate": "PARTS_NORMAL",
+              "HpRateInfo": [
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                },
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                },
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                }
+              ]
+            },
+            "_PartsInitHpRateByPartsBreakSetting": {
+              "TargetParts": "UNIT_PARTS_INVALID",
+              "TargetCandidate": "PARTS_NORMAL",
+              "BreakPartsInfo": [],
+              "HpRateInfo": []
+            },
+            "_InitBreakGauge": 100,
+            "_MorphCountAlignmentSetting": {
+              "ChangeType": "RIGHT",
+              "InitPosition": 1
+            }
+          },
+          {
+            "_IsEnable": false,
+            "_MorphID": "ID_BTL_MORPH_CNG_ANGRY3",
+            "_MorphMessage": "f9cadd02-1f9f-457e-98b7-46678fdac5ac",
+            "_MorphType": "GROUND",
+            "_ThreeWayType": {
+              "_Value": "THREE_WAY_TYPE_NONE"
+            },
+            "_LinkedMorphID": "ID_BTL_MORPH_CHG_NONE",
+            "_PartsInfoList": [
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              }
+            ],
+            "_PassiveSkillList": [],
+            "_VoidCondition": [],
+            "_BreakDamageRate": 0,
+            "_IsOverwriteResist": false,
+            "_NormalResist": "NORMAL",
+            "_FireResist": "NORMAL",
+            "_WaterResist": "NORMAL",
+            "_ThunderResist": "NORMAL",
+            "_IceResist": "NORMAL",
+            "_DragonResist": "NORMAL",
+            "_IsEnableAttackDisasterStone": false,
+            "_UniqueProcessBit": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[0]",
+            "_PartsInitHpRateByChildkillCountSetting": {
+              "TargetParts": "UNIT_PARTS_INVALID",
+              "TargetCandidate": "PARTS_NORMAL",
+              "HpRateInfo": [
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                },
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                },
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                }
+              ]
+            },
+            "_PartsInitHpRateByPartsBreakSetting": {
+              "TargetParts": "UNIT_PARTS_INVALID",
+              "TargetCandidate": "PARTS_NORMAL",
+              "BreakPartsInfo": [],
+              "HpRateInfo": []
+            },
+            "_InitBreakGauge": 100,
+            "_MorphCountAlignmentSetting": {
+              "ChangeType": "RIGHT",
+              "InitPosition": 1
+            }
+          },
+          {
+            "_IsEnable": false,
+            "_MorphID": "ID_BTL_MORPH_CHG_SPECIAL1",
+            "_MorphMessage": "00000000-0000-0000-0000-000000000000",
+            "_MorphType": "GROUND",
+            "_ThreeWayType": {
+              "_Value": "THREE_WAY_TYPE_NONE"
+            },
+            "_LinkedMorphID": "ID_BTL_MORPH_CHG_NONE",
+            "_PartsInfoList": [
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              }
+            ],
+            "_PassiveSkillList": [],
+            "_VoidCondition": [],
+            "_BreakDamageRate": 0,
+            "_IsOverwriteResist": false,
+            "_NormalResist": "NORMAL",
+            "_FireResist": "NORMAL",
+            "_WaterResist": "NORMAL",
+            "_ThunderResist": "NORMAL",
+            "_IceResist": "NORMAL",
+            "_DragonResist": "NORMAL",
+            "_IsEnableAttackDisasterStone": false,
+            "_UniqueProcessBit": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[0]",
+            "_PartsInitHpRateByChildkillCountSetting": {
+              "TargetParts": "UNIT_PARTS_INVALID",
+              "TargetCandidate": "PARTS_NORMAL",
+              "HpRateInfo": [
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                },
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                },
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                }
+              ]
+            },
+            "_PartsInitHpRateByPartsBreakSetting": {
+              "TargetParts": "UNIT_PARTS_INVALID",
+              "TargetCandidate": "PARTS_NORMAL",
+              "BreakPartsInfo": [],
+              "HpRateInfo": []
+            },
+            "_InitBreakGauge": 100,
+            "_MorphCountAlignmentSetting": {
+              "ChangeType": "RIGHT",
+              "InitPosition": 1
+            }
+          },
+          {
+            "_IsEnable": false,
+            "_MorphID": "ID_BTL_MORPH_CNG_SPECIAL2",
+            "_MorphMessage": "00000000-0000-0000-0000-000000000000",
+            "_MorphType": "GROUND",
+            "_ThreeWayType": {
+              "_Value": "THREE_WAY_TYPE_NONE"
+            },
+            "_LinkedMorphID": "ID_BTL_MORPH_CHG_NONE",
+            "_PartsInfoList": [
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              }
+            ],
+            "_PassiveSkillList": [],
+            "_VoidCondition": [],
+            "_BreakDamageRate": 0,
+            "_IsOverwriteResist": false,
+            "_NormalResist": "NORMAL",
+            "_FireResist": "NORMAL",
+            "_WaterResist": "NORMAL",
+            "_ThunderResist": "NORMAL",
+            "_IceResist": "NORMAL",
+            "_DragonResist": "NORMAL",
+            "_IsEnableAttackDisasterStone": false,
+            "_UniqueProcessBit": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[0]",
+            "_PartsInitHpRateByChildkillCountSetting": {
+              "TargetParts": "UNIT_PARTS_INVALID",
+              "TargetCandidate": "PARTS_NORMAL",
+              "HpRateInfo": [
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                },
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                },
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                }
+              ]
+            },
+            "_PartsInitHpRateByPartsBreakSetting": {
+              "TargetParts": "UNIT_PARTS_INVALID",
+              "TargetCandidate": "PARTS_NORMAL",
+              "BreakPartsInfo": [],
+              "HpRateInfo": []
+            },
+            "_InitBreakGauge": 100,
+            "_MorphCountAlignmentSetting": {
+              "ChangeType": "RIGHT",
+              "InitPosition": 1
+            }
+          },
+          {
+            "_IsEnable": false,
+            "_MorphID": "ID_BTL_MORPH_CNG_SPECIAL3",
+            "_MorphMessage": "00000000-0000-0000-0000-000000000000",
+            "_MorphType": "GROUND",
+            "_ThreeWayType": {
+              "_Value": "THREE_WAY_TYPE_NONE"
+            },
+            "_LinkedMorphID": "ID_BTL_MORPH_CHG_NONE",
+            "_PartsInfoList": [
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              }
+            ],
+            "_PassiveSkillList": [],
+            "_VoidCondition": [],
+            "_BreakDamageRate": 0,
+            "_IsOverwriteResist": false,
+            "_NormalResist": "NORMAL",
+            "_FireResist": "NORMAL",
+            "_WaterResist": "NORMAL",
+            "_ThunderResist": "NORMAL",
+            "_IceResist": "NORMAL",
+            "_DragonResist": "NORMAL",
+            "_IsEnableAttackDisasterStone": false,
+            "_UniqueProcessBit": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[0]",
+            "_PartsInitHpRateByChildkillCountSetting": {
+              "TargetParts": "UNIT_PARTS_INVALID",
+              "TargetCandidate": "PARTS_NORMAL",
+              "HpRateInfo": [
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                },
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                },
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                }
+              ]
+            },
+            "_PartsInitHpRateByPartsBreakSetting": {
+              "TargetParts": "UNIT_PARTS_INVALID",
+              "TargetCandidate": "PARTS_NORMAL",
+              "BreakPartsInfo": [],
+              "HpRateInfo": []
+            },
+            "_InitBreakGauge": 100,
+            "_MorphCountAlignmentSetting": {
+              "ChangeType": "RIGHT",
+              "InitPosition": 1
+            }
+          },
+          {
+            "_IsEnable": false,
+            "_MorphID": "ID_BTL_MORPH_CNG_TRRIGER",
+            "_MorphMessage": "00000000-0000-0000-0000-000000000000",
+            "_MorphType": "GROUND",
+            "_ThreeWayType": {
+              "_Value": "THREE_WAY_TYPE_NONE"
+            },
+            "_LinkedMorphID": "ID_BTL_MORPH_CHG_NONE",
+            "_PartsInfoList": [
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              }
+            ],
+            "_PassiveSkillList": [],
+            "_VoidCondition": [],
+            "_BreakDamageRate": 0,
+            "_IsOverwriteResist": false,
+            "_NormalResist": "NORMAL",
+            "_FireResist": "NORMAL",
+            "_WaterResist": "NORMAL",
+            "_ThunderResist": "NORMAL",
+            "_IceResist": "NORMAL",
+            "_DragonResist": "NORMAL",
+            "_IsEnableAttackDisasterStone": false,
+            "_UniqueProcessBit": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[0]",
+            "_PartsInitHpRateByChildkillCountSetting": {
+              "TargetParts": "UNIT_PARTS_INVALID",
+              "TargetCandidate": "PARTS_NORMAL",
+              "HpRateInfo": [
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                },
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                },
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                }
+              ]
+            },
+            "_PartsInitHpRateByPartsBreakSetting": {
+              "TargetParts": "UNIT_PARTS_INVALID",
+              "TargetCandidate": "PARTS_NORMAL",
+              "BreakPartsInfo": [],
+              "HpRateInfo": []
+            },
+            "_InitBreakGauge": 100,
+            "_MorphCountAlignmentSetting": {
+              "ChangeType": "RIGHT",
+              "InitPosition": 1
+            }
+          },
+          {
+            "_IsEnable": false,
+            "_MorphID": "ID_BTL_MORPH_CNG_BOSSBATTLE1",
+            "_MorphMessage": "00000000-0000-0000-0000-000000000000",
+            "_MorphType": "GROUND",
+            "_ThreeWayType": {
+              "_Value": "THREE_WAY_TYPE_NONE"
+            },
+            "_LinkedMorphID": "ID_BTL_MORPH_CHG_NONE",
+            "_PartsInfoList": [
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              }
+            ],
+            "_PassiveSkillList": [],
+            "_VoidCondition": [],
+            "_BreakDamageRate": 0,
+            "_IsOverwriteResist": false,
+            "_NormalResist": "NORMAL",
+            "_FireResist": "NORMAL",
+            "_WaterResist": "NORMAL",
+            "_ThunderResist": "NORMAL",
+            "_IceResist": "NORMAL",
+            "_DragonResist": "NORMAL",
+            "_IsEnableAttackDisasterStone": false,
+            "_UniqueProcessBit": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[0]",
+            "_PartsInitHpRateByChildkillCountSetting": {
+              "TargetParts": "UNIT_PARTS_INVALID",
+              "TargetCandidate": "PARTS_NORMAL",
+              "HpRateInfo": [
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                },
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                },
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                }
+              ]
+            },
+            "_PartsInitHpRateByPartsBreakSetting": {
+              "TargetParts": "UNIT_PARTS_INVALID",
+              "TargetCandidate": "PARTS_NORMAL",
+              "BreakPartsInfo": [],
+              "HpRateInfo": []
+            },
+            "_InitBreakGauge": 100,
+            "_MorphCountAlignmentSetting": {
+              "ChangeType": "RIGHT",
+              "InitPosition": 1
+            }
+          },
+          {
+            "_IsEnable": false,
+            "_MorphID": "ID_BTL_MORPH_CNG_BOSSBATTLE2",
+            "_MorphMessage": "00000000-0000-0000-0000-000000000000",
+            "_MorphType": "GROUND",
+            "_ThreeWayType": {
+              "_Value": "THREE_WAY_TYPE_NONE"
+            },
+            "_LinkedMorphID": "ID_BTL_MORPH_CHG_NONE",
+            "_PartsInfoList": [
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              },
+              {
+                "_PartsOn": false,
+                "_PartsOff": false,
+                "_PartsChange": "PARTS_NORMAL"
+              }
+            ],
+            "_PassiveSkillList": [],
+            "_VoidCondition": [],
+            "_BreakDamageRate": 0,
+            "_IsOverwriteResist": false,
+            "_NormalResist": "NORMAL",
+            "_FireResist": "NORMAL",
+            "_WaterResist": "NORMAL",
+            "_ThunderResist": "NORMAL",
+            "_IceResist": "NORMAL",
+            "_DragonResist": "NORMAL",
+            "_IsEnableAttackDisasterStone": false,
+            "_UniqueProcessBit": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[0]",
+            "_PartsInitHpRateByChildkillCountSetting": {
+              "TargetParts": "UNIT_PARTS_INVALID",
+              "TargetCandidate": "PARTS_NORMAL",
+              "HpRateInfo": [
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                },
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                },
+                {
+                  "childDefeatNum": 0,
+                  "InitRate": 100
+                }
+              ]
+            },
+            "_PartsInitHpRateByPartsBreakSetting": {
+              "TargetParts": "UNIT_PARTS_INVALID",
+              "TargetCandidate": "PARTS_NORMAL",
+              "BreakPartsInfo": [],
+              "HpRateInfo": []
+            },
+            "_InitBreakGauge": 100,
+            "_MorphCountAlignmentSetting": {
+              "ChangeType": "RIGHT",
+              "InitPosition": 1
+            }
+          }
+        ],
+        "_PartsParamList": [
+          {
+            "_PartsType": "PARTS_0001",
+            "_CandidateParamList": [
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_EM0047_00_00_1"
+                },
+                "_OverWritePartsType": "PARTS_0000",
+                "_IsRevival": false,
+                "_RevivalMaxHpRate": 100
+              },
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_OverWritePartsType": "PARTS_0000",
+                "_IsRevival": false,
+                "_RevivalMaxHpRate": 100
+              },
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_OverWritePartsType": "PARTS_0000",
+                "_IsRevival": false,
+                "_RevivalMaxHpRate": 100
+              },
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_EM0047_00_00_1"
+                },
+                "_OverWritePartsType": "PARTS_0000",
+                "_IsRevival": false,
+                "_RevivalMaxHpRate": 100
+              }
+            ]
+          },
+          {
+            "_PartsType": "PARTS_0007",
+            "_CandidateParamList": [
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_EM0047_00_00_2"
+                },
+                "_OverWritePartsType": "PARTS_0000",
+                "_IsRevival": false,
+                "_RevivalMaxHpRate": 100
+              },
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_OverWritePartsType": "PARTS_0000",
+                "_IsRevival": false,
+                "_RevivalMaxHpRate": 100
+              },
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_OverWritePartsType": "PARTS_0000",
+                "_IsRevival": false,
+                "_RevivalMaxHpRate": 100
+              },
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_EM0047_00_00_2"
+                },
+                "_OverWritePartsType": "PARTS_0000",
+                "_IsRevival": false,
+                "_RevivalMaxHpRate": 100
+              }
+            ]
+          },
+          {
+            "_PartsType": "PARTS_0012",
+            "_CandidateParamList": [
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_EM0047_00_00_3"
+                },
+                "_OverWritePartsType": "PARTS_0000",
+                "_IsRevival": false,
+                "_RevivalMaxHpRate": 100
+              },
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_OverWritePartsType": "PARTS_0000",
+                "_IsRevival": false,
+                "_RevivalMaxHpRate": 100
+              },
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_OverWritePartsType": "PARTS_0000",
+                "_IsRevival": false,
+                "_RevivalMaxHpRate": 100
+              },
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_EM0047_00_00_3"
+                },
+                "_OverWritePartsType": "PARTS_0000",
+                "_IsRevival": false,
+                "_RevivalMaxHpRate": 100
+              }
+            ]
+          },
+          {
+            "_PartsType": "PARTS_0000",
+            "_CandidateParamList": [
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_OverWritePartsType": "PARTS_0000",
+                "_IsRevival": false,
+                "_RevivalMaxHpRate": 100
+              },
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_OverWritePartsType": "PARTS_0000",
+                "_IsRevival": false,
+                "_RevivalMaxHpRate": 100
+              },
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_OverWritePartsType": "PARTS_0000",
+                "_IsRevival": false,
+                "_RevivalMaxHpRate": 100
+              },
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_OverWritePartsType": "PARTS_0000",
+                "_IsRevival": false,
+                "_RevivalMaxHpRate": 100
+              }
+            ]
+          },
+          {
+            "_PartsType": "PARTS_0000",
+            "_CandidateParamList": [
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_OverWritePartsType": "PARTS_0000",
+                "_IsRevival": false,
+                "_RevivalMaxHpRate": 100
+              },
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_OverWritePartsType": "PARTS_0000",
+                "_IsRevival": false,
+                "_RevivalMaxHpRate": 100
+              },
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_OverWritePartsType": "PARTS_0000",
+                "_IsRevival": false,
+                "_RevivalMaxHpRate": 100
+              },
+              {
+                "_PartsID": {
+                  "_Value": "ID_PARTS_DAMMY"
+                },
+                "_OverWritePartsType": "PARTS_0000",
+                "_IsRevival": false,
+                "_RevivalMaxHpRate": 100
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

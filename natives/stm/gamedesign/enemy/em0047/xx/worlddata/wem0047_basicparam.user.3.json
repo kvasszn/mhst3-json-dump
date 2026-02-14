@@ -1,0 +1,36 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1572984442,
+      "name": "GameDesign/Enemy/CommonData/ActionData/WorldEnemyActionBasicParam.user"
+    },
+    {
+      "hash": 103129217,
+      "name": "GameDesign/Enemy/CommonData/WorldData/WorldEnemyIkJointBasicParam.user"
+    },
+    {
+      "hash": 162194872,
+      "name": "GameDesign/Enemy/CommonData/WorldData/WorldEnemyHuntOverwirteSightParam.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.WorldEnemyBasicParam"
+    ],
+    "rsz": [
+      {
+        "_ActionBasicParam": {
+          "extern_path": "GameDesign/Enemy/CommonData/ActionData/WorldEnemyActionBasicParam.user"
+        },
+        "_IkJointBasicParam": {
+          "extern_path": "GameDesign/Enemy/CommonData/WorldData/WorldEnemyIkJointBasicParam.user"
+        },
+        "_HuntOverwirteSightParam": {
+          "extern_path": "GameDesign/Enemy/CommonData/WorldData/WorldEnemyHuntOverwirteSightParam.user"
+        }
+      }
+    ]
+  }
+}

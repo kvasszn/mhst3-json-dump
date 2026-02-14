@@ -1,0 +1,221 @@
+{
+  "resource_names": [
+    "GameDesign/Wind/ChainWind.chainwnd"
+  ],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "ace.user_data.WindManagerSettingBase"
+    ],
+    "rsz": [
+      {
+        "CommandNum": 300,
+        "WindSpeedParamPreset": [
+          {
+            "Power": "POWER_0",
+            "SpeedMin": 0.009999999776482582,
+            "SpeedMax": 0.30000001192092896,
+            "PressureMin": 0.009999999776482582,
+            "PressureMax": 4.0,
+            "Spread": 2.0
+          },
+          {
+            "Power": "POWER_1",
+            "SpeedMin": 0.30000001192092896,
+            "SpeedMax": 1.600000023841858,
+            "PressureMin": 0.5,
+            "PressureMax": 6.0,
+            "Spread": 1.0
+          },
+          {
+            "Power": "POWER_2",
+            "SpeedMin": 1.600000023841858,
+            "SpeedMax": 3.4000000953674316,
+            "PressureMin": 2.0,
+            "PressureMax": 10.0,
+            "Spread": 1.0
+          },
+          {
+            "Power": "POWER_3",
+            "SpeedMin": 3.4000000953674316,
+            "SpeedMax": 5.5,
+            "PressureMin": 5.0,
+            "PressureMax": 20.0,
+            "Spread": 1.0
+          },
+          {
+            "Power": "POWER_4",
+            "SpeedMin": 5.5,
+            "SpeedMax": 8.0,
+            "PressureMin": 10.0,
+            "PressureMax": 30.0,
+            "Spread": 1.0
+          },
+          {
+            "Power": "POWER_5",
+            "SpeedMin": 8.0,
+            "SpeedMax": 10.800000190734863,
+            "PressureMin": 20.0,
+            "PressureMax": 35.0,
+            "Spread": 1.0
+          },
+          {
+            "Power": "POWER_6",
+            "SpeedMin": 10.800000190734863,
+            "SpeedMax": 13.899999618530273,
+            "PressureMin": 30.0,
+            "PressureMax": 45.0,
+            "Spread": 1.0
+          },
+          {
+            "Power": "POWER_7",
+            "SpeedMin": 13.899999618530273,
+            "SpeedMax": 17.200000762939453,
+            "PressureMin": 35.0,
+            "PressureMax": 55.0,
+            "Spread": 1.0
+          },
+          {
+            "Power": "POWER_8",
+            "SpeedMin": 17.200000762939453,
+            "SpeedMax": 20.799999237060547,
+            "PressureMin": 40.0,
+            "PressureMax": 65.0,
+            "Spread": 1.0
+          },
+          {
+            "Power": "POWER_9",
+            "SpeedMin": 20.799999237060547,
+            "SpeedMax": 24.5,
+            "PressureMin": 45.0,
+            "PressureMax": 70.0,
+            "Spread": 1.0
+          },
+          {
+            "Power": "POWER_10",
+            "SpeedMin": 24.5,
+            "SpeedMax": 28.5,
+            "PressureMin": 50.0,
+            "PressureMax": 75.0,
+            "Spread": 1.0
+          },
+          {
+            "Power": "POWER_11",
+            "SpeedMin": 28.5,
+            "SpeedMax": 32.70000076293945,
+            "PressureMin": 55.0,
+            "PressureMax": 80.0,
+            "Spread": 0.800000011920929
+          },
+          {
+            "Power": "POWER_12",
+            "SpeedMin": 32.70000076293945,
+            "SpeedMax": 43.70000076293945,
+            "PressureMin": 60.0,
+            "PressureMax": 90.0,
+            "Spread": 0.800000011920929
+          },
+          {
+            "Power": "POWER_13",
+            "SpeedMin": 43.70000076293945,
+            "SpeedMax": 54.0,
+            "PressureMin": 70.0,
+            "PressureMax": 100.0,
+            "Spread": 0.6000000238418579
+          },
+          {
+            "Power": "POWER_14",
+            "SpeedMin": 54.0,
+            "SpeedMax": 67.0,
+            "PressureMin": 80.0,
+            "PressureMax": 110.0,
+            "Spread": 0.4000000059604645
+          },
+          {
+            "Power": "POWER_15",
+            "SpeedMin": 67.0,
+            "SpeedMax": 80.0,
+            "PressureMin": 90.0,
+            "PressureMax": 120.0,
+            "Spread": 0.20000000298023224
+          }
+        ],
+        "ChainWindResource": "GameDesign/Wind/ChainWind.chainwnd\u0000",
+        "ChainWindResource2": "",
+        "WindAnimationChain": {
+          "xkeys": [
+            {
+              "value": 0.0,
+              "curve_type": 0,
+              "time": 0.0,
+              "in_normal_x": 0.0,
+              "in_normal_y": 0.0,
+              "out_normal_x": 0.0,
+              "out_normal_y": 0.0
+            },
+            {
+              "value": 0.0,
+              "curve_type": 0,
+              "time": 100.0,
+              "in_normal_x": 0.0,
+              "in_normal_y": 0.0,
+              "out_normal_x": 0.0,
+              "out_normal_y": 0.0
+            }
+          ],
+          "ykeys": [
+            {
+              "value": 0.0,
+              "curve_type": 0,
+              "time": 0.0,
+              "in_normal_x": 0.0,
+              "in_normal_y": 0.0,
+              "out_normal_x": 0.0,
+              "out_normal_y": 0.0
+            },
+            {
+              "value": 0.0,
+              "curve_type": 0,
+              "time": 100.0,
+              "in_normal_x": 0.0,
+              "in_normal_y": 0.0,
+              "out_normal_x": 0.0,
+              "out_normal_y": 0.0
+            }
+          ],
+          "zkeys": [
+            {
+              "value": 0.0,
+              "curve_type": 0,
+              "time": 0.0,
+              "in_normal_x": 0.0,
+              "in_normal_y": 0.0,
+              "out_normal_x": 0.0,
+              "out_normal_y": 0.0
+            },
+            {
+              "value": 0.0,
+              "curve_type": 0,
+              "time": 100.0,
+              "in_normal_x": 0.0,
+              "in_normal_y": 0.0,
+              "out_normal_x": 0.0,
+              "out_normal_y": 0.0
+            }
+          ],
+          "min_value": -10.0,
+          "max_value": 10.0,
+          "min_time": 0.0,
+          "max_time": 100.0,
+          "loop_count": 0,
+          "loop_wrap_no": 2
+        },
+        "WindGainChain": 1.0,
+        "WindLimitChain": 60.0,
+        "WindGainCloth": 3.5,
+        "WindLimitCloth": 60.0
+      }
+    ]
+  }
+}

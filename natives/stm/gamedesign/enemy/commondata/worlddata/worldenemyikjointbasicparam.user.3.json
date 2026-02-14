@@ -1,0 +1,36 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1267948799,
+      "name": "GameDesign/Monster/CommonData/IK/MonsterCommonIkLegSpineUpdateParam.user"
+    },
+    {
+      "hash": 766079172,
+      "name": "GameDesign/Monster/CommonData/IK/MonsterCommonIkSpineBendUpdateParam.user"
+    },
+    {
+      "hash": 617340261,
+      "name": "GameDesign/Enemy/CommonData/WorldData/WorldEnemyCogRotatorParam.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.EnemyIkJointBasicParam"
+    ],
+    "rsz": [
+      {
+        "_IkLegSpineUpdateParam": {
+          "extern_path": "GameDesign/Monster/CommonData/IK/MonsterCommonIkLegSpineUpdateParam.user"
+        },
+        "_IkSpineBendUpdateParam": {
+          "extern_path": "GameDesign/Monster/CommonData/IK/MonsterCommonIkSpineBendUpdateParam.user"
+        },
+        "_CogRotatorParam": {
+          "extern_path": "GameDesign/Enemy/CommonData/WorldData/WorldEnemyCogRotatorParam.user"
+        }
+      }
+    ]
+  }
+}

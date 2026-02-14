@@ -1,0 +1,832 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Otomon/CommonData/ActionData/WorldOtomonActionID_Jump.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "ace.user_data.ActionParam"
+    ],
+    "rsz": [
+      {
+        "_ActionClassList": [
+          {
+            "v0": -1.0,
+            "v1": "NONE",
+            "v2": "NONE",
+            "v3": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
+            "v4": false,
+            "v5": "NONE"
+          },
+          {
+            "v0": -1.0,
+            "v1": "NONE",
+            "v2": "AUTO_JUMP",
+            "v3": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
+            "v4": true,
+            "v5": "NONE",
+            "_ScaleY": {
+              "_RideValue": {
+                "_Type": "DISTANCE",
+                "_Distance": 5.0,
+                "_MotionScale": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "DISTANCE",
+                "_Distance": 5.0,
+                "_MotionScale": 1.0
+              }
+            },
+            "_ScaleZ": {
+              "_RideValue": {
+                "_Type": "MOTION_SCALE",
+                "_Distance": 0.0,
+                "_MotionScale": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "MOTION_SCALE",
+                "_Distance": 0.0,
+                "_MotionScale": 1.0
+              }
+            },
+            "_AdjustSpeedRangeZ": {
+              "_RideValue": {
+                "start": 0.0,
+                "end": 0.0
+              },
+              "_AloneValue": {
+                "start": 0.0,
+                "end": 0.0
+              }
+            },
+            "_AdjustSpeedRangeX": {
+              "_RideValue": {
+                "start": 0.0,
+                "end": 0.0
+              },
+              "_AloneValue": {
+                "start": 0.0,
+                "end": 0.0
+              }
+            },
+            "_AdjustSpeedInitZ": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_AdjustSpeedInitX": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_AdjustSpeedInterpolationSpeed": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_AdjustSpeedPivot": {
+              "_RideValue": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "_AloneValue": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "_AdjustSpeedBackDisabled": {
+              "_RideValue": false,
+              "_AloneValue": false
+            },
+            "_WallEntryAngleLimit": {
+              "_RideValue": 45.0,
+              "_AloneValue": 45.0
+            },
+            "_TransSaleMinY": {
+              "_RideValue": 0.800000011920929,
+              "_AloneValue": 0.800000011920929
+            }
+          },
+          {
+            "v0": -1.0,
+            "v1": "NONE",
+            "v2": "AUTO_JUMP",
+            "v3": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
+            "v4": true,
+            "v5": "NONE",
+            "_ScaleY": {
+              "_RideValue": {
+                "_Type": "MOTION_SCALE",
+                "_Distance": 0.0,
+                "_MotionScale": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "MOTION_SCALE",
+                "_Distance": 0.0,
+                "_MotionScale": 1.0
+              }
+            },
+            "_ScaleZ": {
+              "_RideValue": {
+                "_Type": "DISTANCE",
+                "_Distance": 10.0,
+                "_MotionScale": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "DISTANCE",
+                "_Distance": 10.0,
+                "_MotionScale": 1.0
+              }
+            },
+            "_AdjustSpeedRangeZ": {
+              "_RideValue": {
+                "start": -5.0,
+                "end": 10.0
+              },
+              "_AloneValue": {
+                "start": 0.0,
+                "end": 0.0
+              }
+            },
+            "_AdjustSpeedRangeX": {
+              "_RideValue": {
+                "start": -5.0,
+                "end": 10.0
+              },
+              "_AloneValue": {
+                "start": 0.0,
+                "end": 0.0
+              }
+            },
+            "_AdjustSpeedInitZ": {
+              "_RideValue": 5.0,
+              "_AloneValue": 0.0
+            },
+            "_AdjustSpeedInitX": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_AdjustSpeedInterpolationSpeed": {
+              "_RideValue": 30.0,
+              "_AloneValue": 0.0
+            },
+            "_AdjustSpeedPivot": {
+              "_RideValue": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "_AloneValue": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "_AdjustSpeedBackDisabled": {
+              "_RideValue": false,
+              "_AloneValue": false
+            },
+            "_WallEntryAngleLimit": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            }
+          },
+          {
+            "v0": -1.0,
+            "v1": "SELF_JUMP_IDLE",
+            "v2": "SELF_JUMP",
+            "v3": "7a7b5c47-e7aa-49d6-8b5b-71889fbb6570",
+            "v4": true,
+            "v5": "NONE",
+            "_ScaleY": {
+              "_RideValue": {
+                "_Type": "DISTANCE",
+                "_Distance": 8.0,
+                "_MotionScale": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "DISTANCE",
+                "_Distance": 10.0,
+                "_MotionScale": 1.0
+              }
+            },
+            "_ScaleZ": {
+              "_RideValue": {
+                "_Type": "DISTANCE",
+                "_Distance": 25.0,
+                "_MotionScale": 25.0
+              },
+              "_AloneValue": {
+                "_Type": "DISTANCE",
+                "_Distance": 25.0,
+                "_MotionScale": 25.0
+              }
+            },
+            "_AdjustSpeedRangeZ": {
+              "_RideValue": {
+                "start": -40.0,
+                "end": 40.0
+              },
+              "_AloneValue": {
+                "start": 0.0,
+                "end": 0.0
+              }
+            },
+            "_AdjustSpeedRangeX": {
+              "_RideValue": {
+                "start": -5.0,
+                "end": 10.0
+              },
+              "_AloneValue": {
+                "start": 0.0,
+                "end": 0.0
+              }
+            },
+            "_AdjustSpeedInitZ": {
+              "_RideValue": -5.0,
+              "_AloneValue": 0.0
+            },
+            "_AdjustSpeedInitX": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_AdjustSpeedInterpolationSpeed": {
+              "_RideValue": 30.0,
+              "_AloneValue": 0.0
+            },
+            "_AdjustSpeedPivot": {
+              "_RideValue": [
+                0.0,
+                0.0,
+                0.800000011920929,
+                0.0
+              ],
+              "_AloneValue": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "_AdjustSpeedBackDisabled": {
+              "_RideValue": true,
+              "_AloneValue": false
+            },
+            "_UseInitSpeed": false,
+            "_ActionSpeed": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            }
+          },
+          {
+            "v0": -1.0,
+            "v1": "SELF_JUMP_IDLE",
+            "v2": "SELF_JUMP",
+            "v3": "7a7b5c47-e7aa-49d6-8b5b-71889fbb6570",
+            "v4": true,
+            "v5": "NONE",
+            "_ScaleY": {
+              "_RideValue": {
+                "_Type": "MOTION_SCALE",
+                "_Distance": 0.0,
+                "_MotionScale": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "MOTION_SCALE",
+                "_Distance": 0.0,
+                "_MotionScale": 1.0
+              }
+            },
+            "_ScaleZ": {
+              "_RideValue": {
+                "_Type": "MOTION_SCALE",
+                "_Distance": 0.0,
+                "_MotionScale": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "MOTION_SCALE",
+                "_Distance": 0.0,
+                "_MotionScale": 1.0
+              }
+            },
+            "_AdjustSpeedRangeZ": {
+              "_RideValue": {
+                "start": 0.0,
+                "end": 0.0
+              },
+              "_AloneValue": {
+                "start": 0.0,
+                "end": 0.0
+              }
+            },
+            "_AdjustSpeedRangeX": {
+              "_RideValue": {
+                "start": 0.0,
+                "end": 0.0
+              },
+              "_AloneValue": {
+                "start": 0.0,
+                "end": 0.0
+              }
+            },
+            "_AdjustSpeedInitZ": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_AdjustSpeedInitX": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_AdjustSpeedInterpolationSpeed": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_AdjustSpeedPivot": {
+              "_RideValue": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "_AloneValue": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "_AdjustSpeedBackDisabled": {
+              "_RideValue": false,
+              "_AloneValue": false
+            },
+            "_JumpUpHeight": {
+              "_RideValue": 5.0,
+              "_AloneValue": 5.0
+            },
+            "_JumpDownHeight": {
+              "_RideValue": 5.0,
+              "_AloneValue": 5.0
+            },
+            "_TargetPointOffset": {
+              "_RideValue": [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              "_AloneValue": [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "v0": -1.0,
+            "v1": "SELF_JUMP_IDLE",
+            "v2": "SELF_JUMP",
+            "v3": "7a7b5c47-e7aa-49d6-8b5b-71889fbb6570",
+            "v4": false,
+            "v5": "NONE",
+            "_ScaleY": {
+              "_RideValue": {
+                "_Type": "DISTANCE",
+                "_Distance": 8.0,
+                "_MotionScale": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "DISTANCE",
+                "_Distance": 10.0,
+                "_MotionScale": 1.0
+              }
+            },
+            "_ScaleZ": {
+              "_RideValue": {
+                "_Type": "MOTION_SCALE",
+                "_Distance": 0.0,
+                "_MotionScale": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "MOTION_SCALE",
+                "_Distance": 0.0,
+                "_MotionScale": 1.0
+              }
+            },
+            "_AdjustSpeedRangeZ": {
+              "_RideValue": {
+                "start": -5.0,
+                "end": 35.0
+              },
+              "_AloneValue": {
+                "start": 0.0,
+                "end": 0.0
+              }
+            },
+            "_AdjustSpeedRangeX": {
+              "_RideValue": {
+                "start": -20.0,
+                "end": 40.0
+              },
+              "_AloneValue": {
+                "start": 0.0,
+                "end": 0.0
+              }
+            },
+            "_AdjustSpeedInitZ": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_AdjustSpeedInitX": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_AdjustSpeedInterpolationSpeed": {
+              "_RideValue": 30.0,
+              "_AloneValue": 0.0
+            },
+            "_AdjustSpeedPivot": {
+              "_RideValue": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "_AloneValue": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "_AdjustSpeedBackDisabled": {
+              "_RideValue": false,
+              "_AloneValue": false
+            },
+            "_UseInitSpeed": false,
+            "_ActionSpeed": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            }
+          },
+          {
+            "v0": -1.0,
+            "v1": "NONE",
+            "v2": "FALL",
+            "v3": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
+            "v4": true,
+            "v5": "NONE"
+          },
+          {
+            "v0": -1.0,
+            "v1": "NONE",
+            "v2": "FALL",
+            "v3": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
+            "v4": true,
+            "v5": "NONE"
+          },
+          {
+            "v0": -1.0,
+            "v1": "SELF_JUMP_IDLE",
+            "v2": "FALL",
+            "v3": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
+            "v4": true,
+            "v5": "NONE"
+          },
+          {
+            "v0": -1.0,
+            "v1": "SELF_JUMP_IDLE",
+            "v2": "FALL",
+            "v3": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
+            "v4": false,
+            "v5": "NONE"
+          },
+          {
+            "v0": -1.0,
+            "v1": "SELF_JUMP_IDLE",
+            "v2": "SELF_JUMP",
+            "v3": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
+            "v4": false,
+            "v5": "NONE"
+          },
+          {
+            "v0": -1.0,
+            "v1": "NONE",
+            "v2": "AUTO_JUMP",
+            "v3": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
+            "v4": false,
+            "v5": "NONE",
+            "_ScaleY": {
+              "_RideValue": {
+                "_Type": "MOTION_SCALE",
+                "_Distance": 0.0,
+                "_MotionScale": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "DISTANCE",
+                "_Distance": 5.0,
+                "_MotionScale": 1.0
+              }
+            },
+            "_ScaleZ": {
+              "_RideValue": {
+                "_Type": "MOTION_SCALE",
+                "_Distance": 0.0,
+                "_MotionScale": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "MOTION_SCALE",
+                "_Distance": 0.0,
+                "_MotionScale": 1.0
+              }
+            },
+            "_AdjustSpeedRangeZ": {
+              "_RideValue": {
+                "start": 0.0,
+                "end": 0.0
+              },
+              "_AloneValue": {
+                "start": 0.0,
+                "end": 0.0
+              }
+            },
+            "_AdjustSpeedRangeX": {
+              "_RideValue": {
+                "start": 0.0,
+                "end": 0.0
+              },
+              "_AloneValue": {
+                "start": 0.0,
+                "end": 0.0
+              }
+            },
+            "_AdjustSpeedInitZ": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_AdjustSpeedInitX": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_AdjustSpeedInterpolationSpeed": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_AdjustSpeedPivot": {
+              "_RideValue": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "_AloneValue": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "_AdjustSpeedBackDisabled": {
+              "_RideValue": false,
+              "_AloneValue": false
+            },
+            "_WallEntryAngleLimit": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_TransSaleMinY": {
+              "_RideValue": 0.800000011920929,
+              "_AloneValue": 0.4000000059604645
+            }
+          },
+          {
+            "v0": -1.0,
+            "v1": "SELF_JUMP_IDLE",
+            "v2": "SELF_JUMP",
+            "v3": "7a7b5c47-e7aa-49d6-8b5b-71889fbb6570",
+            "v4": false,
+            "v5": "NONE",
+            "_ScaleY": {
+              "_RideValue": {
+                "_Type": "MOTION_SCALE",
+                "_Distance": 0.0,
+                "_MotionScale": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "MOTION_SCALE",
+                "_Distance": 0.0,
+                "_MotionScale": 1.0
+              }
+            },
+            "_ScaleZ": {
+              "_RideValue": {
+                "_Type": "MOTION_SCALE",
+                "_Distance": 0.0,
+                "_MotionScale": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "MOTION_SCALE",
+                "_Distance": 0.0,
+                "_MotionScale": 1.0
+              }
+            },
+            "_AdjustSpeedRangeZ": {
+              "_RideValue": {
+                "start": 0.0,
+                "end": 0.0
+              },
+              "_AloneValue": {
+                "start": 0.0,
+                "end": 0.0
+              }
+            },
+            "_AdjustSpeedRangeX": {
+              "_RideValue": {
+                "start": 0.0,
+                "end": 0.0
+              },
+              "_AloneValue": {
+                "start": 0.0,
+                "end": 0.0
+              }
+            },
+            "_AdjustSpeedInitZ": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_AdjustSpeedInitX": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_AdjustSpeedInterpolationSpeed": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_AdjustSpeedPivot": {
+              "_RideValue": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "_AloneValue": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "_AdjustSpeedBackDisabled": {
+              "_RideValue": false,
+              "_AloneValue": false
+            },
+            "_JumpUpHeight": {
+              "_RideValue": 5.0,
+              "_AloneValue": 5.0
+            },
+            "_JumpDownHeight": {
+              "_RideValue": 5.0,
+              "_AloneValue": 5.0
+            },
+            "_TargetPointOffset": {
+              "_RideValue": [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              "_AloneValue": [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        ],
+        "_BranchedParamsList": [],
+        "_ActionInfoList": [
+          {
+            "_Guid": "2e83ec02-dcfe-0f2c-2577-ab546ab618d9",
+            "_ActionGuid": "7aa034c2-d974-4000-8d0b-39841b201a2d",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "78205446-889c-01a1-2ab5-291b3c8a9d13",
+            "_ActionGuid": "5d1da321-e9ec-4385-b985-b2dda31563c9",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "9f31e219-94be-0d71-3325-d0185a433f16",
+            "_ActionGuid": "4b89869f-433d-4c83-8f15-a2b06a63535c",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "baffbec5-c4fc-0216-066a-c6316d5c1470",
+            "_ActionGuid": "42f6f2a8-b2d5-48e1-b3c3-10de22349c92",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "8374f663-22fe-057a-2b61-f8a502065d4b",
+            "_ActionGuid": "ad1997f1-d192-4a3d-9d26-2287aede6ddf",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "1a345331-d6d9-0cfb-154b-13cd5949a1f2",
+            "_ActionGuid": "e2a5bc6f-2e77-49c1-9f41-b9a03a1995be",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "ab3e9ec2-0b30-0da0-25e7-4f81eb9d221c",
+            "_ActionGuid": "bcb27d27-55a1-4143-8244-5f865872606e",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "697ba9f6-cdb4-0848-1469-291b0bd9d96d",
+            "_ActionGuid": "e120c844-7f41-425a-a60e-ca6ac3248cda",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "90dcbbe6-a793-0380-0c9e-8eb0a2aa9e42",
+            "_ActionGuid": "41a02c37-0519-4aa3-9c2c-93daa9257b29",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "a8a4052c-a9b9-0448-1e70-9bae3ebe3586",
+            "_ActionGuid": "d1af6e9e-184b-45b5-953a-8551ee36f659",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "6160e2be-e002-0aaa-2eb3-204b506c9b69",
+            "_ActionGuid": "d63b4ed5-0fe1-4892-8650-4188ad529075",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "841cb636-ce19-0d2c-10c6-7b5a0bdeec1d",
+            "_ActionGuid": "57c27470-0796-4281-8514-95a7a3c8630d",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "af91a0f5-791d-06fd-18b9-1cce74677f36",
+            "_ActionGuid": "7bfbf033-55af-49aa-825d-94ba4d515402",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          }
+        ],
+        "_ActionIDHolder": {
+          "_ActionID": {
+            "extern_path": "GameDesign/Otomon/CommonData/ActionData/WorldOtomonActionID_Jump.user"
+          },
+          "_ExportGuid": "a725aed5-dfc2-4a0d-b988-a80babf1937c"
+        },
+        "_IsUseBranchedParam": false,
+        "_BaseActionParam": {}
+      }
+    ]
+  }
+}

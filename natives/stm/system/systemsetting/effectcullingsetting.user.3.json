@@ -1,0 +1,36 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.EffectCullingSetting"
+    ],
+    "rsz": [
+      {
+        "_Data": {
+          "_ParamList": [
+            {
+              "EnumValue": "COMMON",
+              "_CategoryData": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "OFF_SEQUENCE",
+                    "_Enable": true,
+                    "_IsUseDistanceCulling": true,
+                    "_DistType": "CAMERA",
+                    "_Dist": 200.0,
+                    "_Margin": 0.0,
+                    "_IsUseCheckInFrustum": false,
+                    "_IsUseOcclusionCulling": false,
+                    "_DefaultValue": "ENABLED"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,765 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.BattleStatusEffectData"
+    ],
+    "rsz": [
+      {
+        "_IdleCondEffectList": [
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_POISON"
+            },
+            "_DispType": "IDLE_ONLY",
+            "_EffEpvs": {
+              "_Value": "BAT_ST_STATUS"
+            },
+            "_EffElemID_PL": 2,
+            "_EffElemID_MO": 2
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_BURN"
+            },
+            "_DispType": "IDLE_ONLY",
+            "_EffEpvs": {
+              "_Value": "BAT_ST_STATUS"
+            },
+            "_EffElemID_PL": 4,
+            "_EffElemID_MO": 4
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_PARALYSIS"
+            },
+            "_DispType": "IDLE_AND_BUFFWORK",
+            "_EffEpvs": {
+              "_Value": "BAT_ST_STATUS"
+            },
+            "_EffElemID_PL": 1,
+            "_EffElemID_MO": 1
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_SLEEP"
+            },
+            "_DispType": "ALWAYS",
+            "_EffEpvs": {
+              "_Value": "BAT_ST_STATUS"
+            },
+            "_EffElemID_PL": 3,
+            "_EffElemID_MO": 3
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_BLASTBLIGHT"
+            },
+            "_DispType": "IDLE_AND_BUFFWORK",
+            "_EffEpvs": {
+              "_Value": "BAT_ST_STATUS"
+            },
+            "_EffElemID_PL": 11,
+            "_EffElemID_MO": 11
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_BLEEDING"
+            },
+            "_DispType": "IDLE_AND_BUFFWORK",
+            "_EffEpvs": {
+              "_Value": "BAT_ST_STATUS"
+            },
+            "_EffElemID_PL": 6,
+            "_EffElemID_MO": 6
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_BLINDING"
+            },
+            "_DispType": "IDLE_AND_BUFFWORK",
+            "_EffEpvs": {
+              "_Value": "BAT_ST_STATUS"
+            },
+            "_EffElemID_PL": 8,
+            "_EffElemID_MO": 9
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_WATER"
+            },
+            "_DispType": "IDLE_AND_BUFFWORK",
+            "_EffEpvs": {
+              "_Value": "BAT_ST_STATUS"
+            },
+            "_EffElemID_PL": 12,
+            "_EffElemID_MO": 12
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_TORNADO"
+            },
+            "_DispType": "IDLE_AND_BUFFWORK",
+            "_EffEpvs": {
+              "_Value": "BAT_ST_STATUS"
+            },
+            "_EffElemID_PL": 13,
+            "_EffElemID_MO": 13
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_FIRE_TORNADO"
+            },
+            "_DispType": "IDLE_AND_BUFFWORK",
+            "_EffEpvs": {
+              "_Value": "BAT_ST_STATUS"
+            },
+            "_EffElemID_PL": 14,
+            "_EffElemID_MO": 14
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_FROZEN"
+            },
+            "_DispType": "IDLE_AND_BUFFWORK",
+            "_EffEpvs": {
+              "_Value": "BAT_ST_STATUS"
+            },
+            "_EffElemID_PL": 10,
+            "_EffElemID_MO": 10
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_ELE_TRAP"
+            },
+            "_DispType": "IDLE_AND_BUFFWORK",
+            "_EffEpvs": {
+              "_Value": "BAT_ST_STATUS"
+            },
+            "_EffElemID_PL": 16,
+            "_EffElemID_MO": 16
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_MAD_TRAP"
+            },
+            "_DispType": "IDLE_AND_BUFFWORK",
+            "_EffEpvs": {
+              "_Value": "BAT_ST_STATUS"
+            },
+            "_EffElemID_PL": 17,
+            "_EffElemID_MO": 17
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_BLAST_ENCHANT"
+            },
+            "_DispType": "IDLE_ONLY",
+            "_EffEpvs": {
+              "_Value": "BAT_ST_DEBUFFER"
+            },
+            "_EffElemID_PL": 3,
+            "_EffElemID_MO": 3
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_PARALYSIS_ENCHANT"
+            },
+            "_DispType": "IDLE_ONLY",
+            "_EffEpvs": {
+              "_Value": "BAT_ST_DEBUFFER"
+            },
+            "_EffElemID_PL": 2,
+            "_EffElemID_MO": 2
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_BURN_ENCHANT"
+            },
+            "_DispType": "IDLE_ONLY",
+            "_EffEpvs": {
+              "_Value": "BAT_ST_DEBUFFER"
+            },
+            "_EffElemID_PL": 1,
+            "_EffElemID_MO": 1
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_SEAL_ENCHANT"
+            },
+            "_DispType": "IDLE_ONLY",
+            "_EffEpvs": {
+              "_Value": "BAT_ST_DEBUFFER"
+            },
+            "_EffElemID_PL": 4,
+            "_EffElemID_MO": 4
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_BLINDING_ENCHANT"
+            },
+            "_DispType": "IDLE_ONLY",
+            "_EffEpvs": {
+              "_Value": "BAT_ST_DEBUFFER"
+            },
+            "_EffElemID_PL": 5,
+            "_EffElemID_MO": 5
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_SLEEP_ENCHANT"
+            },
+            "_DispType": "IDLE_ONLY",
+            "_EffEpvs": {
+              "_Value": "BAT_ST_DEBUFFER"
+            },
+            "_EffElemID_PL": 6,
+            "_EffElemID_MO": 6
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_POISON_ENCHANT"
+            },
+            "_DispType": "IDLE_ONLY",
+            "_EffEpvs": {
+              "_Value": "BAT_ST_DEBUFFER"
+            },
+            "_EffElemID_PL": 7,
+            "_EffElemID_MO": 7
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_BLOODLUST"
+            },
+            "_DispType": "IDLE_ONLY",
+            "_EffEpvs": {
+              "_Value": "BAT_ST_STATUS"
+            },
+            "_EffElemID_PL": 19,
+            "_EffElemID_MO": 19
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_PITFALLTRAP_FALL"
+            },
+            "_DispType": "ALWAYS",
+            "_EffEpvs": {
+              "_Value": "BAT_ITEM"
+            },
+            "_EffElemID_PL": 14,
+            "_EffElemID_MO": 14
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_DISASTER_STONE"
+            },
+            "_DispType": "IDLE_ONLY",
+            "_EffEpvs": {
+              "_Value": "BAT_ST_STATUS"
+            },
+            "_EffElemID_PL": 20,
+            "_EffElemID_MO": 20
+          }
+        ],
+        "_HitCondEffectList": [
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_POISON"
+            },
+            "_HitInfoID": {
+              "_Value": "BTH_0051"
+            }
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_BURN"
+            },
+            "_HitInfoID": {
+              "_Value": "BTH_0051"
+            }
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_BLASTBLIGHT"
+            },
+            "_HitInfoID": {
+              "_Value": "BTH_1013"
+            }
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_TORNADO"
+            },
+            "_HitInfoID": {
+              "_Value": "BTH_0051"
+            }
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_FIRE_TORNADO"
+            },
+            "_HitInfoID": {
+              "_Value": "BTH_0051"
+            }
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_FROZEN"
+            },
+            "_HitInfoID": {
+              "_Value": "BTH_1018"
+            }
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_ELE_TRAP"
+            },
+            "_HitInfoID": {
+              "_Value": "BTH_0051"
+            }
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_MAD_TRAP"
+            },
+            "_HitInfoID": {
+              "_Value": "BTH_0051"
+            }
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_BLOODLUST"
+            },
+            "_HitInfoID": {
+              "_Value": "BTH_0051"
+            }
+          }
+        ],
+        "_BuffEffectList": [
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_GAUGE_UP"
+            },
+            "_BuffEffType": "GENERAL_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_ALL_ATK_UP"
+            },
+            "_BuffEffType": "ATK_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_ALL_ATK_DOWN"
+            },
+            "_BuffEffType": "ATK_DOWN"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_ALL_DEF_UP"
+            },
+            "_BuffEffType": "DEF_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_ALL_DEF_DOWN"
+            },
+            "_BuffEffType": "DEF_DOWN"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_AGILITY_UP"
+            },
+            "_BuffEffType": "AGILITY_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_AGILITY_DOWN"
+            },
+            "_BuffEffType": "AGILITY_DOWN"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_CRITICAL_UP"
+            },
+            "_BuffEffType": "CRIT_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_CRITICAL_DOWN"
+            },
+            "_BuffEffType": "CRIT_DOWN"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_STAMINA_GAUGE_UP"
+            },
+            "_BuffEffType": "GENERAL_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_STAMINA_GAUGE_DOWN"
+            },
+            "_BuffEffType": "GENERAL_DOWN"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_HITRATE_UP"
+            },
+            "_BuffEffType": "HITRATE_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_HITRATE_DOWN"
+            },
+            "_BuffEffType": "HITRATE_DOWN"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_EVADE_FORM"
+            },
+            "_BuffEffType": "GENERAL_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_EVADERATE_DOWN"
+            },
+            "_BuffEffType": "GENERAL_DOWN"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_ATK_VITALITY_UP"
+            },
+            "_BuffEffType": "GENERAL_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_ATK_VITALITY_DOWN"
+            },
+            "_BuffEffType": "GENERAL_DOWN"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_DEF_VITALITY_DOWN"
+            },
+            "_BuffEffType": "DEF_DOWN"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_NORMAL_ATK_UP"
+            },
+            "_BuffEffType": "ATK_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_NORMAL_ATK_DOWN"
+            },
+            "_BuffEffType": "ATK_DOWN"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_FIRE_ATK_UP"
+            },
+            "_BuffEffType": "ATK_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_FIRE_ATK_DOWN"
+            },
+            "_BuffEffType": "ATK_DOWN"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_WATER_ATK_UP"
+            },
+            "_BuffEffType": "ATK_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_WATER_ATK_DOWN"
+            },
+            "_BuffEffType": "ATK_DOWN"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_THUNDER_ATK_UP"
+            },
+            "_BuffEffType": "ATK_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_THUNDER_ATK_DOWN"
+            },
+            "_BuffEffType": "ATK_DOWN"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_ICE_ATK_UP"
+            },
+            "_BuffEffType": "ATK_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_ICE_ATK_DOWN"
+            },
+            "_BuffEffType": "ATK_DOWN"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_DRAGON_ATK_UP"
+            },
+            "_BuffEffType": "ATK_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_DRAGON_ATK_DOWN"
+            },
+            "_BuffEffType": "ATK_DOWN"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_NORMAL_DEF_UP"
+            },
+            "_BuffEffType": "DEF_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_NORMAL_DEF_DOWN"
+            },
+            "_BuffEffType": "DEF_DOWN"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_FIRE_DEF_UP"
+            },
+            "_BuffEffType": "DEF_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_FIRE_DEF_DOWN"
+            },
+            "_BuffEffType": "DEF_DOWN"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_WATER_DEF_UP"
+            },
+            "_BuffEffType": "DEF_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_WATER_DEF_DOWN"
+            },
+            "_BuffEffType": "DEF_DOWN"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_THUNDER_DEF_UP"
+            },
+            "_BuffEffType": "DEF_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_THUNDER_DEF_DOWN"
+            },
+            "_BuffEffType": "DEF_DOWN"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_ICE_DEF_UP"
+            },
+            "_BuffEffType": "DEF_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_ICE_DEF_DOWN"
+            },
+            "_BuffEffType": "DEF_DOWN"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_DRAGON_DEF_UP"
+            },
+            "_BuffEffType": "DEF_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_DRAGON_DEF_DOWN"
+            },
+            "_BuffEffType": "DEF_DOWN"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_REGENERATION"
+            },
+            "_BuffEffType": "GENERAL_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_GUARD_POISON"
+            },
+            "_BuffEffType": "GENERAL_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_GUARD_BURN"
+            },
+            "_BuffEffType": "GENERAL_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_GUARD_PARALYSIS"
+            },
+            "_BuffEffType": "GENERAL_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_GUARD_SLEEP"
+            },
+            "_BuffEffType": "GENERAL_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_GUARD_SKILL_SEALED"
+            },
+            "_BuffEffType": "GENERAL_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_GUARD_BLASTBLIGHT"
+            },
+            "_BuffEffType": "GENERAL_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_GUARD_BLEEDING"
+            },
+            "_BuffEffType": "GENERAL_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_GUARD_BLINDING"
+            },
+            "_BuffEffType": "GENERAL_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_GUARD_WATER"
+            },
+            "_BuffEffType": "GENERAL_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_GUARD_MULTI_STATUS"
+            },
+            "_BuffEffType": "GENERAL_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_LOCKON"
+            },
+            "_BuffEffType": "HITRATE_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_CHARGE"
+            },
+            "_BuffEffType": "ATK_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_GUARD"
+            },
+            "_BuffEffType": "DEF_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_BLAST_ENCHANT"
+            },
+            "_BuffEffType": "GENERAL_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_PARALYSIS_ENCHANT"
+            },
+            "_BuffEffType": "GENERAL_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_BURN_ENCHANT"
+            },
+            "_BuffEffType": "GENERAL_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_SEAL_ENCHANT"
+            },
+            "_BuffEffType": "GENERAL_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_POISON_ENCHANT"
+            },
+            "_BuffEffType": "GENERAL_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_BLINDING_ENCHANT"
+            },
+            "_BuffEffType": "GENERAL_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_SLEEP_ENCHANT"
+            },
+            "_BuffEffType": "GENERAL_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_BOMB_DAMAGE_UP"
+            },
+            "_BuffEffType": "GENERAL_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_BLOODLUST"
+            },
+            "_BuffEffType": "GENERAL_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_SCAPEGOAT"
+            },
+            "_BuffEffType": "GENERAL_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_PROTECT"
+            },
+            "_BuffEffType": "PROTECT"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_ABNORMALITY_GRANT_UP"
+            },
+            "_BuffEffType": "GENERAL_UP"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_ABNORMALITY_GRANT_DOWN"
+            },
+            "_BuffEffType": "GENERAL_DOWN"
+          },
+          {
+            "_StatusType": {
+              "_Value": "SKL_STATUS_ABNORMALITY_KILLER"
+            },
+            "_BuffEffType": "ATK_UP"
+          }
+        ]
+      }
+    ]
+  }
+}

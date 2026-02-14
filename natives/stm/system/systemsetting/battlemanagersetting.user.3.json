@@ -1,0 +1,158 @@
+{
+  "resource_names": [
+    "GameDesign/Battle/_Prefab/BattleFSM.pfb"
+  ],
+  "children": [
+    {
+      "hash": 1331699898,
+      "name": "GameDesign/Battle/CommonData/Data/BattleGlobalParamData.user"
+    },
+    {
+      "hash": 4268296539,
+      "name": "GameDesign/Battle/CommonData/Data/Skill/VariationSkillParamList.user"
+    },
+    {
+      "hash": 1947557998,
+      "name": "GameDesign/Equip/CommonData/Data/Melody/MelodyData.user"
+    },
+    {
+      "hash": 1067121581,
+      "name": "GameDesign/Battle/CommonData/Data/Weapon/BowBottleData.user"
+    },
+    {
+      "hash": 354917513,
+      "name": "GameDesign/Battle/CommonData/Data/BattleStatusData.user"
+    },
+    {
+      "hash": 1675490972,
+      "name": "GameDesign/AI/Battle/Otomon/UserData/Battle_OtomonAIParamV2.user"
+    },
+    {
+      "hash": 3411014699,
+      "name": "GameDesign/AI/Battle/Partner/UserData/Battle_PnAIParamSettings_v2.user"
+    },
+    {
+      "hash": 3901534794,
+      "name": "GameDesign/Battle/CommonData/Data/BattleResultBonusData.user"
+    },
+    {
+      "hash": 1755981700,
+      "name": "GameDesign/Battle/CommonData/Data/BattleEffHitInfo.user"
+    },
+    {
+      "hash": 3764294517,
+      "name": "GameDesign/Battle/CommonData/Data/BattleStatusEffectData.user"
+    },
+    {
+      "hash": 2094530583,
+      "name": "GameDesign/Battle/CommonData/Data/BattleEnvEffectSetting.user"
+    },
+    {
+      "hash": 1321977096,
+      "name": "GameDesign/Camera/CameraWork/BattleWaitCmdCameraWork.user"
+    },
+    {
+      "hash": 4281731287,
+      "name": "GameDesign/Battle/CommonData/Data/LoreActionData/Pack/LoreBattleActionPack.user"
+    },
+    {
+      "hash": 3452137565,
+      "name": "GameDesign/Battle/CommonData/Data/BattleCutInParamData.user"
+    },
+    {
+      "hash": 302320654,
+      "name": "GameDesign/Shell/List/BattleCutShellList.user"
+    },
+    {
+      "hash": 2058069154,
+      "name": "GameDesign/Battle/CommonData/Data/SideStoryRewardData.user"
+    },
+    {
+      "hash": 2058069154,
+      "name": "GameDesign/Battle/CommonData/Data/SubQuestRewardData.user"
+    },
+    {
+      "hash": 3814906736,
+      "name": "GameDesign/Battle/CommonData/Data/BattleRewardParam.user"
+    },
+    {
+      "hash": 901822640,
+      "name": "GameDesign/Battle/CommonData/Data/BattleSpecialRewardData.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.BattleManagerSetting"
+    ],
+    "rsz": [
+      {
+        "_BattleCommonParam": {
+          "extern_path": "GameDesign/Battle/CommonData/Data/BattleGlobalParamData.user"
+        },
+        "_BattleFsmPrefab": {
+          "v0": {
+            "data": [
+              1
+            ]
+          },
+          "v1": "GameDesign/Battle/_Prefab/BattleFSM.pfb\u0000"
+        },
+        "_VariationSkillParamList": {
+          "extern_path": "GameDesign/Battle/CommonData/Data/Skill/VariationSkillParamList.user"
+        },
+        "_MelodyData": {
+          "extern_path": "GameDesign/Equip/CommonData/Data/Melody/MelodyData.user"
+        },
+        "_BottleData": {
+          "extern_path": "GameDesign/Battle/CommonData/Data/Weapon/BowBottleData.user"
+        },
+        "_StatusData": {
+          "extern_path": "GameDesign/Battle/CommonData/Data/BattleStatusData.user"
+        },
+        "_OtomonAIParam": {
+          "extern_path": "GameDesign/AI/Battle/Otomon/UserData/Battle_OtomonAIParamV2.user"
+        },
+        "_PartnerAIParamSetting": {
+          "extern_path": "GameDesign/AI/Battle/Partner/UserData/Battle_PnAIParamSettings_v2.user"
+        },
+        "_BattleResultBonusData": {
+          "extern_path": "GameDesign/Battle/CommonData/Data/BattleResultBonusData.user"
+        },
+        "_BattleEffHitInfo": {
+          "extern_path": "GameDesign/Battle/CommonData/Data/BattleEffHitInfo.user"
+        },
+        "_StatusEffectData": {
+          "extern_path": "GameDesign/Battle/CommonData/Data/BattleStatusEffectData.user"
+        },
+        "_EnvEffectSetting": {
+          "extern_path": "GameDesign/Battle/CommonData/Data/BattleEnvEffectSetting.user"
+        },
+        "_WaitCameraWorkData": {
+          "extern_path": "GameDesign/Camera/CameraWork/BattleWaitCmdCameraWork.user"
+        },
+        "_LoreActionCutPack": {
+          "extern_path": "GameDesign/Battle/CommonData/Data/LoreActionData/Pack/LoreBattleActionPack.user"
+        },
+        "_BattleCutInParamData": {
+          "extern_path": "GameDesign/Battle/CommonData/Data/BattleCutInParamData.user"
+        },
+        "_BattleCutShellList": {
+          "extern_path": "GameDesign/Shell/List/BattleCutShellList.user"
+        },
+        "SideStoryRewardData": {
+          "extern_path": "GameDesign/Battle/CommonData/Data/SideStoryRewardData.user"
+        },
+        "SubQuestRewardData": {
+          "extern_path": "GameDesign/Battle/CommonData/Data/SubQuestRewardData.user"
+        },
+        "RewardParam": {
+          "extern_path": "GameDesign/Battle/CommonData/Data/BattleRewardParam.user"
+        },
+        "SpecialRewardData": {
+          "extern_path": "GameDesign/Battle/CommonData/Data/BattleSpecialRewardData.user"
+        }
+      }
+    ]
+  }
+}

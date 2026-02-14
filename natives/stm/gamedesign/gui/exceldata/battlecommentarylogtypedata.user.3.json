@@ -1,0 +1,688 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.BattleCommentaryLogTypeData"
+    ],
+    "rsz": [
+      {
+        "_Values": [
+          {
+            "_Index": 0,
+            "_LogType": "BATTLE_START_01",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_PREEMPTIVE_ATTACK",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 1,
+            "_LogType": "BATTLE_START_00",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_MELEE_ATTACK",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 2,
+            "_LogType": "BATTLE_START_02",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_SURPRISE_ATTACK",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 3,
+            "_LogType": "PARTS_DIE",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_BREAKPARTS",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 4,
+            "_LogType": "CHANGE_MORPH",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_CHANGE_MORPH",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 5,
+            "_LogType": "CHANGE_MORPH_ATTACK",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_CHANGE_MORPH_ATTACK",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 6,
+            "_LogType": "CHANGE_MORPH_EXP",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_CHANGE_MORPH_EXP",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 7,
+            "_LogType": "MORPH_NORMAL",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_MORPH_NORMAL",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": true
+          },
+          {
+            "_Index": 8,
+            "_LogType": "MORPH_NORMAL_SP",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_MORPH_NORMAL",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": true
+          },
+          {
+            "_Index": 9,
+            "_LogType": "BREAK",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_BREAK",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 10,
+            "_LogType": "FATIGUE_START",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_FATIGUE_START",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 11,
+            "_LogType": "FATIGUE_END",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_FATIGUE_END",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 12,
+            "_LogType": "SEALED_START",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_SEALED_START",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 13,
+            "_LogType": "SEALED_END",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_SEALED_END",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 14,
+            "_LogType": "TRACE_HINT",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_TRACE_HINT",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 15,
+            "_LogType": "DOUBLE_ACTION",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_WACTION",
+            "_Aliance": "ALLY",
+            "_CharaType": "PLAYER",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 16,
+            "_LogType": "PARTNER_DOUBLE_ACTION",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_WACTION",
+            "_Aliance": "ALLY",
+            "_CharaType": "PARTNER",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 17,
+            "_LogType": "RIDEON",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_RIDEON",
+            "_Aliance": "ALLY",
+            "_CharaType": "PLAYER",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 18,
+            "_LogType": "REIDEON_PARTNER",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_RIDEON",
+            "_Aliance": "ALLY",
+            "_CharaType": "PARTNER",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 19,
+            "_LogType": "KIZUNA_DAMAGE",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_KINSHIPEND",
+            "_Aliance": "ALLY",
+            "_CharaType": "PLAYER",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 20,
+            "_LogType": "PARTNER_KIZUNA_DAMAGE",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_KINSHIPEND",
+            "_Aliance": "ALLY",
+            "_CharaType": "PARTNER",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 21,
+            "_LogType": "W_KIZUNA_DAMAGE",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_KINSHIPEND",
+            "_Aliance": "ALLY",
+            "_CharaType": "PARTNER",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 22,
+            "_LogType": "PL_LOSTPOSTURE",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_DOWN",
+            "_Aliance": "ALLY",
+            "_CharaType": "PLAYER",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 23,
+            "_LogType": "PL_REBUILD",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_GETUP",
+            "_Aliance": "ALLY",
+            "_CharaType": "PLAYER",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 24,
+            "_LogType": "PARTNER_LOSTPOSTURE",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_DOWN",
+            "_Aliance": "ALLY",
+            "_CharaType": "PARTNER",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 25,
+            "_LogType": "PARTNER_REBUILD",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_GETUP",
+            "_Aliance": "ALLY",
+            "_CharaType": "PARTNER",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 26,
+            "_LogType": "OT_LOSTPOSTURE",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_DOWN",
+            "_Aliance": "ALLY",
+            "_CharaType": "OTOMON",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 27,
+            "_LogType": "OT_REBUILD",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_GETUP",
+            "_Aliance": "ALLY",
+            "_CharaType": "OTOMON",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 28,
+            "_LogType": "EN_LOSTPOSTURE",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_DOWN",
+            "_Aliance": "ENEMY",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 29,
+            "_LogType": "EN_REBUILD",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_GETUP",
+            "_Aliance": "ENEMY",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 30,
+            "_LogType": "ESCAPE_START",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_ESCAPE_START",
+            "_Aliance": "ALLY",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 31,
+            "_LogType": "BATTLE_WIN_RULE_DEATH",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_WIN",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": true
+          },
+          {
+            "_Index": 32,
+            "_LogType": "BATTLE_WIN_SKILL_FINISH",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_WIN",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": true
+          },
+          {
+            "_Index": 33,
+            "_LogType": "BATTLE_WIN_W_ACTION_FINISH",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_WIN",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": true
+          },
+          {
+            "_Index": 34,
+            "_LogType": "BATTLE_WIN_RIDE_ATTACK_FINISH",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_WIN",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": true
+          },
+          {
+            "_Index": 35,
+            "_LogType": "BATTLE_WIN_KIZUNA_FINISH",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_WIN",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": true
+          },
+          {
+            "_Index": 36,
+            "_LogType": "BATTLE_WIN_W_KIZUNA_FINISH",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_WIN",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": true
+          },
+          {
+            "_Index": 37,
+            "_LogType": "BATTLE_LOSE",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_LOSE",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": true
+          },
+          {
+            "_Index": 38,
+            "_LogType": "HOMING",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_RETURN",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 39,
+            "_LogType": "TRAP_INEFFECTIVE",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_TRAP_INEFFECTIVE",
+            "_Aliance": "ENEMY",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 40,
+            "_LogType": "TRAP_TMP_SOME_INEFFECTIVE",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_TRAP_SOME_INEFFECTIVE",
+            "_Aliance": "ENEMY",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 41,
+            "_LogType": "TRAP_TMP_INEFFECTIVE",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_TRAP_TMP_INEFFECTIVE",
+            "_Aliance": "ENEMY",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 42,
+            "_LogType": "TRAP_TRAPPED",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_TRAPPED",
+            "_Aliance": "ENEMY",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 43,
+            "_LogType": "TRAP_END",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_TRAP_END",
+            "_Aliance": "ENEMY",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 44,
+            "_LogType": "PL_MAHI",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_PARALYSE",
+            "_Aliance": "ALLY",
+            "_CharaType": "PLAYER",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 45,
+            "_LogType": "PARTNER_MAHI",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_PARALYSE",
+            "_Aliance": "ALLY",
+            "_CharaType": "PARTNER",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 46,
+            "_LogType": "OT_MAHI",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_PARALYSE",
+            "_Aliance": "ALLY",
+            "_CharaType": "OTOMON",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 47,
+            "_LogType": "EN_MAHI",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_PARALYSE",
+            "_Aliance": "ENEMY",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 48,
+            "_LogType": "PL_SLEEP",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_SLEEP",
+            "_Aliance": "ALLY",
+            "_CharaType": "PLAYER",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 49,
+            "_LogType": "PARTNER_SLEEP",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_SLEEP",
+            "_Aliance": "ALLY",
+            "_CharaType": "PARTNER",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 50,
+            "_LogType": "OT_SLEEP",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_SLEEP",
+            "_Aliance": "ALLY",
+            "_CharaType": "OTOMON",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 51,
+            "_LogType": "EN_SLEEP",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_SLEEP",
+            "_Aliance": "ENEMY",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 52,
+            "_LogType": "PL_SLEEP_REBUILD",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_SLEEP_END",
+            "_Aliance": "ALLY",
+            "_CharaType": "PLAYER",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 53,
+            "_LogType": "PARTNER_SLEEP_REBUILD",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_SLEEP_END",
+            "_Aliance": "ALLY",
+            "_CharaType": "PARTNER",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 54,
+            "_LogType": "OT_SLEEP_REBUILD",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_SLEEP_END",
+            "_Aliance": "ALLY",
+            "_CharaType": "OTOMON",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 55,
+            "_LogType": "EN_SLEEP_REBUILD",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_SLEEP_END",
+            "_Aliance": "ENEMY",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 56,
+            "_LogType": "PL_FAILACT",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_FAILED",
+            "_Aliance": "ALLY",
+            "_CharaType": "PLAYER",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 57,
+            "_LogType": "PARTNER_FAILACT",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_FAILED",
+            "_Aliance": "ALLY",
+            "_CharaType": "PARTNER",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 58,
+            "_LogType": "OT_FAILACT",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_FAILED",
+            "_Aliance": "ALLY",
+            "_CharaType": "OTOMON",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 59,
+            "_LogType": "EN_FAILACT",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_FAILED",
+            "_Aliance": "ENEMY",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 60,
+            "_LogType": "PL_STUN",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_STUN",
+            "_Aliance": "ALLY",
+            "_CharaType": "PLAYER",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 61,
+            "_LogType": "PARTNER_STUN",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_STUN",
+            "_Aliance": "ALLY",
+            "_CharaType": "PARTNER",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 62,
+            "_LogType": "OT_STUN",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_STUN",
+            "_Aliance": "ALLY",
+            "_CharaType": "OTOMON",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 63,
+            "_LogType": "EN_STUN",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_STUN",
+            "_Aliance": "ENEMY",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 64,
+            "_LogType": "TRIGGER_SKILL",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_TRIGGER_SKILL",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 65,
+            "_LogType": "ALLY_HUMAN_DOWN_DEAD",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_DEAD_00",
+            "_Aliance": "ALLY",
+            "_CharaType": "HUMAN",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 66,
+            "_LogType": "ALLY_HUMAN_DEAD",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_DEAD_01",
+            "_Aliance": "ALLY",
+            "_CharaType": "HUMAN",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 67,
+            "_LogType": "PL_REGAIN",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_ALIVE",
+            "_Aliance": "ALLY",
+            "_CharaType": "PLAYER",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 68,
+            "_LogType": "PARTNER_REGAIN",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_ALIVE",
+            "_Aliance": "ALLY",
+            "_CharaType": "PARTNER",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 69,
+            "_LogType": "ALLY_OT_DOWN_DEAD",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_DEAD_00",
+            "_Aliance": "ALLY",
+            "_CharaType": "OTOMON",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 70,
+            "_LogType": "ALLY_OT_DEAD",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_DEAD_01",
+            "_Aliance": "ALLY",
+            "_CharaType": "OTOMON",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 71,
+            "_LogType": "ALLY_OT_REGAIN",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_ALIVE",
+            "_Aliance": "ALLY",
+            "_CharaType": "OTOMON",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 72,
+            "_LogType": "EM_SOLO_DEAD",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_DEAD_01",
+            "_Aliance": "ENEMY",
+            "_CharaType": "MONSTER",
+            "_IsProgramBranch": true
+          },
+          {
+            "_Index": 73,
+            "_LogType": "EM_SOLO_ALL_DEAD",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_DEAD_01",
+            "_Aliance": "ENEMY",
+            "_CharaType": "MONSTER",
+            "_IsProgramBranch": true
+          },
+          {
+            "_Index": 74,
+            "_LogType": "EM_MULTI_DEAD",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_DEAD_01",
+            "_Aliance": "ENEMY",
+            "_CharaType": "MONSTER",
+            "_IsProgramBranch": true
+          },
+          {
+            "_Index": 75,
+            "_LogType": "EM_MULTI_ALL_DEAD",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_DEAD_01",
+            "_Aliance": "ENEMY",
+            "_CharaType": "MONSTER",
+            "_IsProgramBranch": true
+          },
+          {
+            "_Index": 76,
+            "_LogType": "BARREl_SOLO_DEAD",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_DEAD_01",
+            "_Aliance": "ENEMY",
+            "_CharaType": "MONSTER",
+            "_IsProgramBranch": true
+          },
+          {
+            "_Index": 77,
+            "_LogType": "BARREl_SOLO_ALL_DEAD",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_DEAD_01",
+            "_Aliance": "ENEMY",
+            "_CharaType": "MONSTER",
+            "_IsProgramBranch": true
+          },
+          {
+            "_Index": 78,
+            "_LogType": "BARREl_MULTI_ALL_DEAD",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_DEAD_01",
+            "_Aliance": "ENEMY",
+            "_CharaType": "MONSTER",
+            "_IsProgramBranch": true
+          },
+          {
+            "_Index": 79,
+            "_LogType": "REPEL_EM",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_REPEL",
+            "_Aliance": "ENEMY",
+            "_CharaType": "MONSTER",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 80,
+            "_LogType": "REPEL_ALLAY",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_LOSE",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": true
+          },
+          {
+            "_Index": 81,
+            "_LogType": "ENCOUNT_EASY",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_MO_COMMENT",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 82,
+            "_LogType": "ENCOUNT_NORAML",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_MO_COMMENT_01",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          },
+          {
+            "_Index": 83,
+            "_LogType": "ENCOUNT_HARD",
+            "_LogCategoryType": "COMLOG_CAT_TYPE_MO_COMMENT_02",
+            "_Aliance": "NONE",
+            "_CharaType": "NONE",
+            "_IsProgramBranch": false
+          }
+        ]
+      }
+    ]
+  }
+}

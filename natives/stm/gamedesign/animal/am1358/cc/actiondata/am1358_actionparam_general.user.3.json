@@ -1,0 +1,111 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Animal/Am1358/CC/ActionData/Am1358_ActionID_General.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "ace.user_data.ActionParam"
+    ],
+    "rsz": [
+      {
+        "_ActionClassList": [
+          {
+            "v0": -1.0
+          },
+          {
+            "v0": -1.0,
+            "v1": 0,
+            "v2": "INVALID",
+            "_SpeedParam": {
+              "_Type": "ACTUAL_SPEED",
+              "_KilometerPerHourParam": 60.0,
+              "_MotionSpeed": 1.0
+            },
+            "_FlySec": 7.5,
+            "_MotSpeedRange": {
+              "start": 0.30000001192092896,
+              "end": 0.09999999403953552
+            }
+          },
+          {
+            "v0": -1.0,
+            "v1": 0,
+            "v2": "INVALID",
+            "_SpeedParam": {
+              "_Type": "ACTUAL_SPEED",
+              "_KilometerPerHourParam": 100.0,
+              "_MotionSpeed": 3.0
+            },
+            "_TurnVelocity": {
+              "_TurnRadius": 3.0,
+              "_RotSpeedEaseType": "OutCubic"
+            },
+            "_IsUsingTurnMot": true,
+            "_TurnLRThresholdDeg": 70.0,
+            "_SpotTurnThresholdDeg": 160.0,
+            "_MotSpeedRange": {
+              "start": 0.0,
+              "end": 0.0
+            }
+          },
+          {
+            "v0": -1.0,
+            "v1": 0,
+            "v2": "INVALID",
+            "_FlavorParams": [],
+            "_IsAdjustRotateTerritory": false,
+            "_IsReuseIdleMot": false
+          }
+        ],
+        "_BranchedParamsList": [],
+        "_ActionInfoList": [
+          {
+            "_Guid": "128b7b35-2962-44dc-bec1-7916e76292c6",
+            "_ActionGuid": "2bf70af7-be2c-4213-8f6b-2cda90179a88",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": true
+          },
+          {
+            "_Guid": "46d1a472-6ed6-433d-8416-e8acb7a17528",
+            "_ActionGuid": "703a1640-f9d5-4520-b9aa-74399f170f3a",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": true
+          },
+          {
+            "_Guid": "5ae36e06-d698-4957-a932-f993d91a18ba",
+            "_ActionGuid": "5b1797bb-1c0a-4053-b1fa-92d768e3bf31",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": true
+          },
+          {
+            "_Guid": "f5bb08db-8900-477b-a6fa-5688266d5dc8",
+            "_ActionGuid": "783d075c-0b25-4bf8-99e1-3000eb94c36e",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": true
+          }
+        ],
+        "_ActionIDHolder": {
+          "_ActionID": {
+            "extern_path": "GameDesign/Animal/Am1358/CC/ActionData/Am1358_ActionID_General.user"
+          },
+          "_ExportGuid": "aadd292b-a104-4b16-b1c8-9afd0af5a389"
+        },
+        "_IsUseBranchedParam": false,
+        "_BaseActionParam": {}
+      }
+    ]
+  }
+}

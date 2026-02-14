@@ -1,0 +1,72 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.HairAdjustParam"
+    ],
+    "rsz": [
+      {
+        "_IsNotDrawHair": true,
+        "JointParamList": [
+          {
+            "IsEnable": true,
+            "TargetJoint": "Hair_EX_01\u0000",
+            "TargetJointNameHash": {
+              "_Hash": 0
+            },
+            "Position": [
+              0.0,
+              -0.015269000083208084,
+              -0.013420999981462955,
+              0.0
+            ],
+            "Rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "Scale": [
+              1.0,
+              1.0,
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "IsEnable": true,
+            "TargetJoint": "Hair_EX_05\u0000",
+            "TargetJointNameHash": {
+              "_Hash": 0
+            },
+            "Position": [
+              0.007701000198721886,
+              -0.018154000863432884,
+              -0.013585000298917294,
+              0.0
+            ],
+            "Rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "Scale": [
+              1.0,
+              1.0,
+              1.0,
+              0.0
+            ]
+          }
+        ],
+        "_ChainParamList": [],
+        "ChainAllOff": false,
+        "_IsReplaceHair": false,
+        "_ReplaceTiming": "DRAW_HELM_ON",
+        "_ReplaceHairID": "INVALID"
+      }
+    ]
+  }
+}

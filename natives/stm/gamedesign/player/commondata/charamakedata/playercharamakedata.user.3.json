@@ -1,0 +1,98 @@
+{
+  "resource_names": [
+    "Art/Motion/01_Player/plm_TextIcon.motbank"
+  ],
+  "children": [
+    {
+      "hash": 4230453560,
+      "name": "GameDesign/Player/CommonData/CharamakeData/PlayerCharamakeInitialColorData.user"
+    },
+    {
+      "hash": 1469015693,
+      "name": "GameDesign/Player/CommonData/CharamakeData/PlayerCharamakePresetData.user"
+    },
+    {
+      "hash": 1864963626,
+      "name": "GameDesign/Player/CommonData/CharamakeData/PlayerCharamakeColorset.user"
+    },
+    {
+      "hash": 1975524176,
+      "name": "GameDesign/Player/CommonData/CharamakeData/ArmorColorPresetData.user"
+    },
+    {
+      "hash": 3251262949,
+      "name": "GameDesign/Player/CommonData/CharamakeData/PlayerCharamakeFacialMotionData.user"
+    },
+    {
+      "hash": 38933767,
+      "name": "GameDesign/Player/CommonData/CharamakeData/PlayerCharamakeFacialAdjustData.user"
+    },
+    {
+      "hash": 541946043,
+      "name": "GameDesign/Player/CommonData/CharamakeData/PlayerCharamakeTextureData.user"
+    },
+    {
+      "hash": 3229374153,
+      "name": "GameDesign/Player/CommonData/CharamakeData/PlayerMonsterHairData.user"
+    },
+    {
+      "hash": 2771906796,
+      "name": "GameDesign/Player/CommonData/CharamakeData/PlayerAccessoryData.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.PlayerCharamakeData"
+    ],
+    "rsz": [
+      {
+        "_PLMaleLayout": {
+          "_Pos": [
+            -0.6000000238418579,
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        "_PLFemaleLayout": {
+          "_Pos": [
+            0.6000000238418579,
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        "_Talk2DMotionBank": "Art/Motion/01_Player/plm_TextIcon.motbank\u0000",
+        "_CameraRotateSpeed": 300.0,
+        "_PlayerCharamakeInitialColorData": {
+          "extern_path": "GameDesign/Player/CommonData/CharamakeData/PlayerCharamakeInitialColorData.user"
+        },
+        "_PlayerCharamakePresetData": {
+          "extern_path": "GameDesign/Player/CommonData/CharamakeData/PlayerCharamakePresetData.user"
+        },
+        "_PlayerCharamakeColorsetData": {
+          "extern_path": "GameDesign/Player/CommonData/CharamakeData/PlayerCharamakeColorset.user"
+        },
+        "_ArmorColorPresetData": {
+          "extern_path": "GameDesign/Player/CommonData/CharamakeData/ArmorColorPresetData.user"
+        },
+        "_PlayerCharamakeFacialMotionData": {
+          "extern_path": "GameDesign/Player/CommonData/CharamakeData/PlayerCharamakeFacialMotionData.user"
+        },
+        "_PlayerCharamakeFacialAdjustData": {
+          "extern_path": "GameDesign/Player/CommonData/CharamakeData/PlayerCharamakeFacialAdjustData.user"
+        },
+        "_PlayerCharamakeTextureData": {
+          "extern_path": "GameDesign/Player/CommonData/CharamakeData/PlayerCharamakeTextureData.user"
+        },
+        "_PlayerMonsterHairData": {
+          "extern_path": "GameDesign/Player/CommonData/CharamakeData/PlayerMonsterHairData.user"
+        },
+        "_PlayerAccessoryData": {
+          "extern_path": "GameDesign/Player/CommonData/CharamakeData/PlayerAccessoryData.user"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3189280155,
+      "name": "GameDesign/Partner/PN101_20_002/BattleData/LongSword/BPn101_20_002_LongSword_ActionData.user"
+    },
+    {
+      "hash": 1816032362,
+      "name": "GameDesign/Partner/CommonData/BattleData/Base/BtlPnBBoxDataBase.user"
+    },
+    {
+      "hash": 3266785460,
+      "name": "GameDesign/Partner/PN101_20_002/BattleData/BPn101_20_002_WipeCameraParam.user"
+    },
+    {
+      "hash": 3089880412,
+      "name": "GameDesign/Partner/PN101_20_002/BattleData/LongSword/BPn101_20_002_LongSword_CharaCutData.user"
+    },
+    {
+      "hash": 1558326945,
+      "name": "GameDesign/Character/Humanoid/AnimationData/IK/RiderRigInfo.user"
+    },
+    {
+      "hash": 1353874836,
+      "name": "GameDesign/Character/Humanoid/AnimationData/IK/RiderFbikParam_Battle.user"
+    },
+    {
+      "hash": 3083631360,
+      "name": "GameDesign/Character/Humanoid/AnimationData/IK/RiderIkCtrlSetup.user"
+    },
+    {
+      "hash": 3238596883,
+      "name": "GameDesign/Player/CommonData/LookAtData/Battle/PlayerHeadControlParam_Battle.user"
+    },
+    {
+      "hash": 929940722,
+      "name": "GameDesign/Partner/PN101_20_002/CommonData/PN101_20_002_BasicParam.user"
+    },
+    {
+      "hash": 1243424671,
+      "name": "GameDesign/Partner/PN101_20_002/BattleData/LongSword/BPn101_20_002_LongSword_BasicParam.user"
+    },
+    {
+      "hash": 4621999,
+      "name": "GameDesign/AI/Battle/Partner/BTable/Pn002/Battle_Pn002_LongSword_BTable.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.BattleParnerParamPack"
+    ],
+    "rsz": [
+      {
+        "_BattleAction": {
+          "extern_path": "GameDesign/Partner/PN101_20_002/BattleData/LongSword/BPn101_20_002_LongSword_ActionData.user"
+        },
+        "_BoundingBox": {
+          "extern_path": "GameDesign/Partner/CommonData/BattleData/Base/BtlPnBBoxDataBase.user"
+        },
+        "_WipeCameraParam": {
+          "extern_path": "GameDesign/Partner/PN101_20_002/BattleData/BPn101_20_002_WipeCameraParam.user"
+        },
+        "_CharaCutData": {
+          "extern_path": "GameDesign/Partner/PN101_20_002/BattleData/LongSword/BPn101_20_002_LongSword_CharaCutData.user"
+        },
+        "_FbikRigInfo": {
+          "extern_path": "GameDesign/Character/Humanoid/AnimationData/IK/RiderRigInfo.user"
+        },
+        "_InertiaFbik": {
+          "extern_path": "GameDesign/Character/Humanoid/AnimationData/IK/RiderFbikParam_Battle.user"
+        },
+        "_IkCtrlSetupParam": {
+          "extern_path": "GameDesign/Character/Humanoid/AnimationData/IK/RiderIkCtrlSetup.user"
+        },
+        "_HeadControlParam": {
+          "extern_path": "GameDesign/Player/CommonData/LookAtData/Battle/PlayerHeadControlParam_Battle.user"
+        },
+        "_PartnerBasicParam": {
+          "extern_path": "GameDesign/Partner/PN101_20_002/CommonData/PN101_20_002_BasicParam.user"
+        },
+        "_BattlePartnerBasicParam": {
+          "extern_path": "GameDesign/Partner/PN101_20_002/BattleData/LongSword/BPn101_20_002_LongSword_BasicParam.user"
+        },
+        "_BTable": {
+          "extern_path": "GameDesign/AI/Battle/Partner/BTable/Pn002/Battle_Pn002_LongSword_BTable.user"
+        },
+        "_PnID": "fe9844a1-c34e-4ee1-85b4-3024b4aeb034"
+      }
+    ]
+  }
+}

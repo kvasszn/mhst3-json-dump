@@ -1,0 +1,76 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.snd_user_data.SoundGUITriggerData"
+    ],
+    "rsz": [
+      {
+        "_GuiTriggerList": [
+          {
+            "_Operation": "Open",
+            "_DefaultTriggerId": 4294967295,
+            "_ControlTriggerList": [
+              {
+                "_NameHash": 2180083513,
+                "_TriggerId": 3517652535,
+                "_OptionId": -100,
+                "_NotManaged": true
+              }
+            ],
+            "_OptionalControlTriggerList": []
+          },
+          {
+            "_Operation": "Close",
+            "_DefaultTriggerId": 4294967295,
+            "_ControlTriggerList": [
+              {
+                "_NameHash": 2180083513,
+                "_TriggerId": 988495357,
+                "_OptionId": -100,
+                "_NotManaged": true
+              }
+            ],
+            "_OptionalControlTriggerList": []
+          },
+          {
+            "_Operation": "Decide",
+            "_DefaultTriggerId": 1124264105,
+            "_ControlTriggerList": [
+              {
+                "_NameHash": 2180083513,
+                "_TriggerId": 637679941,
+                "_OptionId": -100,
+                "_NotManaged": false
+              }
+            ],
+            "_OptionalControlTriggerList": []
+          },
+          {
+            "_Operation": "SelectionChanged",
+            "_DefaultTriggerId": 4294967295,
+            "_ControlTriggerList": [
+              {
+                "_NameHash": 2460188737,
+                "_TriggerId": 2940211162,
+                "_OptionId": -100,
+                "_NotManaged": false
+              }
+            ],
+            "_OptionalControlTriggerList": [
+              {
+                "_NameHash": 3346118841,
+                "_TriggerId": 1124264105,
+                "_OptionId": -100,
+                "_NotManaged": false,
+                "_AdditionalId": -100
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

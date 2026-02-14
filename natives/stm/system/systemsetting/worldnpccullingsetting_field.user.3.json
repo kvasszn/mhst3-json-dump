@@ -1,0 +1,2748 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.WorldNpcCullingSetting"
+    ],
+    "rsz": [
+      {
+        "_Data": {
+          "_ParamList": [
+            {
+              "EnumValue": "NON_WALK_NPC",
+              "_CategoryData": {
+                "_ParamList": [
+                  {
+                    "_EnumValue": "DESTROY",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "PLAYER",
+                          "_Dist": 80.0,
+                          "_Margin": 5.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "ENABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_DRAW_DISTANCE",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "PLAYER",
+                          "_Dist": 70.0,
+                          "_Margin": 5.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "ENABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_DRAW_OCCLUSION",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "PLAYER",
+                          "_Dist": -1.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": true,
+                          "_DefaultValue": "ENABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "BOXEL_RANGE_SHRINK",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_CONVERSATION_COLLIDER",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "PLAYER",
+                          "_Dist": 10.0,
+                          "_Margin": 1.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 4
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_PRESS_COLLIDER",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "PLAYER",
+                          "_Dist": 60.0,
+                          "_Margin": 1.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_APPROACH_COLLIDER",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "PLAYER",
+                          "_Dist": 25.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_1",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 10.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 10.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 10.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_2",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 30.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 30.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 30.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_3",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 50.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 50.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 50.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_4",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 70.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 70.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 70.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_5",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 90.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 90.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 90.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_DEAD_STOP",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 110.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": true,
+                          "_IsUseOcclusionCulling": true,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 110.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": true,
+                          "_IsUseOcclusionCulling": true,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 110.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": true,
+                          "_IsUseOcclusionCulling": true,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "FRAME_SKIP",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "EnumValue": "WALK_NPC",
+              "_CategoryData": {
+                "_ParamList": [
+                  {
+                    "_EnumValue": "DESTROY",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "PLAYER",
+                          "_Dist": 80.0,
+                          "_Margin": 5.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "ENABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_DRAW_DISTANCE",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "PLAYER",
+                          "_Dist": 70.0,
+                          "_Margin": 5.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "ENABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_DRAW_OCCLUSION",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "PLAYER",
+                          "_Dist": -1.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": true,
+                          "_DefaultValue": "ENABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "BOXEL_RANGE_SHRINK",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_CONVERSATION_COLLIDER",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "PLAYER",
+                          "_Dist": 10.0,
+                          "_Margin": 1.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 4
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_PRESS_COLLIDER",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "PLAYER",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_APPROACH_COLLIDER",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "PLAYER",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_1",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 10.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 10.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 10.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_2",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 30.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 30.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 30.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_3",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 50.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 50.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 50.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_4",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 70.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 70.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 70.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_5",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 90.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 90.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 90.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_DEAD_STOP",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 110.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": true,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 110.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": true,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 110.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": true,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "FRAME_SKIP",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "EnumValue": "FOLLOW_NPC",
+              "_CategoryData": {
+                "_ParamList": [
+                  {
+                    "_EnumValue": "DESTROY",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "PLAYER",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "ENABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_DRAW_DISTANCE",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_DRAW_OCCLUSION",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": true,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "BOXEL_RANGE_SHRINK",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_CONVERSATION_COLLIDER",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_PRESS_COLLIDER",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_APPROACH_COLLIDER",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_1",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 10.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 10.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 10.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_2",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 30.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 30.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 30.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_3",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 50.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 50.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 50.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_4",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 70.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 70.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 70.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_5",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 90.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 90.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 90.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_DEAD_STOP",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 110.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": true,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 110.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": true,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 110.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": true,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "FRAME_SKIP",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "EnumValue": "MOT_SYNC_NPC",
+              "_CategoryData": {
+                "_ParamList": [
+                  {
+                    "_EnumValue": "DESTROY",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "PLAYER",
+                          "_Dist": 80.0,
+                          "_Margin": 5.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "ENABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_DRAW_DISTANCE",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "PLAYER",
+                          "_Dist": 70.0,
+                          "_Margin": 5.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "ENABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_DRAW_OCCLUSION",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "PLAYER",
+                          "_Dist": -1.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": true,
+                          "_DefaultValue": "ENABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "BOXEL_RANGE_SHRINK",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_CONVERSATION_COLLIDER",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "PLAYER",
+                          "_Dist": 10.0,
+                          "_Margin": 1.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 4
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_PRESS_COLLIDER",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "PLAYER",
+                          "_Dist": 60.0,
+                          "_Margin": 1.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_APPROACH_COLLIDER",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "PLAYER",
+                          "_Dist": 25.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_1",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 10.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 10.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 10.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_2",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 30.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 30.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 30.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_3",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 50.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 50.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 50.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_4",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 70.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 70.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 70.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_5",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 90.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 90.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 90.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_DEAD_STOP",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 110.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": true,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 110.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": true,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 110.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": true,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "FRAME_SKIP",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "EnumValue": "FULL_PF_NPC",
+              "_CategoryData": {
+                "_ParamList": [
+                  {
+                    "_EnumValue": "DESTROY",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_DRAW_DISTANCE",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_DRAW_OCCLUSION",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "BOXEL_RANGE_SHRINK",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_CONVERSATION_COLLIDER",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "PLAYER",
+                          "_Dist": 10.0,
+                          "_Margin": 1.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 4
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_PRESS_COLLIDER",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "PLAYER",
+                          "_Dist": 60.0,
+                          "_Margin": 1.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_APPROACH_COLLIDER",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "PLAYER",
+                          "_Dist": 25.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_1",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_2",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_3",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_4",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_5",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_DEAD_STOP",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "FRAME_SKIP",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "EnumValue": "FLYING_NPC",
+              "_CategoryData": {
+                "_ParamList": [
+                  {
+                    "_EnumValue": "DESTROY",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_DRAW_DISTANCE",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_DRAW_OCCLUSION",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "BOXEL_RANGE_SHRINK",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_CONVERSATION_COLLIDER",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_PRESS_COLLIDER",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "OFF_APPROACH_COLLIDER",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_1",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 30.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 30.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": true,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 30.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_2",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 40.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 40.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 40.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_3",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 50.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 50.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 50.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_4",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 70.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 70.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 70.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_LEVEL_5",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 90.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 90.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 90.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "LOD_DEAD_STOP",
+                    "_SettingType": "ANIMATION_CULLING_DISTANCE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 1,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      },
+                      {
+                        "_EnumValue": 2,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "_EnumValue": "FRAME_SKIP",
+                    "_SettingType": "NONE",
+                    "_DataSetList": [
+                      {
+                        "_EnumValue": 0,
+                        "_Data": {
+                          "_Enable": false,
+                          "_IsUseDistanceCulling": true,
+                          "_DistType": "CAMERA",
+                          "_Dist": 0.0,
+                          "_Margin": 0.0,
+                          "_IsUseCheckInFrustum": false,
+                          "_IsUseOcclusionCulling": false,
+                          "_DefaultValue": "DISABLED",
+                          "_UpdateInterval": 1
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

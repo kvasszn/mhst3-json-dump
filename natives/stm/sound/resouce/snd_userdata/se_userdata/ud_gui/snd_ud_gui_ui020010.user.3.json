@@ -1,0 +1,74 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.snd_user_data.SoundGUITriggerData"
+    ],
+    "rsz": [
+      {
+        "_GuiTriggerList": [
+          {
+            "_Operation": "OptionalEvent",
+            "_DefaultTriggerId": 4294967295,
+            "_ControlTriggerList": [
+              {
+                "_NameHash": 2180083513,
+                "_TriggerId": 221795091,
+                "_OptionId": 1000,
+                "_NotManaged": true
+              },
+              {
+                "_NameHash": 2180083513,
+                "_TriggerId": 1238843771,
+                "_OptionId": 1001,
+                "_NotManaged": true
+              },
+              {
+                "_NameHash": 2180083513,
+                "_TriggerId": 934070917,
+                "_OptionId": 1002,
+                "_NotManaged": true
+              }
+            ],
+            "_OptionalControlTriggerList": []
+          },
+          {
+            "_Operation": "Decide",
+            "_DefaultTriggerId": 1124264105,
+            "_ControlTriggerList": [],
+            "_OptionalControlTriggerList": [
+              {
+                "_NameHash": 194095857,
+                "_TriggerId": 3367344757,
+                "_OptionId": 0,
+                "_NotManaged": false,
+                "_AdditionalId": 0
+              },
+              {
+                "_NameHash": 194095857,
+                "_TriggerId": 603969677,
+                "_OptionId": 0,
+                "_NotManaged": false,
+                "_AdditionalId": 1
+              }
+            ]
+          },
+          {
+            "_Operation": "Cancel",
+            "_DefaultTriggerId": 1325999712,
+            "_ControlTriggerList": [],
+            "_OptionalControlTriggerList": []
+          },
+          {
+            "_Operation": "SelectionChanged",
+            "_DefaultTriggerId": 1445674624,
+            "_ControlTriggerList": [],
+            "_OptionalControlTriggerList": []
+          }
+        ]
+      }
+    ]
+  }
+}

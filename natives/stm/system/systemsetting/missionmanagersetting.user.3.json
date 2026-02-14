@@ -1,0 +1,36 @@
+{
+  "resource_names": [
+    "GameDesign/Graphics/StreamingRequester.pfb"
+  ],
+  "children": [
+    {
+      "hash": 2942335085,
+      "name": "GameDesign/NPC/CommonData/MotionPack/MotionPackage/Common_Sd_Walk.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.MissionManagerSetting"
+    ],
+    "rsz": [
+      {
+        "_MissionDemoNpcMotionPackage": {
+          "extern_path": "GameDesign/NPC/CommonData/MotionPack/MotionPackage/Common_Sd_Walk.user"
+        },
+        "_MissionDemoAutoLipTime": 3.0,
+        "_MissionDemoAutoLipBlendRate": 0.5,
+        "_TimePassageWaitSec": 1.2000000476837158,
+        "_TimePassageDisplaySec": 3.25,
+        "_StreamingRequester": {
+          "v0": {
+            "data": [
+              1
+            ]
+          },
+          "v1": "GameDesign/Graphics/StreamingRequester.pfb\u0000"
+        }
+      }
+    ]
+  }
+}

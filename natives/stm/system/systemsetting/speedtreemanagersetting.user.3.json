@@ -1,0 +1,33 @@
+{
+  "resource_names": [
+    "System/SpeedTree/push_pos.gpbf"
+  ],
+  "children": [
+    {
+      "hash": 206564670,
+      "name": "System/SystemSetting/DualHeightFieldTrailSettingBase.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "ace.user_data.SpeedTreeManagerSettingBase"
+    ],
+    "rsz": [
+      {
+        "_MaxWindSpeed": 20.0,
+        "_RipplingWindRate": 0.10000000149011612,
+        "_VortexelWindResponse": 0.25,
+        "_EnablePushCollision": true,
+        "_EnablePushCollisionMesh": true,
+        "_PushCollisionBufferNum": 1024,
+        "_PushCollisionNum": 254,
+        "_PushCollisionBuffer": "System/SpeedTree/push_pos.gpbf\u0000",
+        "_EnableDualHeightFieldTrail": true,
+        "_DualHeightFieldTrailSetting": {
+          "extern_path": "System/SystemSetting/DualHeightFieldTrailSettingBase.user"
+        }
+      }
+    ]
+  }
+}

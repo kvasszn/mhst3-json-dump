@@ -1,0 +1,92 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.InterpolationCameraData"
+    ],
+    "rsz": [
+      {
+        "_DefaultInterpolationParam": {
+          "_IsUseDefault": false,
+          "_Time": 0.5,
+          "_EaseType": "OutCubic",
+          "_IsFollowFromCamera": false
+        },
+        "_LayerInterpolationParamList": [
+          {
+            "_FromLayer": 2,
+            "_ToLayer": 9,
+            "_Param": {
+              "_IsUseDefault": false,
+              "_Time": 0.75,
+              "_EaseType": "OutCubic",
+              "_IsFollowFromCamera": false
+            }
+          },
+          {
+            "_FromLayer": 9,
+            "_ToLayer": 2,
+            "_Param": {
+              "_IsUseDefault": false,
+              "_Time": 0.75,
+              "_EaseType": "OutCubic",
+              "_IsFollowFromCamera": false
+            }
+          },
+          {
+            "_FromLayer": 2,
+            "_ToLayer": 8,
+            "_Param": {
+              "_IsUseDefault": false,
+              "_Time": 1.0,
+              "_EaseType": "OutCubic",
+              "_IsFollowFromCamera": false
+            }
+          },
+          {
+            "_FromLayer": 8,
+            "_ToLayer": 2,
+            "_Param": {
+              "_IsUseDefault": false,
+              "_Time": 0.75,
+              "_EaseType": "OutCubic",
+              "_IsFollowFromCamera": false
+            }
+          },
+          {
+            "_FromLayer": 2,
+            "_ToLayer": 5,
+            "_Param": {
+              "_IsUseDefault": false,
+              "_Time": 1.5,
+              "_EaseType": "OutCubic",
+              "_IsFollowFromCamera": false
+            }
+          },
+          {
+            "_FromLayer": 5,
+            "_ToLayer": 2,
+            "_Param": {
+              "_IsUseDefault": false,
+              "_Time": 1.5,
+              "_EaseType": "OutCubic",
+              "_IsFollowFromCamera": false
+            }
+          },
+          {
+            "_FromLayer": -1,
+            "_ToLayer": -1,
+            "_Param": {
+              "_IsUseDefault": false,
+              "_Time": 0.0,
+              "_EaseType": "OutCubic",
+              "_IsFollowFromCamera": false
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

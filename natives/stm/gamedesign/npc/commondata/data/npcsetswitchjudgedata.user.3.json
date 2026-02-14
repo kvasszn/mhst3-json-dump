@@ -1,0 +1,64 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.NpcSetSwitchJudgeData"
+    ],
+    "rsz": [
+      {
+        "_SwitchData": [
+          {
+            "_SwitchType": "M0_A",
+            "_MainStoryTerm": {
+              "_IsCheckTerm": true,
+              "_MainStoryFlagBegin": {
+                "_Value": "CHARA_MAKE"
+              },
+              "_MainStoryFlagEnd": {
+                "_Value": "M_0A0"
+              }
+            }
+          },
+          {
+            "_SwitchType": "M1_A",
+            "_MainStoryTerm": {
+              "_IsCheckTerm": true,
+              "_MainStoryFlagBegin": {
+                "_Value": "M_0A0"
+              },
+              "_MainStoryFlagEnd": {
+                "_Value": "M_1A0"
+              }
+            }
+          },
+          {
+            "_SwitchType": "M1_B",
+            "_MainStoryTerm": {
+              "_IsCheckTerm": true,
+              "_MainStoryFlagBegin": {
+                "_Value": "M_1A0"
+              },
+              "_MainStoryFlagEnd": {
+                "_Value": "M_1B0"
+              }
+            }
+          },
+          {
+            "_SwitchType": "M1_C",
+            "_MainStoryTerm": {
+              "_IsCheckTerm": true,
+              "_MainStoryFlagBegin": {
+                "_Value": "M_1B0"
+              },
+              "_MainStoryFlagEnd": {
+                "_Value": "M_1C0"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 4621999,
+      "name": "GameDesign/AI/World/BTable/Enemy/TableAsset/World_EnemyBTable_MoveStop.user"
+    },
+    {
+      "hash": 4621999,
+      "name": "GameDesign/AI/World/BTable/EmPredator/TableAsset/World_PredatorBTable_EncounterEvent.user"
+    },
+    {
+      "hash": 4621999,
+      "name": "GameDesign/AI/World/BTable/EmPredator/TableAsset/World_PredatorBTable_Damage.user"
+    },
+    {
+      "hash": 3338310676,
+      "name": "GameDesign/AI/World/BTable/EmPredator/SettingData/World_PredatorBTableOrderBank.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "ace.btable.user_data.BTable"
+    ],
+    "rsz": [
+      {
+        "_Tables": {
+          "_DataArray": [
+            {
+              "_Rows": [
+                {
+                  "_OperatorHash": 1232086094727562192,
+                  "_OperatorArgument": {},
+                  "_CommandHash": 7282273297521880479,
+                  "_CommandArgument": {
+                    "_State": {
+                      "v0": 1
+                    }
+                  }
+                },
+                {
+                  "_OperatorHash": 667832976455454077,
+                  "_OperatorArgument": {
+                    "_EditImportBTableGuid": {
+                      "v0": "0ac15b4b-528b-43ee-b2c2-f0b608646b61|eeca8cb8-55bc-4444-aaff-a4d850187116\u0000"
+                    }
+                  },
+                  "_CommandHash": 0,
+                  "_CommandArgument": {}
+                },
+                {
+                  "_OperatorHash": 2703643088024139097,
+                  "_OperatorArgument": {},
+                  "_CommandHash": 7282273297521880479,
+                  "_CommandArgument": {
+                    "_State": {
+                      "v0": 2
+                    }
+                  }
+                },
+                {
+                  "_OperatorHash": 667832976455454077,
+                  "_OperatorArgument": {
+                    "_EditImportBTableGuid": {
+                      "v0": "d2355fe2-9255-43dc-8591-2a5dcca8191b|67ba7cea-89b5-4c87-8e63-240eee7f16bd\u0000"
+                    }
+                  },
+                  "_CommandHash": 0,
+                  "_CommandArgument": {}
+                },
+                {
+                  "_OperatorHash": 2703643088024139097,
+                  "_OperatorArgument": {},
+                  "_CommandHash": 7282273297521880479,
+                  "_CommandArgument": {
+                    "_State": {
+                      "v0": 3
+                    }
+                  }
+                },
+                {
+                  "_OperatorHash": 667832976455454077,
+                  "_OperatorArgument": {
+                    "_EditImportBTableGuid": {
+                      "v0": "4239a362-313b-0060-013e-dd4f8595045c|67ba7cea-89b5-4c87-8e63-240eee7f16bd\u0000"
+                    }
+                  },
+                  "_CommandHash": 0,
+                  "_CommandArgument": {}
+                },
+                {
+                  "_OperatorHash": 7803240798504593104,
+                  "_OperatorArgument": {},
+                  "_CommandHash": 0,
+                  "_CommandArgument": {}
+                },
+                {
+                  "_OperatorHash": 11996412323559724264,
+                  "_OperatorArgument": {},
+                  "_CommandHash": 0,
+                  "_CommandArgument": {}
+                }
+              ],
+              "_Guid": "b0ea2e85-51ad-43d8-8913-d5da597fe129"
+            }
+          ]
+        },
+        "_ImportBTableList": [
+          {
+            "extern_path": "GameDesign/AI/World/BTable/Enemy/TableAsset/World_EnemyBTable_MoveStop.user"
+          },
+          {
+            "extern_path": "GameDesign/AI/World/BTable/EmPredator/TableAsset/World_PredatorBTable_EncounterEvent.user"
+          },
+          {
+            "extern_path": "GameDesign/AI/World/BTable/EmPredator/TableAsset/World_PredatorBTable_Damage.user"
+          }
+        ],
+        "_OrderBank": {
+          "extern_path": "GameDesign/AI/World/BTable/EmPredator/SettingData/World_PredatorBTableOrderBank.user"
+        },
+        "_ThisGuid": "c2078b80-9759-4e22-81d8-784f6a65d749",
+        "_ExportBTableType": "app.World_PredatorInterruptBTable_Export\u0000",
+        "_CommandArgArray": [],
+        "_UseExportArgData": false
+      }
+    ]
+  }
+}

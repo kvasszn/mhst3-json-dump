@@ -1,0 +1,31 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 448191925,
+      "name": "Sound/Resouce/snd_UserData/BGM_UserData/BattleMAData_Phase.user"
+    },
+    {
+      "hash": 3129969102,
+      "name": "Sound/Resouce/snd_UserData/BGM_UserData/BattleMAData_EnemyEncounter.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.snd_user_data.SoundBattleMAData"
+    ],
+    "rsz": [
+      {
+        "_PhaseMAData": [
+          {
+            "extern_path": "Sound/Resouce/snd_UserData/BGM_UserData/BattleMAData_Phase.user"
+          }
+        ],
+        "_EncounterMAData": {
+          "extern_path": "Sound/Resouce/snd_UserData/BGM_UserData/BattleMAData_EnemyEncounter.user"
+        }
+      }
+    ]
+  }
+}

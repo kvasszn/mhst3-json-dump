@@ -1,0 +1,152 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.AppMissionObjectiveListDataSubQuest"
+    ],
+    "rsz": [
+      {
+        "v0": [
+          {
+            "v0": 0,
+            "v1": {
+              "v0": {
+                "data": [
+                  0
+                ]
+              },
+              "v1": "GameDesign/Story/SubQuest/Q_001/Objective/ObjectivePrefab_Q_001_00.pfb\u0000"
+            },
+            "v2": {
+              "_JudgeType": 0,
+              "_ConditionDataList": [
+                {
+                  "_Condition": {}
+                }
+              ]
+            },
+            "v3": {
+              "_JudgeType": 0,
+              "_ConditionDataList": []
+            },
+            "_IsDemoStart": false,
+            "_ScenarioID": {
+              "_UniqueID": 2000091776
+            },
+            "_OnStoryFlagID": -1,
+            "_SubQuestObjectiveInfo": {
+              "_SubQuestProgress": "IS_UNLOCK"
+            }
+          },
+          {
+            "v0": 1,
+            "v1": {
+              "v0": {
+                "data": [
+                  0
+                ]
+              },
+              "v1": "GameDesign/Story/SubQuest/Q_001/Objective/ObjectivePrefab_Q_001_01.pfb\u0000"
+            },
+            "v2": {
+              "_JudgeType": 0,
+              "_ConditionDataList": [
+                {
+                  "_Condition": {
+                    "_SuccessObjectiveIDList": [
+                      0
+                    ]
+                  }
+                }
+              ]
+            },
+            "v3": {
+              "_JudgeType": 0,
+              "_ConditionDataList": []
+            },
+            "_IsDemoStart": false,
+            "_ScenarioID": {
+              "_UniqueID": 561273152
+            },
+            "_OnStoryFlagID": -1,
+            "_SubQuestObjectiveInfo": {
+              "_SubQuestProgress": "IS_ACTIVE_OBJ01"
+            }
+          },
+          {
+            "v0": 2,
+            "v1": {
+              "v0": {
+                "data": [
+                  0
+                ]
+              },
+              "v1": "GameDesign/Story/SubQuest/Q_001/Objective/ObjectivePrefab_Q_001_02.pfb\u0000"
+            },
+            "v2": {
+              "_JudgeType": 0,
+              "_ConditionDataList": [
+                {
+                  "_Condition": {
+                    "_SuccessObjectiveIDList": [
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "v3": {
+              "_JudgeType": 0,
+              "_ConditionDataList": []
+            },
+            "_IsDemoStart": false,
+            "_ScenarioID": {
+              "_UniqueID": 561273152
+            },
+            "_OnStoryFlagID": -1,
+            "_SubQuestObjectiveInfo": {
+              "_SubQuestProgress": "IS_ACTIVE_OBJ02"
+            }
+          },
+          {
+            "v0": 3,
+            "v1": {
+              "v0": {
+                "data": [
+                  0
+                ]
+              },
+              "v1": "GameDesign/Story/SubQuest/Q_001/Objective/ObjectivePrefab_Q_001_03.pfb\u0000"
+            },
+            "v2": {
+              "_JudgeType": 0,
+              "_ConditionDataList": [
+                {
+                  "_Condition": {
+                    "_SuccessObjectiveIDList": [
+                      2
+                    ]
+                  }
+                }
+              ]
+            },
+            "v3": {
+              "_JudgeType": 0,
+              "_ConditionDataList": []
+            },
+            "_IsDemoStart": false,
+            "_ScenarioID": {
+              "_UniqueID": 2000091776
+            },
+            "_OnStoryFlagID": -1,
+            "_SubQuestObjectiveInfo": {
+              "_SubQuestProgress": "CAN_SUCCESS"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

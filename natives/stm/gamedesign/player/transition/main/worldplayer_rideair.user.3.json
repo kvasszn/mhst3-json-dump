@@ -1,0 +1,313 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1477419199,
+      "name": "GameDesign/Player/Transition/Main/Pack/TransPack_RideDismount.user"
+    },
+    {
+      "hash": 1477419199,
+      "name": "GameDesign/Player/Transition/Main/Pack/TransPack_RideAirBasic.user"
+    },
+    {
+      "hash": 1477419199,
+      "name": "GameDesign/Player/Transition/Main/Pack/TransPack_PopRideAir.user"
+    },
+    {
+      "hash": 3874994759,
+      "name": "GameDesign/Player/Transition/Main/Command/Cmd_RideAirFall_AirFall.user"
+    },
+    {
+      "hash": 3874994759,
+      "name": "GameDesign/Player/Transition/Main/Command/Cmd_RideAirBlessCharge_Charge.user"
+    },
+    {
+      "hash": 3874994759,
+      "name": "GameDesign/Player/Transition/Main/Command/Cmd_RideFly_Fly.user"
+    },
+    {
+      "hash": 3874994759,
+      "name": "GameDesign/Player/Transition/Main/Command/Cmd_RideAirBless_Release.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.ActionTransitionTable"
+    ],
+    "rsz": [
+      {
+        "_ActionTable": [
+          {
+            "_ActionGuid": "faae3588-bbd9-49c1-97ba-d6bb19aa457e",
+            "_TransitionPatternList": [
+              {
+                "_TransitionList": [
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Pack/TransPack_RideDismount.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Pack/TransPack_RideAirBasic.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_ActionGuid": "a9b685a6-df97-4a7d-8cdf-b1c28903bf48",
+            "_TransitionPatternList": [
+              {
+                "_TransitionList": [
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Pack/TransPack_PopRideAir.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Pack/TransPack_RideDismount.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Command/Cmd_RideAirFall_AirFall.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Command/Cmd_RideAirBlessCharge_Charge.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Pack/TransPack_RideAirBasic.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_ActionGuid": "91fcbefb-2728-4d28-98df-971e7a009445",
+            "_TransitionPatternList": [
+              {
+                "_TransitionList": [
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Pack/TransPack_PopRideAir.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Pack/TransPack_RideDismount.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Command/Cmd_RideAirFall_AirFall.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Command/Cmd_RideAirBlessCharge_Charge.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Pack/TransPack_RideAirBasic.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_ActionGuid": "228f4563-4bd2-4e97-a59a-e8bf40964901",
+            "_TransitionPatternList": [
+              {
+                "_TransitionList": [
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Pack/TransPack_PopRideAir.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Pack/TransPack_RideDismount.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Command/Cmd_RideAirFall_AirFall.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Command/Cmd_RideAirBlessCharge_Charge.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Pack/TransPack_RideAirBasic.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_ActionGuid": "5542d624-73c2-4aa8-a056-d5945f63ed8e",
+            "_TransitionPatternList": [
+              {
+                "_TransitionList": [
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Pack/TransPack_PopRideAir.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Pack/TransPack_RideDismount.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Command/Cmd_RideAirFall_AirFall.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Command/Cmd_RideAirBlessCharge_Charge.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Pack/TransPack_RideAirBasic.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_ActionGuid": "053a42b6-614f-48d6-9bda-89ba1818705c",
+            "_TransitionPatternList": [
+              {
+                "_TransitionList": [
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Pack/TransPack_PopRideAir.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Pack/TransPack_RideDismount.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Command/Cmd_RideFly_Fly.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  },
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Pack/TransPack_RideAirBasic.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_ActionGuid": "417da5d0-c56e-41ba-9cd5-1ccf8025d164",
+            "_TransitionPatternList": [
+              {
+                "_TransitionList": [
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Pack/TransPack_RideAirBasic.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "_ActionGuid": "f5ba5a34-770b-45a5-aa8e-96c2bf9a4fdc",
+            "_TransitionPatternList": [
+              {
+                "_TransitionList": [
+                  {
+                    "_TransitionUserData": {
+                      "extern_path": "GameDesign/Player/Transition/Main/Command/Cmd_RideAirBless_Release.user"
+                    },
+                    "_IsDisable": false,
+                    "_CancelTiming": "UNDEFINE"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

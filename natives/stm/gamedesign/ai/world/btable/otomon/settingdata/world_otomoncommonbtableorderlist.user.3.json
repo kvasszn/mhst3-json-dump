@@ -1,0 +1,128 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "ace.btable.user_data.BTableOrderList"
+    ],
+    "rsz": [
+      {
+        "_OperatorFactories": [],
+        "_CommandFactories": [
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cOtomon_SetMoveSpeed\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cOtomon_SetMoveSpeedArg\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cOtomon_CheckMoveSpeed\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cOtomon_SetMoveSpeedArg\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cJudgeToRequestAction\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cSelectActionArg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil_World.cSelectActionArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cJudgeToRequestSubAction\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cSelectActionArg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil_World.cSelectActionArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cOtomon_CheckState\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cCheckStateArg`1<app.World_OtomonAIDef.AI_STATE_ID>\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cOtomon_CheckInterruptState\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cCheckStateArg`1<app.World_OtomonAIDef.AI_INTERRUPT_ID>\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cOtomon_JudgeAction\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cSelectActionArg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil_World.cSelectActionArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cOtomon_JudgeSubAction\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cSelectActionArg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil_World.cSelectActionArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cOtomon_JudgeCondition\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cSelectEnumArg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil_World.cSelectEnumArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cOtomon_JudgeConditionNot\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cSelectEnumArg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil_World.cSelectEnumArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cOtomon_RequestAction\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cSelectActionArg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil_World.cSelectActionArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cOtomon_RequestSubAction\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cSelectActionArg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil_World.cSelectActionArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cOtomon_CheckAnyNavigationFaild\u0000",
+            "_ArgumentType": "ace.btable.cCommandArgumentNone\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cOtomon_SetTurnLv\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cCheckEnumArg`1<app.WorldCharacterDefine.TURN_LV>\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cOtomon_RiderTypePL\u0000",
+            "_ArgumentType": "ace.btable.cCommandArgumentNone\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cOtomon_PLRide\u0000",
+            "_ArgumentType": "ace.btable.cCommandArgumentNone\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cOtomon_CheckNaviKind\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cCheckEnumArg`1<app.World_OtomonAIDef.AI_NAVI_TARGET>\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cRegisterStopDist\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cCheckDistanceForNavigationDistParamBase\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil_World.cSelectInstanceGuidArrayParamArgSetting`2<app.user_data.World_NavigationDistParam,app.user_data.cPriorityParamDist>\u0000"
+          }
+        ],
+        "_OperatorHashList": [],
+        "_CommandHashList": [
+          17721564466286804347,
+          8638936256684432350,
+          7747083367816782865,
+          15018558666700840858,
+          12605912503190290073,
+          7162414834810528911,
+          18213275204592356024,
+          13923120020379248300,
+          8023310375317422020,
+          2809461850445417698,
+          3907751729497371351,
+          6570062415121337854,
+          12775136755068333942,
+          13467438984616909761,
+          16780455014895010553,
+          11348594338443522268,
+          14269317090628358626,
+          15813898584021111288
+        ]
+      }
+    ]
+  }
+}

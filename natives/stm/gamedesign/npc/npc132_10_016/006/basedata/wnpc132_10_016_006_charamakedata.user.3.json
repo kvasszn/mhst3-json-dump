@@ -1,0 +1,46 @@
+{
+  "resource_names": [
+    "Art/Model/character/ch00/808/0100/ch00_808_0100.mdf2",
+    "Art/Model/character/ch04/808_0500/ch04_808_0500.mdf2",
+    "Art/Model/character/ch01/808/3010/ch01_808_3010.mdf2"
+  ],
+  "children": [
+    {
+      "hash": 2670356210,
+      "name": "GameDesign/NPC/NPC132_10_016/006/BaseData/WNpc132_10_016_006_FacialPartsData.user"
+    },
+    {
+      "hash": 1264578250,
+      "name": "GameDesign/NPC/NPC132_10_016/006/BaseData/WNpc132_10_016_006_BodyPartsData.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.NpcCharamakeData"
+    ],
+    "rsz": [
+      {
+        "_FacialPartsData": {
+          "extern_path": "GameDesign/NPC/NPC132_10_016/006/BaseData/WNpc132_10_016_006_FacialPartsData.user"
+        },
+        "_BodyPartsData": {
+          "extern_path": "GameDesign/NPC/NPC132_10_016/006/BaseData/WNpc132_10_016_006_BodyPartsData.user"
+        },
+        "_HairColor": 0,
+        "_SkinColor": 2,
+        "_EyeColor": 8,
+        "_PaintColor": 3,
+        "_AccColor": 0,
+        "_CatBodyType": -1,
+        "_CatBodyColor": -1,
+        "_FacialMaterialAsset": "Art/Model/character/ch00/808/0100/ch00_808_0100.mdf2\u0000",
+        "_BodyMaterialAsset": "Art/Model/character/ch04/808_0500/ch04_808_0500.mdf2\u0000",
+        "_HairBaseMaterialAsset": "Art/Model/character/ch01/808/3010/ch01_808_3010.mdf2\u0000",
+        "_HairFrontMaterialAsset": "",
+        "_HairBackMaterialAsset": "",
+        "_AccId": "INVALID"
+      }
+    ]
+  }
+}

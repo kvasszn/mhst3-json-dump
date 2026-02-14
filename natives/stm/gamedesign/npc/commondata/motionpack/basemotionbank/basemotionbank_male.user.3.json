@@ -1,0 +1,73 @@
+{
+  "resource_names": [
+    "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/00_Mob/00_Male/Male_Stand_Bank.motbank",
+    "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/00_Mob/00_Male/Male_Sit_Bank.motbank",
+    "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/00_Mob/00_Male/Male_Ground_Bank.motbank"
+  ],
+  "children": [
+    {
+      "hash": 4121874154,
+      "name": "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/00_Mob/00_Male/Male_Stand_Bank_meb.user"
+    },
+    {
+      "hash": 3607999196,
+      "name": "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/00_Mob/00_Male/Male_Stand_Bank_mcb.user"
+    },
+    {
+      "hash": 4121874154,
+      "name": "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/00_Mob/00_Male/Male_Sit_Bank_meb.user"
+    },
+    {
+      "hash": 3607999196,
+      "name": "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/00_Mob/00_Male/Male_Sit_Bank_mcb.user"
+    },
+    {
+      "hash": 4121874154,
+      "name": "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/00_Mob/00_Male/Male_Ground_Bank_meb.user"
+    },
+    {
+      "hash": 3607999196,
+      "name": "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/00_Mob/00_Male/Male_Ground_Bank_mcb.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.NpcBaseMotionBankPack"
+    ],
+    "rsz": [
+      {
+        "_StandMotBank": {
+          "_MotionBank": "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/00_Mob/00_Male/Male_Stand_Bank.motbank\u0000",
+          "_MotionExtendBank": {
+            "extern_path": "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/00_Mob/00_Male/Male_Stand_Bank_meb.user"
+          },
+          "_MotionConnectBank": {
+            "extern_path": "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/00_Mob/00_Male/Male_Stand_Bank_mcb.user"
+          },
+          "_Order": 0
+        },
+        "_SitMotBank": {
+          "_MotionBank": "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/00_Mob/00_Male/Male_Sit_Bank.motbank\u0000",
+          "_MotionExtendBank": {
+            "extern_path": "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/00_Mob/00_Male/Male_Sit_Bank_meb.user"
+          },
+          "_MotionConnectBank": {
+            "extern_path": "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/00_Mob/00_Male/Male_Sit_Bank_mcb.user"
+          },
+          "_Order": 0
+        },
+        "_GroundMotBank": {
+          "_MotionBank": "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/00_Mob/00_Male/Male_Ground_Bank.motbank\u0000",
+          "_MotionExtendBank": {
+            "extern_path": "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/00_Mob/00_Male/Male_Ground_Bank_meb.user"
+          },
+          "_MotionConnectBank": {
+            "extern_path": "Art/Motion/03_Npc/01_VariationPack/00_Human_Bone/00_Mob/00_Male/Male_Ground_Bank_mcb.user"
+          },
+          "_Order": 0
+        }
+      }
+    ]
+  }
+}

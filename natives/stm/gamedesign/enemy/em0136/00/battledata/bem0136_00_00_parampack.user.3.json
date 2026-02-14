@@ -1,0 +1,74 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3189280155,
+      "name": "GameDesign/Enemy/Em0136/00/BattleData/BEm0136_00_00_ActionData.user"
+    },
+    {
+      "hash": 1816032362,
+      "name": "GameDesign/Enemy/Em0136/00/BattleData/BEm0136_00_00_BBoxData.user"
+    },
+    {
+      "hash": 3266785460,
+      "name": "GameDesign/Enemy/Em0136/00/BattleData/BEm0136_00_00_WipeCameraParam.user"
+    },
+    {
+      "hash": 2025602571,
+      "name": "GameDesign/Enemy/Em0136/00/BattleData/BEm0136_00_00_CharaCutData.user"
+    },
+    {
+      "hash": 3453707106,
+      "name": "GameDesign/Enemy/Em0136/00/BattleData/BEm0136_00_00_HaveSkillData.user"
+    },
+    {
+      "hash": 1346091039,
+      "name": "GameDesign/Enemy/Em0136/XX/CommonData/Em0136_BasicParam.user"
+    },
+    {
+      "hash": 3990820777,
+      "name": "GameDesign/Enemy/Em0136/00/BattleData/BEm0136_00_00_BasicParam.user"
+    },
+    {
+      "hash": 3292512421,
+      "name": "GameDesign/AI/Battle/Common/BTable/Battle_CommonBTableVariableList.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.BattleEnemyParamPack"
+    ],
+    "rsz": [
+      {
+        "_BattleAction": {
+          "extern_path": "GameDesign/Enemy/Em0136/00/BattleData/BEm0136_00_00_ActionData.user"
+        },
+        "_BoundingBox": {
+          "extern_path": "GameDesign/Enemy/Em0136/00/BattleData/BEm0136_00_00_BBoxData.user"
+        },
+        "_WipeCameraParam": {
+          "extern_path": "GameDesign/Enemy/Em0136/00/BattleData/BEm0136_00_00_WipeCameraParam.user"
+        },
+        "_CharaCutData": {
+          "extern_path": "GameDesign/Enemy/Em0136/00/BattleData/BEm0136_00_00_CharaCutData.user"
+        },
+        "_FbikRigInfo": {},
+        "_InertiaFbik": {},
+        "_HaveSkill": {
+          "extern_path": "GameDesign/Enemy/Em0136/00/BattleData/BEm0136_00_00_HaveSkillData.user"
+        },
+        "_LoreCutData": {},
+        "_EnemyBasicParam": {
+          "extern_path": "GameDesign/Enemy/Em0136/XX/CommonData/Em0136_BasicParam.user"
+        },
+        "_BattleEnemyBasicParam": {
+          "extern_path": "GameDesign/Enemy/Em0136/00/BattleData/BEm0136_00_00_BasicParam.user"
+        },
+        "_BTableVariable": {
+          "extern_path": "GameDesign/AI/Battle/Common/BTable/Battle_CommonBTableVariableList.user"
+        }
+      }
+    ]
+  }
+}

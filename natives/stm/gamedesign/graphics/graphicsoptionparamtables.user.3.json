@@ -1,0 +1,286 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.GraphicsOptionParamTables"
+    ],
+    "rsz": [
+      {
+        "_AntiAliasingTable": {
+          "_Params": [
+            {
+              "_AntiAliasingType": "FXAA_TAA"
+            },
+            {
+              "_AntiAliasingType": "TAA"
+            },
+            {
+              "_AntiAliasingType": "NONE"
+            }
+          ]
+        },
+        "_RenderingScaleTable": {
+          "_Params": [
+            {
+              "_ImageQualityRate": 1.0
+            },
+            {
+              "_ImageQualityRate": 0.800000011920929
+            },
+            {
+              "_ImageQualityRate": 0.699999988079071
+            },
+            {
+              "_ImageQualityRate": 0.5
+            }
+          ]
+        },
+        "_TextureQualityTable": {
+          "_Params": [
+            {
+              "_Quality": "HIGHEST"
+            },
+            {
+              "_Quality": "HIGH"
+            },
+            {
+              "_Quality": "STANDARD"
+            },
+            {
+              "_Quality": "LOW"
+            },
+            {
+              "_Quality": "LOWEST"
+            }
+          ]
+        },
+        "_MeshQualityTable": {
+          "_Params": [
+            {
+              "_StreamingMeshMinimumLOD": 0,
+              "_LODBias": 0
+            },
+            {
+              "_StreamingMeshMinimumLOD": 1,
+              "_LODBias": 1
+            }
+          ]
+        },
+        "_TessellationQualityTable": {
+          "_Params": [
+            {
+              "_UseTessellation": true
+            },
+            {
+              "_UseTessellation": true
+            },
+            {
+              "_UseTessellation": true
+            },
+            {
+              "_UseTessellation": false
+            }
+          ]
+        },
+        "_CloudQualityTable": {
+          "_Params": [
+            {
+              "_Resolution": "OneThird",
+              "_IBLResolution": "OneThird",
+              "_IBLPartialDrawFrame": 4,
+              "_IBLMode": true,
+              "_IBLButAlsoScene": true
+            },
+            {
+              "_Resolution": "OneFifth",
+              "_IBLResolution": "OneThird",
+              "_IBLPartialDrawFrame": 8,
+              "_IBLMode": true,
+              "_IBLButAlsoScene": true
+            },
+            {
+              "_Resolution": "OneFifth",
+              "_IBLResolution": "OneThird",
+              "_IBLPartialDrawFrame": 8,
+              "_IBLMode": false,
+              "_IBLButAlsoScene": false
+            }
+          ]
+        },
+        "_SpeedTreeQualityTable": {
+          "_Params": [
+            {
+              "_LodBiasSpeedTree": -1,
+              "_EnableLodFovAdjustment": false,
+              "_LodBaseFov": 75.0
+            },
+            {
+              "_LodBiasSpeedTree": 0,
+              "_EnableLodFovAdjustment": true,
+              "_LodBaseFov": 75.0
+            },
+            {
+              "_LodBiasSpeedTree": 1,
+              "_EnableLodFovAdjustment": true,
+              "_LodBaseFov": 60.0
+            }
+          ]
+        },
+        "_SpeedTreeWindQualityTable": {
+          "_Params": [
+            {
+              "_Leaf": 100.0,
+              "_Branch": 300.0,
+              "_Global": 1000.0
+            },
+            {
+              "_Leaf": 0.0,
+              "_Branch": 0.0,
+              "_Global": 0.0
+            }
+          ]
+        },
+        "_GroundQualityTable": {
+          "_Params": [
+            {
+              "_UploadePhysicalPageCapacityPerFrame": 16,
+              "_SwitchDistance": 64.0,
+              "_Lod1SwitchDistance": 128.0,
+              "_SwitchDistanceScaleAfterLod2": 2.0,
+              "_ApplyToGlobalSDF": false,
+              "_ShaderSwitchDistance": 700.0,
+              "_ShaderTransitionDistance": 30.0,
+              "_EnableSwitchLodPerPatch": false
+            },
+            {
+              "_UploadePhysicalPageCapacityPerFrame": 16,
+              "_SwitchDistance": 64.0,
+              "_Lod1SwitchDistance": 128.0,
+              "_SwitchDistanceScaleAfterLod2": 2.0,
+              "_ApplyToGlobalSDF": false,
+              "_ShaderSwitchDistance": 350.0,
+              "_ShaderTransitionDistance": 30.0,
+              "_EnableSwitchLodPerPatch": false
+            },
+            {
+              "_UploadePhysicalPageCapacityPerFrame": 16,
+              "_SwitchDistance": 64.0,
+              "_Lod1SwitchDistance": 128.0,
+              "_SwitchDistanceScaleAfterLod2": 2.0,
+              "_ApplyToGlobalSDF": false,
+              "_ShaderSwitchDistance": 250.0,
+              "_ShaderTransitionDistance": 30.0,
+              "_EnableSwitchLodPerPatch": true
+            }
+          ]
+        },
+        "_CullingDistanceTable": {
+          "_Params": [
+            {
+              "_DensityCullingFar": 1000.0,
+              "_DensityCullingNear": 10.0
+            },
+            {
+              "_DensityCullingFar": 300.0,
+              "_DensityCullingNear": 10.0
+            },
+            {
+              "_DensityCullingFar": 160.0,
+              "_DensityCullingNear": 10.0
+            }
+          ]
+        },
+        "_ShadowQualityTable": {
+          "_Params": [
+            {
+              "_ShadowQuality": "HIGHEST",
+              "_ShadowCastLODBias": 0,
+              "_ShadowCastSpeedTreeLODBias": 0,
+              "_WorldPartition": [
+                2.0,
+                7.0,
+                20.0,
+                150.0
+              ]
+            },
+            {
+              "_ShadowQuality": "HIGH",
+              "_ShadowCastLODBias": 0,
+              "_ShadowCastSpeedTreeLODBias": 0,
+              "_WorldPartition": [
+                2.0,
+                7.0,
+                20.0,
+                150.0
+              ]
+            },
+            {
+              "_ShadowQuality": "STANDARD",
+              "_ShadowCastLODBias": 0,
+              "_ShadowCastSpeedTreeLODBias": 0,
+              "_WorldPartition": [
+                2.0,
+                7.0,
+                20.0,
+                150.0
+              ]
+            },
+            {
+              "_ShadowQuality": "LOW",
+              "_ShadowCastLODBias": 0,
+              "_ShadowCastSpeedTreeLODBias": 5,
+              "_WorldPartition": [
+                2.0,
+                10.0,
+                20.0,
+                150.0
+              ]
+            }
+          ]
+        },
+        "_FarShadowQualityTable": {
+          "_Params": [
+            {
+              "_UseSDFShadow": true,
+              "_SDFShadowStartIndex": 3,
+              "_SDFCullingCoef": 0.10000000149011612
+            },
+            {
+              "_UseSDFShadow": true,
+              "_SDFShadowStartIndex": 2,
+              "_SDFCullingCoef": 0.10000000149011612
+            }
+          ]
+        },
+        "_VolumetricFogParamTable": {
+          "_Params": [
+            {
+              "_TextureSize": "W160xH90xD128"
+            },
+            {
+              "_TextureSize": "W160xH90xD64"
+            },
+            {
+              "_TextureSize": "W96xH54xD32"
+            }
+          ]
+        },
+        "_VariableRateShadingParamTable": {
+          "_Params": [
+            {
+              "_VRSType": "Off"
+            },
+            {
+              "_VRSType": "Balanced"
+            },
+            {
+              "_VRSType": "Performance"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

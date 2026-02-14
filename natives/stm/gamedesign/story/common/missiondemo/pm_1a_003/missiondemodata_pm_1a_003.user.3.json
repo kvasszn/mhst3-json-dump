@@ -1,0 +1,152 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1321977096,
+      "name": "GameDesign/Story/Common/MissionDemo/PM_1A_003/MissionCameraWorkData_PM_1A_003.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.MissionDemoData"
+    ],
+    "rsz": [
+      {
+        "_MissionDemoID": "PM_1A_003",
+        "_IsCreateAnimal": false,
+        "_PlayerSetting": {
+          "_Position": [
+            545.7559814453125,
+            211.48193359375,
+            -355.11126708984375,
+            0.0
+          ],
+          "_Rotation": [
+            0.0,
+            0.9996572136878967,
+            0.0,
+            -0.026181014254689217
+          ],
+          "_IsKeepPosRot": false,
+          "_DisableLookAt": false
+        },
+        "_NpcSettings": [
+          {
+            "_Position": [
+              547.1282958984375,
+              211.47999572753906,
+              -354.8948974609375,
+              0.0
+            ],
+            "_Rotation": [
+              7.444775746989762e-6,
+              0.9951075911521912,
+              0.00015448192425537854,
+              -0.09879688918590546
+            ],
+            "_NpcID": "NPC102_10_007_000",
+            "_IgnoreHideItem": false,
+            "_DisableLookAt": false
+          },
+          {
+            "_Position": [
+              546.4945068359375,
+              211.60958862304688,
+              -355.3773193359375,
+              0.0
+            ],
+            "_Rotation": [
+              0.0,
+              0.999699056148529,
+              0.0,
+              0.02453029155731201
+            ],
+            "_NpcID": "NPC301_10_010_000",
+            "_IgnoreHideItem": false,
+            "_DisableLookAt": false
+          }
+        ],
+        "_EnemySettings": [
+          {
+            "_Position": [
+              547.0714111328125,
+              222.22000122070312,
+              -386.99749755859375,
+              0.0
+            ],
+            "_Rotation": [
+              0.0,
+              0.20065051317214966,
+              0.0,
+              0.9796628952026367
+            ],
+            "_EnemyID": "EM1009_00_00",
+            "_MotionType": "IDLE_BATTLE"
+          }
+        ],
+        "_CameraWorkData": {
+          "extern_path": "GameDesign/Story/Common/MissionDemo/PM_1A_003/MissionCameraWorkData_PM_1A_003.user"
+        },
+        "_FirstCameraGroupGuid": "b0582cfe-1f85-4620-9ac5-ac4cbc9f9d36",
+        "_ActionSettings": [
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_MessageTextId": "cb2f855c-8464-442b-86fd-27f39eb92cc9"
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_CameraGroupGuid": "c36d59eb-8b2d-09d1-0da4-9160e56778d9"
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_WaitSecound": 0.4000000059604645
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_MessageTextId": "d49e83e1-f2e1-41af-85c8-5ac14f1760e9"
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_WaitSecound": 0.20000000298023224
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_TipsID": "TIPS_020"
+                }
+              }
+            ]
+          }
+        ],
+        "_HighQualityGraphicsOBBs": []
+      }
+    ]
+  }
+}

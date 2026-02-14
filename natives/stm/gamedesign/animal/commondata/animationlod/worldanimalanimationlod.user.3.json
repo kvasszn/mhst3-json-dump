@@ -1,0 +1,37 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2426322425,
+      "name": "GameDesign/Animal/CommonData/AnimationLOD/WorldAnimalAnimationLodParam.user"
+    },
+    {
+      "hash": 3361098810,
+      "name": "GameDesign/Animal/CommonData/AnimationLOD/WorldAnimalMotionLodConfigParam.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.WorldCharacterAnimationLodParameter"
+    ],
+    "rsz": [
+      {
+        "_AnimationLodParam": {
+          "extern_path": "GameDesign/Animal/CommonData/AnimationLOD/WorldAnimalAnimationLodParam.user"
+        },
+        "_IkLegCtrlLodParam": {},
+        "_IkMultiBoneCtrlLodParam": {},
+        "_FullBodyIkRigCtrlLodParam": {},
+        "_IkLegLodParam": {},
+        "_IkMultiBoneLodParam": {},
+        "_MotionLodParam": {
+          "extern_path": "GameDesign/Animal/CommonData/AnimationLOD/WorldAnimalMotionLodConfigParam.user"
+        },
+        "_FacialMotionLodParam": {},
+        "_ItemMotionLodParam": {},
+        "_AddMotionFilgerLodParam": {}
+      }
+    ]
+  }
+}

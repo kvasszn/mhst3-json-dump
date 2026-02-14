@@ -1,0 +1,164 @@
+{
+  "resource_names": [
+    "Art/Motion/02_Enemy_Otomon/em002/em002_f_bank.motbank"
+  ],
+  "children": [
+    {
+      "hash": 4121874154,
+      "name": "Art/Motion/02_Enemy_Otomon/em002/em002_f_bank_meb.user"
+    },
+    {
+      "hash": 3607999196,
+      "name": "Art/Motion/02_Enemy_Otomon/em002/em002_f_bank_mcb.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Enemy/Em2018/XX/ActionData/WEm2018_ActionParam_General.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Enemy/Em2018/XX/ActionData/WEm2018_ActionID_General.user"
+    },
+    {
+      "hash": 4035315441,
+      "name": "GameDesign/Enemy/CommonData/AnimationLODData/WorldEnemyAnimationLod.user"
+    },
+    {
+      "hash": 1346091039,
+      "name": "GameDesign/Enemy/Em2018/XX/CommonData/Em2018_BasicParam.user"
+    },
+    {
+      "hash": 1831232024,
+      "name": "GameDesign/Enemy/Em2018/XX/WorldData/WEm2018_BasicParam.user"
+    },
+    {
+      "hash": 1194785384,
+      "name": "GameDesign/Enemy/Em2018/XX/WorldData/WEm2018_PredatorBasicParam.user"
+    },
+    {
+      "hash": 4621999,
+      "name": "GameDesign/AI/World/BTable/EmPredator/TableAsset/World_PredatorCommonBTable.user"
+    },
+    {
+      "hash": 4621999,
+      "name": "GameDesign/AI/World/BTable/Enemy/TableAsset/World_EnemyCommonBTable_Nest.user"
+    },
+    {
+      "hash": 1744390220,
+      "name": "GameDesign/Enemy/Em2018/XX/WorldData/WEm2018_EnemySightParam.user"
+    },
+    {
+      "hash": 2162255772,
+      "name": "GameDesign/Enemy/Em2018/XX/WorldData/World_Em2018BehaviorParam.user"
+    },
+    {
+      "hash": 4145928079,
+      "name": "GameDesign/Monster/mo002/IK/mo002_IkCtrlSetupParam.user"
+    },
+    {
+      "hash": 2697177817,
+      "name": "GameDesign/Enemy/CommonData/IK/EnemyCommonJointCtrlSetupParam.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.WorldEnemyParamPack"
+    ],
+    "rsz": [
+      {
+        "_MotionBankAssetsList": [
+          {
+            "_MotionBank": "Art/Motion/02_Enemy_Otomon/em002/em002_f_bank.motbank\u0000",
+            "_MotionExtendBank": {
+              "extern_path": "Art/Motion/02_Enemy_Otomon/em002/em002_f_bank_meb.user"
+            },
+            "_MotionConnectBank": {
+              "extern_path": "Art/Motion/02_Enemy_Otomon/em002/em002_f_bank_mcb.user"
+            },
+            "_Order": 0
+          }
+        ],
+        "_JointGroup": {},
+        "_ActionDataSetHolder": {
+          "_DataSet_Base": [
+            {
+              "_Param": {
+                "extern_path": "GameDesign/Enemy/Em2018/XX/ActionData/WEm2018_ActionParam_General.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "extern_path": "GameDesign/Enemy/Em2018/XX/ActionData/WEm2018_ActionID_General.user"
+                },
+                "_ExportGuid": "0fab4138-ae7d-4381-b92c-3cd4048cbb54"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            }
+          ],
+          "_DataSet_Sub": []
+        },
+        "_DetectTerrainParam": {},
+        "_InertiaFbik": {},
+        "_FbikRigInfo": {},
+        "_SpeedTreeCollision": {},
+        "_WorldCharacterAnimationLodParam": {
+          "extern_path": "GameDesign/Enemy/CommonData/AnimationLODData/WorldEnemyAnimationLod.user"
+        },
+        "_EnemyBasicParam": {
+          "extern_path": "GameDesign/Enemy/Em2018/XX/CommonData/Em2018_BasicParam.user"
+        },
+        "_WorldBasicParam": {
+          "extern_path": "GameDesign/Enemy/Em2018/XX/WorldData/WEm2018_BasicParam.user"
+        },
+        "_WorldPredatorBasicParam": {
+          "extern_path": "GameDesign/Enemy/Em2018/XX/WorldData/WEm2018_PredatorBasicParam.user"
+        },
+        "_BTable": {
+          "extern_path": "GameDesign/AI/World/BTable/EmPredator/TableAsset/World_PredatorCommonBTable.user"
+        },
+        "_BTable_Nest": {
+          "extern_path": "GameDesign/AI/World/BTable/Enemy/TableAsset/World_EnemyCommonBTable_Nest.user"
+        },
+        "_SightParam": {
+          "extern_path": "GameDesign/Enemy/Em2018/XX/WorldData/WEm2018_EnemySightParam.user"
+        },
+        "_BehaviorParam": {
+          "extern_path": "GameDesign/Enemy/Em2018/XX/WorldData/World_Em2018BehaviorParam.user"
+        },
+        "_IkCtrlSetupParam": {
+          "extern_path": "GameDesign/Monster/mo002/IK/mo002_IkCtrlSetupParam.user"
+        },
+        "_JointCtrlSetupParam": {
+          "extern_path": "GameDesign/Enemy/CommonData/IK/EnemyCommonJointCtrlSetupParam.user"
+        }
+      }
+    ]
+  }
+}

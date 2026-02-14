@@ -1,0 +1,67 @@
+{
+  "resource_names": [
+    "GameDesign/Light/Props/_Prefab/Lantern.pfb",
+    "GameDesign/Light/Props/_Prefab/Lantern_AddtionalLight.pfb"
+  ],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.PropsSettingData"
+    ],
+    "rsz": [
+      {
+        "_PropDataList": [
+          {
+            "_PropId": "LANTERN",
+            "_Prefab": {
+              "v0": {
+                "data": [
+                  1
+                ]
+              },
+              "v1": "GameDesign/Light/Props/_Prefab/Lantern.pfb\u0000"
+            },
+            "_AttachJoint": "temochi_chain_00\u0000",
+            "_OffsetPos": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_OffsetRot": [
+              -0.1538323312997818,
+              0.8294225931167603,
+              0.2775210738182068,
+              0.4597562253475189
+            ]
+          },
+          {
+            "_PropId": "LANTERN_ADDTIONAL_LIGHT",
+            "_Prefab": {
+              "v0": {
+                "data": [
+                  1
+                ]
+              },
+              "v1": "GameDesign/Light/Props/_Prefab/Lantern_AddtionalLight.pfb\u0000"
+            },
+            "_AttachJoint": "\u0000",
+            "_OffsetPos": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_OffsetRot": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

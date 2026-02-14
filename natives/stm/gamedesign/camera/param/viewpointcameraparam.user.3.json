@@ -1,0 +1,64 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.ViewPointCameraParam"
+    ],
+    "rsz": [
+      {
+        "_CameraOperateParam": {
+          "_PadAxisThreshold": 0.07500000298023224,
+          "_PadThreshold": 0.20000000298023224,
+          "_ResponseExp": 2.0,
+          "_ResponseLower": 0.10000000149011612,
+          "_ResponseUpper": 1.0,
+          "_PadSmoothRate": 0.0,
+          "_PadBasicSpeedYaw": [
+            35.0
+          ],
+          "_PadBasicSpeedPitch": [
+            25.0
+          ],
+          "_MouseBasicSpeed": {
+            "_Point": [
+              {
+                "_Key": 0.009999999776482582,
+                "_Value": 0.00031383000896312296
+              },
+              {
+                "_Key": 15.0,
+                "_Value": 0.04707450047135353
+              },
+              {
+                "_Key": 100.0,
+                "_Value": 0.3138299882411957
+              }
+            ]
+          }
+        },
+        "_PitchDegreeRange": {
+          "start": -66.09400177001953,
+          "end": 122.34400177001953
+        },
+        "_PitchDegreeRange_Tutorial": {
+          "start": -10.674500465393066,
+          "end": 0.0
+        },
+        "_PitchLimitDampingPower": 0.949999988079071,
+        "_PitchLimitDampingTimeScale": 1.0,
+        "_FOV": 25.0,
+        "_AttachOffs": [
+          0.0,
+          20.0,
+          10.0,
+          0.0
+        ],
+        "_AutoRotateTime": 0.30000001192092896,
+        "_AutoRotateEaseCurve": "OutCubic",
+        "_AutoRotateThresholdDeg": 0.00009999999747378752
+      }
+    ]
+  }
+}

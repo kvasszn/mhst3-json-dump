@@ -1,0 +1,29 @@
+{
+  "resource_names": [
+    "System/Collision/Filter/EffectTerrain_SoundCharacter/EffectTerrain_SoundCharacter_Default.cfil"
+  ],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.snd_user_data.SoundRayCastSettingsListData"
+    ],
+    "rsz": [
+      {
+        "_RayCastSettingsList": [
+          {
+            "_RayCastId": 2278457714,
+            "_Filter": "System/Collision/Filter/EffectTerrain_SoundCharacter/EffectTerrain_SoundCharacter_Default.cfil\u0000",
+            "_CastShape": "Ray",
+            "_Length": 3.200000047683716,
+            "_CastDirection": "Down",
+            "_OffsetValue": 2.0,
+            "_CastOptions": {
+              "_CastRayOption": "AllHits|FrontFacingTriangleHits|NearSort"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

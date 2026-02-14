@@ -1,0 +1,42 @@
+{
+  "resource_names": [
+    "Ace/Data/SpeedTree/DualHeightFieldTrail/DualHeightFieldTrailRTTWriter.mdf2",
+    "System/SpeedTree/DualHeightFieldTrail_0.rtex",
+    "System/SpeedTree/DualHeightFieldTrail_1.rtex",
+    "System/SpeedTree/DualHeightFieldTrail_RenderContext.gpbf"
+  ],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "ace.dual_height_field_trail.DualHeightFieldTrailSettingBase"
+    ],
+    "rsz": [
+      {
+        "_SideLength": 30.0,
+        "_DampingSec": 4.0,
+        "_RTTWriteMaterial": "Ace/Data/SpeedTree/DualHeightFieldTrail/DualHeightFieldTrailRTTWriter.mdf2\u0000",
+        "_UseCustomMaterial": false,
+        "_MaterialParam": {
+          "_Index": 0,
+          "_Name": "lambert1\u0000"
+        },
+        "_PrevMapParam": {
+          "_Index": 0,
+          "_Name": "PrevCollisionMap\u0000"
+        },
+        "_CollsionParam": {
+          "_Index": 1,
+          "_Name": "PushCollision\u0000"
+        },
+        "_RenderContextParam": {
+          "_Index": 2,
+          "_Name": "RenderContext\u0000"
+        },
+        "_RTT_0": "System/SpeedTree/DualHeightFieldTrail_0.rtex\u0000",
+        "_RTT_1": "System/SpeedTree/DualHeightFieldTrail_1.rtex\u0000",
+        "_RenderContextByteBuffer": "System/SpeedTree/DualHeightFieldTrail_RenderContext.gpbf\u0000"
+      }
+    ]
+  }
+}

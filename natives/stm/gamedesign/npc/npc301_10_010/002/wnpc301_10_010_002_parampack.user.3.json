@@ -1,0 +1,130 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 171102536,
+      "name": "GameDesign/NPC/NPC301_10_010/002/ActionData/WNpc301_10_010_002_General_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/NPC/NPC301_10_010/002/ActionData/WNpc301_10_010_002_General_ActionId.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/NPC/NPC301_10_010/002/ActionData/WNpc301_10_010_002_Follow_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/NPC/NPC301_10_010/002/ActionData/WNpc301_10_010_002_Follow_ActionId.user"
+    },
+    {
+      "hash": 1220375138,
+      "name": "GameDesign/NPC/CommonData/Data/NpcDetectTerrainParam_Follow.user"
+    },
+    {
+      "hash": 3552660267,
+      "name": "GameDesign/NPC/CommonData/Data/AirouSpeedTreePusherCollision.user"
+    },
+    {
+      "hash": 4035315441,
+      "name": "GameDesign/NPC/CommonData/AnimationLODData/WorldNpcAnimationLod.user"
+    },
+    {
+      "hash": 1842921903,
+      "name": "GameDesign/NPC/NPC301_10_010/002/WorldData/WNpc301_10_010_002_BasicParam.user"
+    },
+    {
+      "hash": 3393708546,
+      "name": "GameDesign/NPC/NPC301_10_010/002/BaseData/WNpc301_10_010_002_CharamakeData.user"
+    },
+    {
+      "hash": 1473157876,
+      "name": "GameDesign/NPC/CommonData/MotionPack/BaseMotionBank/BaseMotionBank_U2001.user"
+    },
+    {
+      "hash": 4209594797,
+      "name": "GameDesign/NPC/CommonData/ActionData/NpcActionBasicParam.user"
+    },
+    {
+      "hash": 458457751,
+      "name": "GameDesign/NPC/CommonData/LookAtData/NpcLookAtParamPackage_Cat.user"
+    },
+    {
+      "hash": 3083631360,
+      "name": "GameDesign/NPC/CommonData/Data/NpcCommonIkCtrlSetupParam.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.WorldNpcParamPack"
+    ],
+    "rsz": [
+      {
+        "_MotionBankAssetsList": [],
+        "_JointGroup": {},
+        "_ActionDataSetHolder": {
+          "_DataSet_Base": [
+            {
+              "_Param": {
+                "extern_path": "GameDesign/NPC/NPC301_10_010/002/ActionData/WNpc301_10_010_002_General_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "extern_path": "GameDesign/NPC/NPC301_10_010/002/ActionData/WNpc301_10_010_002_General_ActionId.user"
+                },
+                "_ExportGuid": "ce07069c-95b1-46a7-a4d1-46a261a5c09e"
+              }
+            },
+            {
+              "_Param": {
+                "extern_path": "GameDesign/NPC/NPC301_10_010/002/ActionData/WNpc301_10_010_002_Follow_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "extern_path": "GameDesign/NPC/NPC301_10_010/002/ActionData/WNpc301_10_010_002_Follow_ActionId.user"
+                },
+                "_ExportGuid": "5b76255c-5f4a-4b97-be25-88070b5e3c49"
+              }
+            }
+          ],
+          "_DataSet_Sub": []
+        },
+        "_DetectTerrainParam": {
+          "extern_path": "GameDesign/NPC/CommonData/Data/NpcDetectTerrainParam_Follow.user"
+        },
+        "_InertiaFbik": {},
+        "_FbikRigInfo": {},
+        "_SpeedTreeCollision": {
+          "extern_path": "GameDesign/NPC/CommonData/Data/AirouSpeedTreePusherCollision.user"
+        },
+        "_WorldCharacterAnimationLodParam": {
+          "extern_path": "GameDesign/NPC/CommonData/AnimationLODData/WorldNpcAnimationLod.user"
+        },
+        "_ParamPackBaseType": "U2001",
+        "_WorldBasicParam": {
+          "extern_path": "GameDesign/NPC/NPC301_10_010/002/WorldData/WNpc301_10_010_002_BasicParam.user"
+        },
+        "_Retarget": {},
+        "_SequentialPoseParam": {},
+        "_NpcCharamakeData": {
+          "extern_path": "GameDesign/NPC/NPC301_10_010/002/BaseData/WNpc301_10_010_002_CharamakeData.user"
+        },
+        "_NpcBaseMotionBankPack": {
+          "extern_path": "GameDesign/NPC/CommonData/MotionPack/BaseMotionBank/BaseMotionBank_U2001.user"
+        },
+        "_ActionBasicParam": {
+          "extern_path": "GameDesign/NPC/CommonData/ActionData/NpcActionBasicParam.user"
+        },
+        "_LookAtParamPackage": {
+          "extern_path": "GameDesign/NPC/CommonData/LookAtData/NpcLookAtParamPackage_Cat.user"
+        },
+        "_IkCtrlSetupParam": {
+          "extern_path": "GameDesign/NPC/CommonData/Data/NpcCommonIkCtrlSetupParam.user"
+        },
+        "_StaticItemParam": {},
+        "_MonsterNpcBasicParam": {}
+      }
+    ]
+  }
+}

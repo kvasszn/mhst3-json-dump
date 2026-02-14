@@ -1,0 +1,60 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3189280155,
+      "name": "GameDesign/Otomon/Ot0009/01/BattleData/BOt0009_01_00_ActionData.user"
+    },
+    {
+      "hash": 1816032362,
+      "name": "GameDesign/Enemy/Em0009/00/BattleData/BEm0009_00_00_BBoxData.user"
+    },
+    {
+      "hash": 3266785460,
+      "name": "GameDesign/Otomon/Ot0009/01/BattleData/BOt0009_01_00_WipeCameraParam.user"
+    },
+    {
+      "hash": 686094572,
+      "name": "GameDesign/Otomon/Ot0009/01/BattleData/BOt0009_01_00_CharaCutData.user"
+    },
+    {
+      "hash": 3532980529,
+      "name": "GameDesign/Otomon/Ot0009/XX/CommonData/Ot0009_BasicParam.user"
+    },
+    {
+      "hash": 1315074028,
+      "name": "GameDesign/Otomon/Ot0009/01/BattleData/BOt0009_01_00_BasicParam.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.BattleOtomonParamPack"
+    ],
+    "rsz": [
+      {
+        "_BattleAction": {
+          "extern_path": "GameDesign/Otomon/Ot0009/01/BattleData/BOt0009_01_00_ActionData.user"
+        },
+        "_BoundingBox": {
+          "extern_path": "GameDesign/Enemy/Em0009/00/BattleData/BEm0009_00_00_BBoxData.user"
+        },
+        "_WipeCameraParam": {
+          "extern_path": "GameDesign/Otomon/Ot0009/01/BattleData/BOt0009_01_00_WipeCameraParam.user"
+        },
+        "_CharaCutData": {
+          "extern_path": "GameDesign/Otomon/Ot0009/01/BattleData/BOt0009_01_00_CharaCutData.user"
+        },
+        "_FbikRigInfo": {},
+        "_InertiaFbik": {},
+        "_LoreCutData": {},
+        "_OtomonBasicParam": {
+          "extern_path": "GameDesign/Otomon/Ot0009/XX/CommonData/Ot0009_BasicParam.user"
+        },
+        "_BattleOtomonBasicParam": {
+          "extern_path": "GameDesign/Otomon/Ot0009/01/BattleData/BOt0009_01_00_BasicParam.user"
+        }
+      }
+    ]
+  }
+}

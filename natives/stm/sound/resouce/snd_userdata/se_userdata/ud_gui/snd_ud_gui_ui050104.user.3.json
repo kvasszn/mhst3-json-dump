@@ -1,0 +1,76 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.snd_user_data.SoundGUITriggerData"
+    ],
+    "rsz": [
+      {
+        "_GuiTriggerList": [
+          {
+            "_Operation": "Open",
+            "_DefaultTriggerId": 3080022661,
+            "_ControlTriggerList": [],
+            "_OptionalControlTriggerList": []
+          },
+          {
+            "_Operation": "Decide",
+            "_DefaultTriggerId": 4294967295,
+            "_ControlTriggerList": [],
+            "_OptionalControlTriggerList": [
+              {
+                "_NameHash": 3297809795,
+                "_TriggerId": 3944278495,
+                "_OptionId": -100,
+                "_NotManaged": true,
+                "_AdditionalId": -100
+              }
+            ]
+          },
+          {
+            "_Operation": "OtherSlot",
+            "_DefaultTriggerId": 4294967295,
+            "_ControlTriggerList": [
+              {
+                "_NameHash": 2180083513,
+                "_TriggerId": 4294967295,
+                "_OptionId": -100,
+                "_NotManaged": false
+              }
+            ],
+            "_OptionalControlTriggerList": [
+              {
+                "_NameHash": 3297809795,
+                "_TriggerId": 2741233017,
+                "_OptionId": -100,
+                "_NotManaged": true,
+                "_AdditionalId": 0
+              }
+            ]
+          },
+          {
+            "_Operation": "Cancel",
+            "_DefaultTriggerId": 1325999712,
+            "_ControlTriggerList": [],
+            "_OptionalControlTriggerList": []
+          },
+          {
+            "_Operation": "SelectionChanged",
+            "_DefaultTriggerId": 1445674624,
+            "_ControlTriggerList": [
+              {
+                "_NameHash": 2180083513,
+                "_TriggerId": 4294967295,
+                "_OptionId": -100,
+                "_NotManaged": false
+              }
+            ],
+            "_OptionalControlTriggerList": []
+          }
+        ]
+      }
+    ]
+  }
+}

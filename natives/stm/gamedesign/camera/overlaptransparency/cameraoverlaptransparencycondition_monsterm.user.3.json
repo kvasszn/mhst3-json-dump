@@ -1,0 +1,120 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.AppCameraOverlapTransparencyCondition"
+    ],
+    "rsz": [
+      {
+        "_ValidRange": 12.0,
+        "_IsScaling": false,
+        "_NearCollision": [
+          {
+            "_Joint": {
+              "_Hash": 4175418299
+            },
+            "_CollisionShape": "SPHERE",
+            "_Offset": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_Radius": 3.0,
+            "_Height": 0.0
+          },
+          {
+            "_Joint": {
+              "_Hash": 4175418299
+            },
+            "_CollisionShape": "SPHERE",
+            "_Offset": [
+              0.0,
+              -3.0,
+              1.25,
+              0.0
+            ],
+            "_Radius": 3.0,
+            "_Height": 0.0
+          },
+          {
+            "_Joint": {
+              "_Hash": 4175418299
+            },
+            "_CollisionShape": "SPHERE",
+            "_Offset": [
+              0.0,
+              -3.0,
+              -3.0,
+              0.0
+            ],
+            "_Radius": 3.0,
+            "_Height": 0.0
+          }
+        ],
+        "_OverlapCollision": [
+          {
+            "_Joint": {
+              "_Hash": 4175418299
+            },
+            "_CollisionShape": "SPHERE",
+            "_Offset": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_Radius": 3.0,
+            "_Height": 0.0
+          },
+          {
+            "_Joint": {
+              "_Hash": 4175418299
+            },
+            "_CollisionShape": "SPHERE",
+            "_Offset": [
+              0.0,
+              -3.0,
+              1.25,
+              0.0
+            ],
+            "_Radius": 3.0,
+            "_Height": 0.0
+          },
+          {
+            "_Joint": {
+              "_Hash": 4175418299
+            },
+            "_CollisionShape": "SPHERE",
+            "_Offset": [
+              0.0,
+              -3.0,
+              -3.0,
+              0.0
+            ],
+            "_Radius": 3.0,
+            "_Height": 0.0
+          }
+        ],
+        "_ForSubjectCollision": [
+          {
+            "_Joint": {
+              "_Hash": 0
+            },
+            "_CollisionShape": "CYLINDER",
+            "_Offset": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_Radius": 3.0,
+            "_Height": 3.0
+          }
+        ]
+      }
+    ]
+  }
+}

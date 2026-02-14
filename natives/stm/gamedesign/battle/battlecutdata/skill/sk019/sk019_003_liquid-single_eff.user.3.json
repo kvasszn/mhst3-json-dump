@@ -1,0 +1,66 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.BattleCutEffectData"
+    ],
+    "rsz": [
+      {
+        "_HitInfo": {
+          "_HitType": "Auto",
+          "_HitParams": [
+            {
+              "_EffHitInfoType": {
+                "_Value": "BTH_0256"
+              },
+              "_Frame": 34.0
+            }
+          ]
+        },
+        "_SimpleEffectInfos": [],
+        "_SimpleEffectInfos_Next": [],
+        "_ShellInfo": {
+          "_IsActive": true,
+          "_Frame": 63.0,
+          "_ContainerID": {
+            "_Value": "BAT_SHELL_LIQUID"
+          },
+          "_ElementID": 1,
+          "_MoveType": "Parabola",
+          "_StartPos": [
+            -0.10819463431835175,
+            -0.6127167344093323,
+            0.1942472755908966,
+            0.0
+          ],
+          "_StartJointName": "breath\u0000",
+          "_Acceleration": 1.0,
+          "_FirstSpeed": 0.0,
+          "_Gravity": 9.800000190734863,
+          "_PassPoint": [
+            1.8179961442947388,
+            4.062654972076416,
+            10.807167053222656,
+            0.0
+          ],
+          "_ReachFrame": 30.0,
+          "_Hidden": false,
+          "_NextPassPoint": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "_NextPassJointName": "Vfx_shot2\u0000",
+          "_NextReachFrame": 10.0,
+          "_NextSpeedOverwrite": false,
+          "_NextFirstSpeed": 0.0,
+          "_NextAcceleration": 1.0,
+          "_NextGravity": 0.0
+        }
+      }
+    ]
+  }
+}

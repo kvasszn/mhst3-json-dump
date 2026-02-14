@@ -1,0 +1,206 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1321977096,
+      "name": "GameDesign/Story/Common/MissionDemo/PM_1C_014/MissionCameraWorkData_PM_1C_014.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.MissionDemoData"
+    ],
+    "rsz": [
+      {
+        "_MissionDemoID": "PM_1C_014",
+        "_IsCreateAnimal": true,
+        "_PlayerSetting": {
+          "_Position": [
+            693.4328002929688,
+            195.414794921875,
+            149.1999969482422,
+            0.0
+          ],
+          "_Rotation": [
+            0.0,
+            0.053912919014692307,
+            0.0,
+            -0.9985457062721252
+          ],
+          "_IsKeepPosRot": false,
+          "_DisableLookAt": false
+        },
+        "_NpcSettings": [
+          {
+            "_Position": [
+              691.7999877929688,
+              195.4499969482422,
+              148.8000030517578,
+              0.0
+            ],
+            "_Rotation": [
+              0.0,
+              -0.02404041215777397,
+              -0.0,
+              0.9997109770774841
+            ],
+            "_NpcID": "NPC102_20_001_000",
+            "_IgnoreHideItem": false,
+            "_DisableLookAt": false
+          },
+          {
+            "_Position": [
+              692.55078125,
+              195.4199981689453,
+              149.0,
+              0.0
+            ],
+            "_Rotation": [
+              0.0,
+              -0.0753781795501709,
+              0.0,
+              0.9971550107002258
+            ],
+            "_NpcID": "NPC301_10_010_000",
+            "_IgnoreHideItem": false,
+            "_DisableLookAt": false
+          }
+        ],
+        "_EnemySettings": [],
+        "_CameraWorkData": {
+          "extern_path": "GameDesign/Story/Common/MissionDemo/PM_1C_014/MissionCameraWorkData_PM_1C_014.user"
+        },
+        "_FirstCameraGroupGuid": "70a30d6f-7109-00e6-2ab2-655ec7185e57",
+        "_ActionSettings": [
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_MessageTextId": "a8ddcfec-76f2-4dac-8566-702707c49ed1"
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_CameraGroupGuid": "4de1d776-572c-4a63-a127-41398df41e80"
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_WaitSecound": 0.5
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_MessageTextId": "24753bdc-3632-4269-ac45-2f7d41cc0495"
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_WaitSecound": 0.30000001192092896
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_CameraGroupGuid": "512bc22d-4199-4722-9b03-345301dd83ef"
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_WaitSecound": 0.30000001192092896
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_MessageTextId": "9625ff4a-b1a4-442c-a499-f0c82ec9da6c"
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_WaitSecound": 0.20000000298023224
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_MessageTextId": "cd52b33a-d373-45d9-a28a-91b2fa1f9c01"
+                }
+              }
+            ]
+          }
+        ],
+        "_HighQualityGraphicsOBBs": [
+          {
+            "center": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "half_extents": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "orientation": [
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                689.8583984375,
+                195.91693115234375,
+                171.09744262695312,
+                1.0
+              ],
+              [
+                2.0,
+                1.0,
+                2.0,
+                0.0
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

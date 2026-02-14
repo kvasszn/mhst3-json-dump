@@ -1,0 +1,110 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "ace.btable.user_data.BTableOrderList"
+    ],
+    "rsz": [
+      {
+        "_OperatorFactories": [],
+        "_CommandFactories": [
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cRequestAction\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cSelectActionArg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil_World.cSelectActionArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cEnemy_CheckUnreachable\u0000",
+            "_ArgumentType": "ace.btable.cCommandArgumentNone\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cEnemy_CheckInterruptState\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cCheckStateArg`1<app.World_EnemyAIDef.AI_INTERRUPT_ID>\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cEnemy_CheckInSight\u0000",
+            "_ArgumentType": "ace.btable.cCommandArgumentNone\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cEnemy_CheckState\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cCheckStateArg`1<app.World_EnemyAIDef.AI_STATE_ID>\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cEnemy_CheckInState\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cCheckStateArg`1<app.cWorld_EnemyAIState.GENERAL_IN_STATE>\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cCheckPlInZoneAttribute\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cCheckStateArg`1<app.ZoneDef.ZONE_STATE_CHANGE_ATTR_Fixed>\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cChack_StandState\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cCheckEnumArg`1<app.WorldCharacterDefine.STAND_STATE>\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cEnemy_SetNaviTargetPos\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cEnemy_SetNaviTargetPosArg\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cChack_DefaultHomeType\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cCheckEnumArg`1<app.WorldCharacterActionDomain.TYPE_Fixed>\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cCheck_DamageType\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cEnemy_CheckDamageTypeArg\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cCheck_FindBreathImpact\u0000",
+            "_ArgumentType": "ace.btable.cCommandArgumentNone\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cEnemy_CheckLifeUniqueAction\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cCheckEnumArg`1<app.WorldEnemyDef.LIFE_ACT_TYPE>\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cEnemy_ChooseLifeAction\u0000",
+            "_ArgumentType": "ace.btable.cCommandArgumentNone\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.World_BTableCommand.cEnemy_CheckHerdDetectReceived\u0000",
+            "_ArgumentType": "app.btable.World_BTableCommand.cEnemy_CheckHerdDetectReceivedArg\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          }
+        ],
+        "_OperatorHashList": [],
+        "_CommandHashList": [
+          8093678715481511344,
+          5647992846140967603,
+          7282273297521880479,
+          5187301759426612372,
+          7341702562580061979,
+          13961028448208854265,
+          4145661440237658451,
+          13044273848279572317,
+          10300246910952600694,
+          8651034878196764869,
+          615884053094418656,
+          12881340438931203115,
+          4960724976099913088,
+          12437749087298911227,
+          6423696162103949302
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 443795487,
+      "name": "GameDesign/AI/World/Navigation/Enemy/NavUserData_Enemy_Base.user"
+    },
+    {
+      "hash": 3568144348,
+      "name": "GameDesign/AI/World/Navigation/Common/NavFilterOverwrite_Fly.user"
+    },
+    {
+      "hash": 3568144348,
+      "name": "GameDesign/AI/World/Navigation/Enemy/NavFilterOverwrite_Enemy_Swim.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "ace.user_data.NavUserDataList"
+    ],
+    "rsz": [
+      {
+        "_UserDataList": [
+          {
+            "_FixedID": -567548032,
+            "_UserData": {
+              "extern_path": "GameDesign/AI/World/Navigation/Enemy/NavUserData_Enemy_Base.user"
+            },
+            "_OverwriteData": {}
+          },
+          {
+            "_FixedID": -548987392,
+            "_UserData": {},
+            "_OverwriteData": {
+              "extern_path": "GameDesign/AI/World/Navigation/Common/NavFilterOverwrite_Fly.user"
+            }
+          },
+          {
+            "_FixedID": -2026163328,
+            "_UserData": {},
+            "_OverwriteData": {
+              "extern_path": "GameDesign/AI/World/Navigation/Enemy/NavFilterOverwrite_Enemy_Swim.user"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

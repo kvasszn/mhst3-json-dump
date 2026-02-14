@@ -1,0 +1,78 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.AppCameraOverlapTransparencyCondition"
+    ],
+    "rsz": [
+      {
+        "_ValidRange": 2.0,
+        "_IsScaling": true,
+        "_NearCollision": [
+          {
+            "_Joint": {
+              "_Hash": 0
+            },
+            "_CollisionShape": "CYLINDER",
+            "_Offset": [
+              0.0,
+              0.5,
+              0.0,
+              0.0
+            ],
+            "_Radius": 0.800000011920929,
+            "_Height": 2.0
+          },
+          {
+            "_Joint": {
+              "_Hash": 0
+            },
+            "_CollisionShape": "CYLINDER",
+            "_Offset": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_Radius": 0.5,
+            "_Height": 1.0
+          }
+        ],
+        "_OverlapCollision": [
+          {
+            "_Joint": {
+              "_Hash": 0
+            },
+            "_CollisionShape": "CYLINDER",
+            "_Offset": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_Radius": 0.4000000059604645,
+            "_Height": 1.7000000476837158
+          }
+        ],
+        "_ForSubjectCollision": [
+          {
+            "_Joint": {
+              "_Hash": 0
+            },
+            "_CollisionShape": "CYLINDER",
+            "_Offset": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_Radius": 0.0,
+            "_Height": 0.0
+          }
+        ]
+      }
+    ]
+  }
+}

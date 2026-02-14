@@ -1,0 +1,82 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.snd_user_data.SoundJointAngleTriggerListDataApp"
+    ],
+    "rsz": [
+      {
+        "_JointAngleTriggerList": [
+          {
+            "_DefaultUpdate": true,
+            "_ExtensionId": 2180083513,
+            "_IsSymmetryOnMirrorMot": false,
+            "_JointAxis": 7,
+            "_AntiRepeatTime": 1.2000000476837158,
+            "_TriggerAll": false,
+            "_Absolute": false,
+            "_CenterJointSettings": {
+              "_JointHash": 3606226760,
+              "_ExtraJoint": false
+            },
+            "_AJointSettings": {
+              "_JointHash": 3965005683,
+              "_ExtraJoint": false
+            },
+            "_BJointSettings": {
+              "_JointHash": 1282000133,
+              "_ExtraJoint": false
+            },
+            "_ThresholdTriggerList": [
+              {
+                "_Threshold": 1.2999999523162842,
+                "_TriggerId": 644489123,
+                "_AngleThreshold": {
+                  "_LowThreshold": 70.0,
+                  "_HighThreshold": 110.0,
+                  "_Over": false
+                },
+                "_UseJunction": false
+              }
+            ]
+          },
+          {
+            "_DefaultUpdate": true,
+            "_ExtensionId": 2180083513,
+            "_IsSymmetryOnMirrorMot": false,
+            "_JointAxis": 7,
+            "_AntiRepeatTime": 1.5,
+            "_TriggerAll": false,
+            "_Absolute": false,
+            "_CenterJointSettings": {
+              "_JointHash": 933946842,
+              "_ExtraJoint": false
+            },
+            "_AJointSettings": {
+              "_JointHash": 2110750220,
+              "_ExtraJoint": false
+            },
+            "_BJointSettings": {
+              "_JointHash": 2573032621,
+              "_ExtraJoint": false
+            },
+            "_ThresholdTriggerList": [
+              {
+                "_Threshold": 1.2999999523162842,
+                "_TriggerId": 3630382235,
+                "_AngleThreshold": {
+                  "_LowThreshold": 150.0,
+                  "_HighThreshold": 175.0,
+                  "_Over": false
+                },
+                "_UseJunction": false
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 292635332,
+      "name": "GameDesign/Camera/OverlapTransparency/CameraOverlapTransparencyCondition_NpcMonster_00.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.MonsterNpcBasicParam"
+    ],
+    "rsz": [
+      {
+        "_SaddleBodyOffsetPos": [
+          0.0,
+          0.05000000074505806,
+          -0.10000000149011612,
+          0.0
+        ],
+        "_SaddleBodyOffsetRot": [
+          -0.1564345806837082,
+          0.0,
+          0.0,
+          0.9876883029937744
+        ],
+        "_SaddleWidth": "SIZE_04_01",
+        "_BodyScale": 0.699999988079071,
+        "_BodySize": "M_TALL",
+        "STRUCT__DissovleBodySize__HasValue": true,
+        "STRUCT__DissovleBodySize__Value": "L_TALL",
+        "_IsUseDissovleCondition": true,
+        "_DissolveCondition": {
+          "extern_path": "GameDesign/Camera/OverlapTransparency/CameraOverlapTransparencyCondition_NpcMonster_00.user"
+        },
+        "_IsUseWalkObstacleSubRegions": false,
+        "_WalkObstacleSubRegions": []
+      }
+    ]
+  }
+}

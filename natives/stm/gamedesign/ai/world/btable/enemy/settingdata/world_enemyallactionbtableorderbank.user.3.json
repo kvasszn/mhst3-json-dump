@@ -1,0 +1,124 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3498178241,
+      "name": "Ace/Data/BTable/DefaultBTableOrderList.user"
+    },
+    {
+      "hash": 3498178241,
+      "name": "GameDesign/AI/World/BTable/Common/World_CommonBTableOrderList.user"
+    },
+    {
+      "hash": 3498178241,
+      "name": "GameDesign/AI/World/BTable/Enemy/SettingData/World_EnemyCommonBTableOrderList.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Enemy/CommonData/ActionData/WorldEnemyActionID_General.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Enemy/CommonData/ActionData/WorldEnemyActionID_Fly.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Enemy/CommonData/ActionData/WorldEnemyActionID_Swim.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Enemy/CommonData/ActionData/WorldEnemyActionID_Underground.user"
+    },
+    {
+      "hash": 3446526476,
+      "name": "GameDesign/AI/World/BTable/Enemy/SettingData/World_EmNavigationDistParam.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "ace.btable.user_data.BTableOrderBank"
+    ],
+    "rsz": [
+      {
+        "_OperatorWorkFactory": {
+          "_WorkType": "ace.btable.cOperatorWork\u0000"
+        },
+        "_CommandWorkFactory": {
+          "_WorkType": "app.cWorld_EnemyBTableCommandWork\u0000"
+        },
+        "_OrderLists": [
+          {
+            "_OrderList": {
+              "extern_path": "Ace/Data/BTable/DefaultBTableOrderList.user"
+            }
+          },
+          {
+            "_OrderList": {
+              "extern_path": "GameDesign/AI/World/BTable/Common/World_CommonBTableOrderList.user"
+            }
+          },
+          {
+            "_OrderList": {
+              "extern_path": "GameDesign/AI/World/BTable/Enemy/SettingData/World_EnemyCommonBTableOrderList.user"
+            }
+          }
+        ],
+        "_OperatorArgumentSettingList": [],
+        "_CommandArgumentSettingList": [
+          {
+            "_Asset": {},
+            "_ListAsset": {}
+          },
+          {
+            "_AssetDataList": [
+              {
+                "_Asset": {
+                  "_ActionID": {
+                    "extern_path": "GameDesign/Enemy/CommonData/ActionData/WorldEnemyActionID_General.user"
+                  },
+                  "_ExportGuid": "8db0e3d3-1f4b-4bfb-8dac-d4dc26d6a411"
+                }
+              },
+              {
+                "_Asset": {
+                  "_ActionID": {
+                    "extern_path": "GameDesign/Enemy/CommonData/ActionData/WorldEnemyActionID_Fly.user"
+                  },
+                  "_ExportGuid": "e8ad9b26-f3f7-4aed-9fa0-cdd05a26464d"
+                }
+              },
+              {
+                "_Asset": {
+                  "_ActionID": {
+                    "extern_path": "GameDesign/Enemy/CommonData/ActionData/WorldEnemyActionID_Swim.user"
+                  },
+                  "_ExportGuid": "7c7e04cd-04de-44ba-b476-38084686cfc1"
+                }
+              },
+              {
+                "_Asset": {
+                  "_ActionID": {
+                    "extern_path": "GameDesign/Enemy/CommonData/ActionData/WorldEnemyActionID_Underground.user"
+                  },
+                  "_ExportGuid": "3716890d-1937-4655-8ab9-d161d497bf49"
+                }
+              }
+            ]
+          },
+          {
+            "_AssetDataList": [
+              {
+                "_Asset": {
+                  "extern_path": "GameDesign/AI/World/BTable/Enemy/SettingData/World_EmNavigationDistParam.user"
+                }
+              }
+            ]
+          }
+        ],
+        "_VariableAsset": {},
+        "_VariableListAsset": {}
+      }
+    ]
+  }
+}

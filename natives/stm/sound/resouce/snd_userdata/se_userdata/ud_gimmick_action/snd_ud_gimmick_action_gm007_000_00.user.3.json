@@ -1,0 +1,60 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.snd_user_data.SoundGimmickActionListData"
+    ],
+    "rsz": [
+      {
+        "_ActionList": [
+          {
+            "_Event": {
+              "_Value": 1
+            },
+            "_Condition": {
+              "_LogicalSymbol": "OR",
+              "_ConditionList": [
+                {
+                  "_Condition": {
+                    "_Value": 2
+                  }
+                }
+              ]
+            },
+            "_ActionDefList": [
+              {
+                "_Action": {
+                  "_Value": 0
+                },
+                "_Target": "Self",
+                "_TriggerId": 1802901218,
+                "_TargetNameHash": 3341352437,
+                "_TriggerDisabled": false
+              },
+              {
+                "_Action": {
+                  "_Value": 25
+                },
+                "_Target": "Child",
+                "_TriggerId": 1802901218,
+                "_TargetNameHash": 2774095056,
+                "_TriggerDisabled": false
+              },
+              {
+                "_Action": {
+                  "_Value": 23
+                },
+                "_Target": "Child",
+                "_TriggerId": 1802901218,
+                "_TargetNameHash": 2774095056,
+                "_TriggerDisabled": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1220375138,
+      "name": "GameDesign/Otomon/CommonData/ActionData/WOtCommonDetectTerrainParam_S.user"
+    },
+    {
+      "hash": 1220375138,
+      "name": "GameDesign/Enemy/CommonData/ActionData/WEmCommonDetectTerrainParam_S.user"
+    },
+    {
+      "hash": 1220375138,
+      "name": "GameDesign/Otomon/CommonData/ActionData/WOtCommonDetectTerrainParam_L.user"
+    },
+    {
+      "hash": 1220375138,
+      "name": "GameDesign/Enemy/CommonData/ActionData/WEmCommonDetectTerrainParam_L.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.MonsterDetectTerrainParamData"
+    ],
+    "rsz": [
+      {
+        "_DetectTerrainParamList": {
+          "_ParamList": [
+            {
+              "_EnumValue": "S_SMALL",
+              "_WOtDetectTerrainParam": {
+                "extern_path": "GameDesign/Otomon/CommonData/ActionData/WOtCommonDetectTerrainParam_S.user"
+              },
+              "_WEmDetectTerrainParam": {
+                "extern_path": "GameDesign/Enemy/CommonData/ActionData/WEmCommonDetectTerrainParam_S.user"
+              }
+            },
+            {
+              "_EnumValue": "S",
+              "_WOtDetectTerrainParam": {
+                "extern_path": "GameDesign/Otomon/CommonData/ActionData/WOtCommonDetectTerrainParam_S.user"
+              },
+              "_WEmDetectTerrainParam": {
+                "extern_path": "GameDesign/Enemy/CommonData/ActionData/WEmCommonDetectTerrainParam_S.user"
+              }
+            },
+            {
+              "_EnumValue": "M",
+              "_WOtDetectTerrainParam": {
+                "extern_path": "GameDesign/Otomon/CommonData/ActionData/WOtCommonDetectTerrainParam_L.user"
+              },
+              "_WEmDetectTerrainParam": {
+                "extern_path": "GameDesign/Enemy/CommonData/ActionData/WEmCommonDetectTerrainParam_S.user"
+              }
+            },
+            {
+              "_EnumValue": "M_TALL",
+              "_WOtDetectTerrainParam": {
+                "extern_path": "GameDesign/Otomon/CommonData/ActionData/WOtCommonDetectTerrainParam_L.user"
+              },
+              "_WEmDetectTerrainParam": {
+                "extern_path": "GameDesign/Enemy/CommonData/ActionData/WEmCommonDetectTerrainParam_S.user"
+              }
+            },
+            {
+              "_EnumValue": "L",
+              "_WOtDetectTerrainParam": {
+                "extern_path": "GameDesign/Otomon/CommonData/ActionData/WOtCommonDetectTerrainParam_L.user"
+              },
+              "_WEmDetectTerrainParam": {
+                "extern_path": "GameDesign/Enemy/CommonData/ActionData/WEmCommonDetectTerrainParam_S.user"
+              }
+            },
+            {
+              "_EnumValue": "L_TALL",
+              "_WOtDetectTerrainParam": {
+                "extern_path": "GameDesign/Otomon/CommonData/ActionData/WOtCommonDetectTerrainParam_L.user"
+              },
+              "_WEmDetectTerrainParam": {
+                "extern_path": "GameDesign/Enemy/CommonData/ActionData/WEmCommonDetectTerrainParam_S.user"
+              }
+            },
+            {
+              "_EnumValue": "EM0029",
+              "_WOtDetectTerrainParam": {
+                "extern_path": "GameDesign/Otomon/CommonData/ActionData/WOtCommonDetectTerrainParam_L.user"
+              },
+              "_WEmDetectTerrainParam": {
+                "extern_path": "GameDesign/Enemy/CommonData/ActionData/WEmCommonDetectTerrainParam_L.user"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

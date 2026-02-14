@@ -1,0 +1,157 @@
+{
+  "resource_names": [
+    "Sound/Resouce/snd_UserCurve/snd_uc_ride_action_swim_fast_speed.ucurve",
+    "Sound/Resouce/snd_UserCurve/snd_uc_ride_action_swim_voice.ucurve",
+    "Sound/Resouce/snd_UserCurve/snd_uc_ride_action_swim_slow_speed.ucurve",
+    "Sound/Resouce/snd_UserCurve/snd_uc_ride_action_bless.ucurve"
+  ],
+  "children": [
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Otomon/CommonData/ActionData/WorldOtomonActionID_Swim.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.snd_user_data.SoundActionUserCurveListData"
+    ],
+    "rsz": [
+      {
+        "_ActionUserCurveList": [
+          {
+            "_UserCurveConditionList": [],
+            "_Action": "fc51ca5b-1c49-4c94-b09a-221efe57f139"
+          },
+          {
+            "_UserCurveConditionList": [],
+            "_Action": "574d71df-058d-4017-b96f-f995ffd03a70"
+          },
+          {
+            "_UserCurveConditionList": [
+              {
+                "_Condition": "Common",
+                "_UserCurveInfoList": [
+                  {
+                    "_UserCurveResourceInfoList": [
+                      {
+                        "_LoopFrame": 1.0,
+                        "_UserCurveAsset": "Sound/Resouce/snd_UserCurve/snd_uc_ride_action_swim_fast_speed.ucurve\u0000"
+                      }
+                    ],
+                    "_OnEndUserCurveList": []
+                  }
+                ],
+                "_ActionList": []
+              },
+              {
+                "_Condition": "FromActions",
+                "_UserCurveInfoList": [
+                  {
+                    "_UserCurveResourceInfoList": [
+                      {
+                        "_LoopFrame": -1.0,
+                        "_UserCurveAsset": "Sound/Resouce/snd_UserCurve/snd_uc_ride_action_swim_voice.ucurve\u0000"
+                      }
+                    ],
+                    "_OnEndUserCurveList": []
+                  }
+                ],
+                "_ActionList": [
+                  "574d71df-058d-4017-b96f-f995ffd03a70"
+                ]
+              }
+            ],
+            "_Action": "af415ae4-b8f3-45c3-94a1-9987a569bb97"
+          },
+          {
+            "_UserCurveConditionList": [],
+            "_Action": "ffc9b06b-9d8d-4fee-8f5f-a356de74ab21"
+          },
+          {
+            "_UserCurveConditionList": [
+              {
+                "_Condition": "Common",
+                "_UserCurveInfoList": [
+                  {
+                    "_UserCurveResourceInfoList": [
+                      {
+                        "_LoopFrame": 1.0,
+                        "_UserCurveAsset": "Sound/Resouce/snd_UserCurve/snd_uc_ride_action_swim_slow_speed.ucurve\u0000"
+                      }
+                    ],
+                    "_OnEndUserCurveList": []
+                  }
+                ],
+                "_ActionList": []
+              }
+            ],
+            "_Action": "c985b488-4349-43f1-b1de-70cd537afd6c"
+          },
+          {
+            "_UserCurveConditionList": [],
+            "_Action": "cd5071ff-fcf3-4642-9daa-768dfa0e6690"
+          },
+          {
+            "_UserCurveConditionList": [],
+            "_Action": "18d88c90-a8e9-450a-8f10-478dcdd9fd31"
+          },
+          {
+            "_UserCurveConditionList": [],
+            "_Action": "d99fadc1-a779-4905-836b-c2db680e9b7a"
+          },
+          {
+            "_UserCurveConditionList": [
+              {
+                "_Condition": "Common",
+                "_UserCurveInfoList": [
+                  {
+                    "_UserCurveResourceInfoList": [
+                      {
+                        "_LoopFrame": -1.0,
+                        "_UserCurveAsset": "Sound/Resouce/snd_UserCurve/snd_uc_ride_action_bless.ucurve\u0000"
+                      }
+                    ],
+                    "_OnEndUserCurveList": []
+                  }
+                ],
+                "_ActionList": []
+              }
+            ],
+            "_Action": "a67fd1e3-8cfc-4bad-8306-bb84ffbd3820"
+          },
+          {
+            "_UserCurveConditionList": [],
+            "_Action": "47a43c66-f3d4-4b19-a424-d79a026f346e"
+          },
+          {
+            "_UserCurveConditionList": [],
+            "_Action": "dbf04aa1-91ae-4b4d-b1ac-84e4fa04f045"
+          },
+          {
+            "_UserCurveConditionList": [],
+            "_Action": "68514c4c-1f14-47af-b416-6829364068a8"
+          },
+          {
+            "_UserCurveConditionList": [],
+            "_Action": "c8e52211-dff4-41e6-a610-a549d8aaa8bd"
+          },
+          {
+            "_UserCurveConditionList": [],
+            "_Action": "ea5bfa47-d1cb-43ed-ae93-68b09400bd0b"
+          },
+          {
+            "_UserCurveConditionList": [],
+            "_Action": "e4ed144b-41a0-4e5c-aefa-92919ffaf9bb"
+          }
+        ],
+        "_ActionIDHolder": {
+          "_ActionID": {
+            "extern_path": "GameDesign/Otomon/CommonData/ActionData/WorldOtomonActionID_Swim.user"
+          },
+          "_ExportGuid": "1bf79cef-1746-4449-8883-02791a09825d"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3343110205,
+      "name": "GameDesign/Animal/CommonData/Data/AnimalName.user"
+    },
+    {
+      "hash": 2509398259,
+      "name": "GameDesign/Menu/PictureBook/AnimalPictureBookData.user"
+    },
+    {
+      "hash": 515637800,
+      "name": "GameDesign/Animal/CommonData/Data/Am1358_GenerateSetting.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.AnimalDataSetting"
+    ],
+    "rsz": [
+      {
+        "_ScaleRate": {
+          "start": 0.800000011920929,
+          "end": 0.4000000059604645
+        },
+        "_SpawnRange": 3.0,
+        "_EscapeRange": 30.0,
+        "_EscapeLength": {
+          "start": 1.0,
+          "end": 9.0
+        },
+        "_EscapeDissolveTime": 1.0,
+        "_AnimalNameData": {
+          "extern_path": "GameDesign/Animal/CommonData/Data/AnimalName.user"
+        },
+        "_AnimalPictureBookData": {
+          "extern_path": "GameDesign/Menu/PictureBook/AnimalPictureBookData.user"
+        },
+        "_Am1358_GenerateSetting": {
+          "extern_path": "GameDesign/Animal/CommonData/Data/Am1358_GenerateSetting.user"
+        }
+      }
+    ]
+  }
+}

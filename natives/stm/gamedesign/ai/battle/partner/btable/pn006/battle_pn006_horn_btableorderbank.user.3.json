@@ -1,0 +1,55 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3498178241,
+      "name": "Ace/Data/BTable/DefaultBTableOrderList.user"
+    },
+    {
+      "hash": 3498178241,
+      "name": "GameDesign/AI/Battle/Partner/BTable/Battle_PnCommonBTableOrderList.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "ace.btable.user_data.BTableOrderBank"
+    ],
+    "rsz": [
+      {
+        "_OperatorWorkFactory": {
+          "_WorkType": "ace.btable.cOperatorWork\u0000"
+        },
+        "_CommandWorkFactory": {
+          "_WorkType": "app.cBattle_PnBTableCommandWork\u0000"
+        },
+        "_OrderLists": [
+          {
+            "_OrderList": {
+              "extern_path": "Ace/Data/BTable/DefaultBTableOrderList.user"
+            }
+          },
+          {
+            "_OrderList": {
+              "extern_path": "GameDesign/AI/Battle/Partner/BTable/Battle_PnCommonBTableOrderList.user"
+            }
+          }
+        ],
+        "_OperatorArgumentSettingList": [],
+        "_CommandArgumentSettingList": [
+          {
+            "_SkillDataList": [
+              {}
+            ]
+          },
+          {
+            "_Asset": {},
+            "_ListAsset": {}
+          }
+        ],
+        "_VariableAsset": {},
+        "_VariableListAsset": {}
+      }
+    ]
+  }
+}

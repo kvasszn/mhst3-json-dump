@@ -1,0 +1,731 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1324704692,
+      "name": "GameDesign/Event/drm/drm0003/drm0003_00/drm0003_00_CutData.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.TimelineEventDynamicResourceData"
+    ],
+    "rsz": [
+      {
+        "v0": 3,
+        "_SearchIDHash": {
+          "_Hash": 626796200
+        },
+        "_CategoryID": "DRM",
+        "_TimeZoneType": "DAYTIME",
+        "_EventStageItemList": [],
+        "_IngameStageItemList": [
+          {
+            "_SubEventID": 0,
+            "_StageID": "st100",
+            "_IsFirstDraw": true
+          }
+        ],
+        "_BattleStageItemList": [],
+        "_DiffSpaceStageItemList": [],
+        "_SubEventItemList": [
+          {
+            "_SubEventID": 0,
+            "_CutFrameData": [
+              0,
+              906,
+              1107,
+              1258,
+              1539,
+              1778
+            ],
+            "_ActorItemList": [
+              {
+                "_EventNameHash": {
+                  "_Hash": 2493607908
+                },
+                "_ActorTransformData": {
+                  "_StartPos": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "_StartRot": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                }
+              },
+              {
+                "_EventNameHash": {
+                  "_Hash": 2372275242
+                },
+                "_ActorTransformData": {
+                  "_StartPos": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "_StartRot": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                }
+              },
+              {
+                "_EventNameHash": {
+                  "_Hash": 679411710
+                },
+                "_ActorTransformData": {
+                  "_StartPos": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "_StartRot": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                }
+              },
+              {
+                "_EventNameHash": {
+                  "_Hash": 1056028259
+                },
+                "_ActorTransformData": {
+                  "_StartPos": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "_StartRot": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                }
+              },
+              {
+                "_EventNameHash": {
+                  "_Hash": 3297458885
+                },
+                "_ActorTransformData": {
+                  "_StartPos": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "_StartRot": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                }
+              },
+              {
+                "_EventNameHash": {
+                  "_Hash": 2125578803
+                },
+                "_ActorTransformData": {
+                  "_StartPos": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "_StartRot": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                }
+              }
+            ],
+            "_CameraData": {
+              "_FadeTimeStart": 0.0,
+              "_FadeTimeEnd": 0.0,
+              "_StartCameraParam": {
+                "_Pos": [
+                  -603.3378295898438,
+                  454.9352722167969,
+                  167.74664306640625,
+                  0.0
+                ],
+                "_Rot": [
+                  -0.023070819675922394,
+                  0.6270148158073425,
+                  0.01858290284872055,
+                  0.7784438133239746
+                ],
+                "_Fov": 0.14727020263671875,
+                "_LookAtDistance": 0.0,
+                "_LookAtPosition": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "_EmTransformData": [],
+            "_GimmickInfoList": [],
+            "_ManualReferencePos": [],
+            "_PreloadPos": [],
+            "_FoliageReferencePos": [],
+            "_CollisionReferencePos": [],
+            "_DemoTextureList": [],
+            "_IsPictureDemo": false,
+            "_CutListData": {
+              "extern_path": "GameDesign/Event/drm/drm0003/drm0003_00/drm0003_00_CutData.user"
+            }
+          }
+        ],
+        "_FlowItemList": [
+          {
+            "_FlowID": 0,
+            "_SubEventIDList": [
+              0
+            ]
+          }
+        ],
+        "_MainItem": {
+          "_IsDisableStartFSM": false,
+          "_IsDisableEndFSM": false,
+          "_MainStoryFlag": "CHARA_MAKE",
+          "_IsMovie": false,
+          "_IsRepeatable": false,
+          "_IsTitle": false,
+          "_IsPlayable": false,
+          "_IsBattleTransition": false,
+          "_IsSeamlessIn": false,
+          "_IsSeamlessOut": false,
+          "_IsPLFemaleMotion": true,
+          "_IsNextWalkTutorial": false,
+          "_IsNextFlyTutorial": true,
+          "_IsInitialEquip": true,
+          "_IsNotOpenGUI": false,
+          "_SkipPointFrame": [
+            {
+              "_Frame": 1539,
+              "_IsNotFadeIn": false,
+              "_IsNextSkip": false
+            }
+          ],
+          "_IsNotForCutSceneAction": false,
+          "_ActorItemList": [
+            {
+              "_CommentIDHash": {
+                "_Hash": 2180083513
+              },
+              "_ActorIDNameHash": {
+                "_Hash": 909262400
+              },
+              "_EventNameHash": {
+                "_Hash": 2493607908
+              },
+              "_TagNameHash": {
+                "_Hash": 0
+              },
+              "_MotionConnectBank": {},
+              "_UniqueActorEventFlag": {
+                "_Value": [],
+                "_MaxElement": 32
+              },
+              "_ActorType": "Npc",
+              "_ActorID": 1871613952,
+              "_BindTargetID_Serializable": {
+                "_Value": "TARGET_0"
+              },
+              "_IsBind": false,
+              "_IsNotPrefabSize": false,
+              "_Size": [
+                1.0,
+                1.0,
+                1.0,
+                0.0
+              ],
+              "_IsBaby": false,
+              "_IsMultiInstanceMesh": false,
+              "_SeamlessIn": false,
+              "_SeamlessOut": false,
+              "_DisableSeamlessIn": false,
+              "_DisableSeamlessOut": false,
+              "_EnableAnotherSeamlessIn": false,
+              "_ContextID": "00000000-0000-0000-0000-000000000000",
+              "_CurrentGuid": "b7cfa6a6-4097-4ce3-afeb-61d32f4f1036\u0000",
+              "_PrevGuid": "\u0000",
+              "_ParentCharaResourceIDHash": {
+                "_Hash": 2180083513
+              }
+            },
+            {
+              "_CommentIDHash": {
+                "_Hash": 2180083513
+              },
+              "_ActorIDNameHash": {
+                "_Hash": 1716413449
+              },
+              "_EventNameHash": {
+                "_Hash": 1056028259
+              },
+              "_TagNameHash": {
+                "_Hash": 0
+              },
+              "_MotionConnectBank": {},
+              "_UniqueActorEventFlag": {
+                "_Value": [],
+                "_MaxElement": 32
+              },
+              "_ActorType": "Player",
+              "_ActorID": 0,
+              "_BindTargetID_Serializable": {
+                "_Value": "TARGET_0"
+              },
+              "_IsBind": false,
+              "_IsNotPrefabSize": false,
+              "_Size": [
+                1.0,
+                1.0,
+                1.0,
+                0.0
+              ],
+              "_IsBaby": false,
+              "_IsMultiInstanceMesh": false,
+              "_SeamlessIn": false,
+              "_SeamlessOut": false,
+              "_DisableSeamlessIn": false,
+              "_DisableSeamlessOut": false,
+              "_EnableAnotherSeamlessIn": false,
+              "_ContextID": "00000000-0000-0000-0000-000000000000",
+              "_CurrentGuid": "6799ffa8-f7ae-4adb-841d-d91f1d94409e\u0000",
+              "_PrevGuid": "\u0000",
+              "_ParentCharaResourceIDHash": {
+                "_Hash": 2180083513
+              }
+            },
+            {
+              "_CommentIDHash": {
+                "_Hash": 2180083513
+              },
+              "_ActorIDNameHash": {
+                "_Hash": 3297458885
+              },
+              "_EventNameHash": {
+                "_Hash": 3297458885
+              },
+              "_TagNameHash": {
+                "_Hash": 0
+              },
+              "_MotionConnectBank": {},
+              "_UniqueActorEventFlag": {
+                "_Value": [],
+                "_MaxElement": 32
+              },
+              "_ActorType": "Evm",
+              "_ActorID": 0,
+              "_BindTargetID_Serializable": {
+                "_Value": "TARGET_0"
+              },
+              "_IsBind": false,
+              "_IsNotPrefabSize": false,
+              "_Size": [
+                1.0,
+                1.0,
+                1.0,
+                0.0
+              ],
+              "_IsBaby": false,
+              "_IsMultiInstanceMesh": false,
+              "_SeamlessIn": false,
+              "_SeamlessOut": false,
+              "_DisableSeamlessIn": false,
+              "_DisableSeamlessOut": false,
+              "_EnableAnotherSeamlessIn": false,
+              "_ContextID": "00000000-0000-0000-0000-000000000000",
+              "_CurrentGuid": "f4ef4725-234a-46e4-92d9-164e9fea5bd7\u0000",
+              "_PrevGuid": "\u0000",
+              "_ParentCharaResourceIDHash": {
+                "_Hash": 2180083513
+              }
+            },
+            {
+              "_CommentIDHash": {
+                "_Hash": 2180083513
+              },
+              "_ActorIDNameHash": {
+                "_Hash": 1889416867
+              },
+              "_EventNameHash": {
+                "_Hash": 2372275242
+              },
+              "_TagNameHash": {
+                "_Hash": 0
+              },
+              "_MotionConnectBank": {},
+              "_UniqueActorEventFlag": {
+                "_Value": [],
+                "_MaxElement": 32
+              },
+              "_ActorType": "Otomon",
+              "_ActorID": 0,
+              "_BindTargetID_Serializable": {
+                "_Value": "TARGET_0"
+              },
+              "_IsBind": false,
+              "_IsNotPrefabSize": false,
+              "_Size": [
+                0.6299999952316284,
+                0.6299999952316284,
+                0.6299999952316284,
+                0.0
+              ],
+              "_IsBaby": false,
+              "_IsMultiInstanceMesh": false,
+              "_SeamlessIn": false,
+              "_SeamlessOut": false,
+              "_DisableSeamlessIn": false,
+              "_DisableSeamlessOut": false,
+              "_EnableAnotherSeamlessIn": false,
+              "_ContextID": "00000000-0000-0000-0000-000000000000",
+              "_CurrentGuid": "f087c7a9-d527-4b9a-a0ea-c9a7240c1fa2\u0000",
+              "_PrevGuid": "\u0000",
+              "_ParentCharaResourceIDHash": {
+                "_Hash": 2180083513
+              }
+            },
+            {
+              "_CommentIDHash": {
+                "_Hash": 2180083513
+              },
+              "_ActorIDNameHash": {
+                "_Hash": 2125578803
+              },
+              "_EventNameHash": {
+                "_Hash": 2125578803
+              },
+              "_TagNameHash": {
+                "_Hash": 0
+              },
+              "_MotionConnectBank": {},
+              "_UniqueActorEventFlag": {
+                "_Value": [],
+                "_MaxElement": 32
+              },
+              "_ActorType": "Evm",
+              "_ActorID": 0,
+              "_BindTargetID_Serializable": {
+                "_Value": "TARGET_0"
+              },
+              "_IsBind": false,
+              "_IsNotPrefabSize": false,
+              "_Size": [
+                1.0,
+                1.0,
+                1.0,
+                0.0
+              ],
+              "_IsBaby": false,
+              "_IsMultiInstanceMesh": false,
+              "_SeamlessIn": false,
+              "_SeamlessOut": false,
+              "_DisableSeamlessIn": false,
+              "_DisableSeamlessOut": false,
+              "_EnableAnotherSeamlessIn": false,
+              "_ContextID": "00000000-0000-0000-0000-000000000000",
+              "_CurrentGuid": "08fe6847-406f-4236-b171-7930f4ab1134\u0000",
+              "_PrevGuid": "\u0000",
+              "_ParentCharaResourceIDHash": {
+                "_Hash": 2180083513
+              }
+            },
+            {
+              "_CommentIDHash": {
+                "_Hash": 0
+              },
+              "_ActorIDNameHash": {
+                "_Hash": 2125578803
+              },
+              "_EventNameHash": {
+                "_Hash": 2125578803
+              },
+              "_TagNameHash": {
+                "_Hash": 0
+              },
+              "_MotionConnectBank": {},
+              "_UniqueActorEventFlag": {
+                "_Value": [],
+                "_MaxElement": 32
+              },
+              "_ActorType": "Evm",
+              "_ActorID": 0,
+              "_BindTargetID_Serializable": {
+                "_Value": "TARGET_0"
+              },
+              "_IsBind": false,
+              "_IsNotPrefabSize": false,
+              "_Size": [
+                1.0,
+                1.0,
+                1.0,
+                0.0
+              ],
+              "_IsBaby": false,
+              "_IsMultiInstanceMesh": false,
+              "_SeamlessIn": false,
+              "_SeamlessOut": false,
+              "_DisableSeamlessIn": false,
+              "_DisableSeamlessOut": false,
+              "_EnableAnotherSeamlessIn": false,
+              "_ContextID": "00000000-0000-0000-0000-000000000000",
+              "_CurrentGuid": "08fe6847-406f-4236-b171-7930f4ab1134\u0000",
+              "_PrevGuid": "\u0000",
+              "_ParentCharaResourceIDHash": {
+                "_Hash": 0
+              }
+            },
+            {
+              "_CommentIDHash": {
+                "_Hash": 0
+              },
+              "_ActorIDNameHash": {
+                "_Hash": 2125578803
+              },
+              "_EventNameHash": {
+                "_Hash": 2125578803
+              },
+              "_TagNameHash": {
+                "_Hash": 0
+              },
+              "_MotionConnectBank": {},
+              "_UniqueActorEventFlag": {
+                "_Value": [],
+                "_MaxElement": 32
+              },
+              "_ActorType": "Evm",
+              "_ActorID": 0,
+              "_BindTargetID_Serializable": {
+                "_Value": "TARGET_0"
+              },
+              "_IsBind": false,
+              "_IsNotPrefabSize": false,
+              "_Size": [
+                1.0,
+                1.0,
+                1.0,
+                0.0
+              ],
+              "_IsBaby": false,
+              "_IsMultiInstanceMesh": false,
+              "_SeamlessIn": false,
+              "_SeamlessOut": false,
+              "_DisableSeamlessIn": false,
+              "_DisableSeamlessOut": false,
+              "_EnableAnotherSeamlessIn": false,
+              "_ContextID": "00000000-0000-0000-0000-000000000000",
+              "_CurrentGuid": "08fe6847-406f-4236-b171-7930f4ab1134\u0000",
+              "_PrevGuid": "\u0000",
+              "_ParentCharaResourceIDHash": {
+                "_Hash": 0
+              }
+            },
+            {
+              "_CommentIDHash": {
+                "_Hash": 0
+              },
+              "_ActorIDNameHash": {
+                "_Hash": 2125578803
+              },
+              "_EventNameHash": {
+                "_Hash": 2125578803
+              },
+              "_TagNameHash": {
+                "_Hash": 0
+              },
+              "_MotionConnectBank": {},
+              "_UniqueActorEventFlag": {
+                "_Value": [],
+                "_MaxElement": 32
+              },
+              "_ActorType": "Evm",
+              "_ActorID": 0,
+              "_BindTargetID_Serializable": {
+                "_Value": "TARGET_0"
+              },
+              "_IsBind": false,
+              "_IsNotPrefabSize": false,
+              "_Size": [
+                1.0,
+                1.0,
+                1.0,
+                0.0
+              ],
+              "_IsBaby": false,
+              "_IsMultiInstanceMesh": false,
+              "_SeamlessIn": false,
+              "_SeamlessOut": false,
+              "_DisableSeamlessIn": false,
+              "_DisableSeamlessOut": false,
+              "_EnableAnotherSeamlessIn": false,
+              "_ContextID": "00000000-0000-0000-0000-000000000000",
+              "_CurrentGuid": "08fe6847-406f-4236-b171-7930f4ab1134\u0000",
+              "_PrevGuid": "\u0000",
+              "_ParentCharaResourceIDHash": {
+                "_Hash": 0
+              }
+            },
+            {
+              "_CommentIDHash": {
+                "_Hash": 0
+              },
+              "_ActorIDNameHash": {
+                "_Hash": 2125578803
+              },
+              "_EventNameHash": {
+                "_Hash": 2125578803
+              },
+              "_TagNameHash": {
+                "_Hash": 0
+              },
+              "_MotionConnectBank": {},
+              "_UniqueActorEventFlag": {
+                "_Value": [],
+                "_MaxElement": 32
+              },
+              "_ActorType": "Evm",
+              "_ActorID": 0,
+              "_BindTargetID_Serializable": {
+                "_Value": "TARGET_0"
+              },
+              "_IsBind": false,
+              "_IsNotPrefabSize": false,
+              "_Size": [
+                1.0,
+                1.0,
+                1.0,
+                0.0
+              ],
+              "_IsBaby": false,
+              "_IsMultiInstanceMesh": false,
+              "_SeamlessIn": false,
+              "_SeamlessOut": false,
+              "_DisableSeamlessIn": false,
+              "_DisableSeamlessOut": false,
+              "_EnableAnotherSeamlessIn": false,
+              "_ContextID": "00000000-0000-0000-0000-000000000000",
+              "_CurrentGuid": "08fe6847-406f-4236-b171-7930f4ab1134\u0000",
+              "_PrevGuid": "\u0000",
+              "_ParentCharaResourceIDHash": {
+                "_Hash": 0
+              }
+            },
+            {
+              "_CommentIDHash": {
+                "_Hash": 2180083513
+              },
+              "_ActorIDNameHash": {
+                "_Hash": 2006254274
+              },
+              "_EventNameHash": {
+                "_Hash": 679411710
+              },
+              "_TagNameHash": {
+                "_Hash": 0
+              },
+              "_MotionConnectBank": {},
+              "_UniqueActorEventFlag": {
+                "_Value": [],
+                "_MaxElement": 32
+              },
+              "_ActorType": "Otomon",
+              "_ActorID": 0,
+              "_BindTargetID_Serializable": {
+                "_Value": "TARGET_0"
+              },
+              "_IsBind": false,
+              "_IsNotPrefabSize": false,
+              "_Size": [
+                0.6000000238418579,
+                0.6000000238418579,
+                0.6000000238418579,
+                0.0
+              ],
+              "_IsBaby": false,
+              "_IsMultiInstanceMesh": false,
+              "_SeamlessIn": false,
+              "_SeamlessOut": false,
+              "_DisableSeamlessIn": false,
+              "_DisableSeamlessOut": false,
+              "_EnableAnotherSeamlessIn": false,
+              "_ContextID": "00000000-0000-0000-0000-000000000000",
+              "_CurrentGuid": "cd2c2545-7570-4de2-b767-2428f90229fc\u0000",
+              "_PrevGuid": "\u0000",
+              "_ParentCharaResourceIDHash": {
+                "_Hash": 2180083513
+              }
+            }
+          ],
+          "_PauseTagFlags": 0,
+          "_EventStandbyData": {
+            "_IsTargetPosDisable": false,
+            "_IsTargetPosManual": false,
+            "_TargetPos": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_MotionList": "",
+            "_MotionID": -1,
+            "_EndType": "STAND",
+            "_MoveType": "WALK",
+            "_IsRotationFree": true,
+            "_IsEndPosAdjust": true,
+            "_EndPosAdjustTime": 0.0,
+            "_EndPosAdjustEaseType": "Linear",
+            "_MotionConnectBank": {},
+            "_TimeLimit": 0.0,
+            "_ArriveDist": 0.0,
+            "_StandbySkipDist": 0.0,
+            "_MotionConnectBankInEvent": {}
+          },
+          "_DeleteNpcList": [
+            "NPC101_20_002_004"
+          ],
+          "_HideAccList": [
+            "AC_300_0000",
+            "AC_300_0100",
+            "AC_400_0100",
+            "AC_800_0000",
+            "AC_900_0200"
+          ],
+          "_InitialEquipPartner": [],
+          "_IsChangeFlowIdForFemale": false,
+          "_IsNotWaitCloseGUI": true,
+          "_IsSimpleLoadStage": true,
+          "_MovieList": [],
+          "_PreOpenGUIList": [],
+          "_CloseGUIList": [],
+          "_FadeEnableSecond": 0
+        },
+        "_SubCameraMainItem": {
+          "_SubCameraInfo": []
+        }
+      }
+    ]
+  }
+}

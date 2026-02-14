@@ -1,0 +1,277 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1324704692,
+      "name": "GameDesign/Event/kzn/kzn0070/kzn0070_00/kzn0070_00_CutData.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.TimelineEventDynamicResourceData"
+    ],
+    "rsz": [
+      {
+        "v0": 20070,
+        "_SearchIDHash": {
+          "_Hash": 1057839487
+        },
+        "_CategoryID": "KZN_SOLO",
+        "_TimeZoneType": "DAYTIME",
+        "_EventStageItemList": [
+          {
+            "_SubEventID": 0,
+            "_StageID": "es984",
+            "_IsFirstDraw": true
+          }
+        ],
+        "_IngameStageItemList": [],
+        "_BattleStageItemList": [],
+        "_DiffSpaceStageItemList": [],
+        "_SubEventItemList": [
+          {
+            "_SubEventID": 0,
+            "_CutFrameData": [
+              0,
+              344
+            ],
+            "_ActorItemList": [
+              {
+                "_EventNameHash": {
+                  "_Hash": 3133722609
+                },
+                "_ActorTransformData": {
+                  "_StartPos": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "_StartRot": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                }
+              },
+              {
+                "_EventNameHash": {
+                  "_Hash": 1056028259
+                },
+                "_ActorTransformData": {
+                  "_StartPos": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "_StartRot": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                }
+              }
+            ],
+            "_CameraData": {
+              "_FadeTimeStart": 0.0,
+              "_FadeTimeEnd": 0.0,
+              "_StartCameraParam": {
+                "_Pos": [
+                  6.6472039222717285,
+                  34.01300048828125,
+                  -85.5156021118164,
+                  0.0
+                ],
+                "_Rot": [
+                  0.08159545063972473,
+                  0.1285887509584427,
+                  -0.062279872596263885,
+                  0.9863712787628174
+                ],
+                "_Fov": 0.9500215649604797,
+                "_LookAtDistance": 0.0,
+                "_LookAtPosition": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "_EmTransformData": [],
+            "_GimmickInfoList": [],
+            "_ManualReferencePos": [],
+            "_PreloadPos": [],
+            "_FoliageReferencePos": [],
+            "_CollisionReferencePos": [],
+            "_DemoTextureList": [],
+            "_IsPictureDemo": false,
+            "_CutListData": {
+              "extern_path": "GameDesign/Event/kzn/kzn0070/kzn0070_00/kzn0070_00_CutData.user"
+            }
+          }
+        ],
+        "_FlowItemList": [
+          {
+            "_FlowID": 0,
+            "_SubEventIDList": [
+              0
+            ]
+          }
+        ],
+        "_MainItem": {
+          "_IsDisableStartFSM": false,
+          "_IsDisableEndFSM": false,
+          "_MainStoryFlag": "INVALID",
+          "_IsMovie": false,
+          "_IsRepeatable": false,
+          "_IsTitle": false,
+          "_IsPlayable": false,
+          "_IsBattleTransition": false,
+          "_IsSeamlessIn": false,
+          "_IsSeamlessOut": false,
+          "_IsPLFemaleMotion": true,
+          "_IsNextWalkTutorial": false,
+          "_IsNextFlyTutorial": false,
+          "_IsInitialEquip": false,
+          "_IsNotOpenGUI": false,
+          "_SkipPointFrame": [],
+          "_IsNotForCutSceneAction": false,
+          "_ActorItemList": [
+            {
+              "_CommentIDHash": {
+                "_Hash": 2180083513
+              },
+              "_ActorIDNameHash": {
+                "_Hash": 1716413449
+              },
+              "_EventNameHash": {
+                "_Hash": 1056028259
+              },
+              "_TagNameHash": {
+                "_Hash": 0
+              },
+              "_MotionConnectBank": {},
+              "_UniqueActorEventFlag": {
+                "_Value": [],
+                "_MaxElement": 32
+              },
+              "_ActorType": "Player",
+              "_ActorID": 0,
+              "_BindTargetID_Serializable": {
+                "_Value": "TARGET_0"
+              },
+              "_IsBind": false,
+              "_IsNotPrefabSize": false,
+              "_Size": [
+                1.0,
+                1.0,
+                1.0,
+                0.0
+              ],
+              "_IsBaby": false,
+              "_IsMultiInstanceMesh": false,
+              "_SeamlessIn": false,
+              "_SeamlessOut": false,
+              "_DisableSeamlessIn": false,
+              "_DisableSeamlessOut": false,
+              "_EnableAnotherSeamlessIn": false,
+              "_ContextID": "00000000-0000-0000-0000-000000000000",
+              "_CurrentGuid": "7d152ee9-ce9c-47ea-b186-eb6cfd8664fc\u0000",
+              "_PrevGuid": "\u0000",
+              "_ParentCharaResourceIDHash": {
+                "_Hash": 2180083513
+              }
+            },
+            {
+              "_CommentIDHash": {
+                "_Hash": 0
+              },
+              "_ActorIDNameHash": {
+                "_Hash": 1113821093
+              },
+              "_EventNameHash": {
+                "_Hash": 3133722609
+              },
+              "_TagNameHash": {
+                "_Hash": 0
+              },
+              "_MotionConnectBank": {},
+              "_UniqueActorEventFlag": {
+                "_Value": [],
+                "_MaxElement": 32
+              },
+              "_ActorType": "Otomon",
+              "_ActorID": 0,
+              "_BindTargetID_Serializable": {
+                "_Value": "TARGET_0"
+              },
+              "_IsBind": false,
+              "_IsNotPrefabSize": false,
+              "_Size": [
+                0.5199999809265137,
+                0.5199999809265137,
+                0.5199999809265137,
+                0.0
+              ],
+              "_IsBaby": false,
+              "_IsMultiInstanceMesh": false,
+              "_SeamlessIn": false,
+              "_SeamlessOut": false,
+              "_DisableSeamlessIn": false,
+              "_DisableSeamlessOut": false,
+              "_EnableAnotherSeamlessIn": false,
+              "_ContextID": "00000000-0000-0000-0000-000000000000",
+              "_CurrentGuid": "48c2929e-a699-4d7b-837a-d1e13bbd55b6\u0000",
+              "_PrevGuid": "\u0000",
+              "_ParentCharaResourceIDHash": {
+                "_Hash": 2180083513
+              }
+            }
+          ],
+          "_PauseTagFlags": 0,
+          "_EventStandbyData": {
+            "_IsTargetPosDisable": false,
+            "_IsTargetPosManual": false,
+            "_TargetPos": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_MotionList": "",
+            "_MotionID": -1,
+            "_EndType": "STAND",
+            "_MoveType": "WALK",
+            "_IsRotationFree": true,
+            "_IsEndPosAdjust": true,
+            "_EndPosAdjustTime": 0.0,
+            "_EndPosAdjustEaseType": "Linear",
+            "_MotionConnectBank": {},
+            "_TimeLimit": 0.0,
+            "_ArriveDist": 0.0,
+            "_StandbySkipDist": 0.0,
+            "_MotionConnectBankInEvent": {}
+          },
+          "_DeleteNpcList": [],
+          "_HideAccList": [],
+          "_InitialEquipPartner": [],
+          "_IsChangeFlowIdForFemale": false,
+          "_IsNotWaitCloseGUI": false,
+          "_IsSimpleLoadStage": false,
+          "_MovieList": [],
+          "_PreOpenGUIList": [],
+          "_CloseGUIList": [],
+          "_FadeEnableSecond": 0
+        },
+        "_SubCameraMainItem": {
+          "_SubCameraInfo": []
+        }
+      }
+    ]
+  }
+}

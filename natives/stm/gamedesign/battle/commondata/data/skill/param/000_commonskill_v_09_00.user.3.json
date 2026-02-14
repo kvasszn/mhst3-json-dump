@@ -1,0 +1,968 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.SkillParam"
+    ],
+    "rsz": [
+      {
+        "_SkillParamInfoList": [
+          {
+            "_SkillGuid": "7e24f374-4a8b-48e8-911a-803e3fde3824",
+            "_Category": "COMMON",
+            "_Name": "f07cf2c6-2bbd-4d4e-a026-d740177450ed",
+            "_Explain": "9383c1c7-a15f-4b6f-abbd-64fc4913e047",
+            "_IsDispSkillBanner": false,
+            "_IsIgnoreCountSkill": false,
+            "_StaminaCost": 0.0,
+            "_KinshipGainGauge": 0.0,
+            "_Target": "SKL_TARGET_SINGLE_OPPONENT",
+            "_PermissionThreeWayInfo": {
+              "_PermissionType": "THREE_WAY"
+            },
+            "_SkillIconType": "THREEWAY",
+            "_SkillSpeed": "SKILL_SPEED_CHARA",
+            "_AccuracyRate": 100,
+            "_IsSureHit": false,
+            "_IsCritical": true,
+            "_CriticalAddRate": 0,
+            "_ItemCutType": "NONE",
+            "_NeedChargeLevel": 0,
+            "_NeedUnderChargeLevel": 0,
+            "_UseCondFlagBit": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[0]",
+            "_MainCategoryForAI": "DAMAGE",
+            "_SubCategoryBit": {
+              "_Value": "DAMAGE"
+            },
+            "_EffectTypeForAI": "INVALID",
+            "_IsBreath": false,
+            "_SkillKindParamList": [
+              {
+                "_KindType": "SKL_KIND_DAMAGE",
+                "_DamageType": "SKL_DAMAGE_NORMAL",
+                "_DamageSubTypeBit": {
+                  "_Value": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[0]"
+                },
+                "_HealType": "INVALID",
+                "_SetStatusType": "INVALID",
+                "_SetStatusSubTypeBit": {
+                  "_Value": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[0]"
+                },
+                "_ResetStatusType": "INVALID",
+                "_TargetType": "SKL_TARGET_SINGLE_OPPONENT",
+                "_HpDamageRate": 50,
+                "_StaminaDamageRate": 0,
+                "_StaminaHealRate": 0.0,
+                "_ElementType": {
+                  "_Value": "ELEM_ATTR_TYPE_GOOD"
+                },
+                "_IsIgnoreDef": false,
+                "_GeneralParam_Overlaid": {
+                  "_Type": "NormalAtk",
+                  "_GenParam01": 0,
+                  "_GenParam02": 0
+                },
+                "_GeneralParam_StatusKiller": {
+                  "_GenParam01": 0,
+                  "_GenParam02": "Param02_01",
+                  "_GenParam03": "Param03_01",
+                  "_TargetStatus": [
+                    {
+                      "_OnStatusType": {
+                        "_Value": "SKL_STATUS_NONE"
+                      },
+                      "_ActProb": 0,
+                      "_Rank": 1,
+                      "_ActAddTurn": 0,
+                      "_IsAddRank": false,
+                      "_OffStatusType": {
+                        "_Value": "SKL_STATUS_NONE"
+                      }
+                    },
+                    {
+                      "_OnStatusType": {
+                        "_Value": "SKL_STATUS_NONE"
+                      },
+                      "_ActProb": 0,
+                      "_Rank": 1,
+                      "_ActAddTurn": 0,
+                      "_IsAddRank": false,
+                      "_OffStatusType": {
+                        "_Value": "SKL_STATUS_NONE"
+                      }
+                    },
+                    {
+                      "_OnStatusType": {
+                        "_Value": "SKL_STATUS_NONE"
+                      },
+                      "_ActProb": 0,
+                      "_Rank": 1,
+                      "_ActAddTurn": 0,
+                      "_IsAddRank": false,
+                      "_OffStatusType": {
+                        "_Value": "SKL_STATUS_NONE"
+                      }
+                    }
+                  ]
+                },
+                "_GeneralParam_PartsKiller": {
+                  "_GenParam01": 0
+                },
+                "_GeneralParam_WeaponGauge": {
+                  "DamageRateList": [
+                    {
+                      "HpDamageRate": 100,
+                      "StaminaDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100,
+                      "StaminaDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100,
+                      "StaminaDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100,
+                      "StaminaDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100,
+                      "StaminaDamageRate": 100
+                    }
+                  ]
+                },
+                "_GeneralParam_SelfDamage": {
+                  "_GenParam01": 0
+                },
+                "_GeneralParam_Revenge": [],
+                "_GeneralParamInfo_Absorp": {
+                  "_GenParam01": 0
+                },
+                "_GeneralParam_PartsCount": {
+                  "DamageRateList": [
+                    {
+                      "HpDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100
+                    }
+                  ]
+                },
+                "_GeneralParamInfo_FriendNum": {
+                  "_GenParam01": 100,
+                  "_GenParam02": 100,
+                  "_GenParam03": 100
+                },
+                "_SetStatusInfo": [
+                  {
+                    "_OnStatusType": {
+                      "_Value": "SKL_STATUS_NONE"
+                    },
+                    "_ActProb": 0,
+                    "_Rank": 1,
+                    "_ActAddTurn": 0,
+                    "_IsAddRank": false,
+                    "_OffStatusType": {
+                      "_Value": "SKL_STATUS_NONE"
+                    }
+                  },
+                  {
+                    "_OnStatusType": {
+                      "_Value": "SKL_STATUS_NONE"
+                    },
+                    "_ActProb": 0,
+                    "_Rank": 1,
+                    "_ActAddTurn": 0,
+                    "_IsAddRank": false,
+                    "_OffStatusType": {
+                      "_Value": "SKL_STATUS_NONE"
+                    }
+                  },
+                  {
+                    "_OnStatusType": {
+                      "_Value": "SKL_STATUS_NONE"
+                    },
+                    "_ActProb": 0,
+                    "_Rank": 1,
+                    "_ActAddTurn": 0,
+                    "_IsAddRank": false,
+                    "_OffStatusType": {
+                      "_Value": "SKL_STATUS_NONE"
+                    }
+                  }
+                ],
+                "_SetStatusLotCount": -1,
+                "_ResetStatusAllProb": 0,
+                "_IsReaction": false,
+                "_SetStatusInfoEx": [],
+                "_GeneralParam_Detonation": {
+                  "_GenParam01": 0,
+                  "_GenParam02": "Param02_01"
+                },
+                "_GeneralParam_GaugeCtrl": [],
+                "_MorphChangeInfo": {
+                  "_MorphChangeID": "ID_BTL_MORPH_CHG_NONE",
+                  "_MorphVisualID": "ID_MORPH_VISUAL_NONE"
+                },
+                "_CounterSkillInfo": {
+                  "_CounterSkill": []
+                },
+                "_AddPerformSkillInfo": {
+                  "_PerformType": "PrePerform",
+                  "_SkillKind": "NONE",
+                  "_SkillInfo": []
+                },
+                "_SetBottleInfo": {
+                  "_BottleType": "INVALID"
+                },
+                "_GeneralParam_ChangeStatusLevel": {
+                  "_GenParam01": "Param01_01",
+                  "_GenParam02": "Param02_01",
+                  "_GenParam03": 1
+                },
+                "_GeneralParam_StatusExtension": {
+                  "_GenParam01": "Param01_01",
+                  "_GenParam02": 0
+                },
+                "_PartsRevivalInfo": [],
+                "_ResonanceKindInfo": {
+                  "_SelfMorphChangeID": "ID_BTL_MORPH_CHG_NONE",
+                  "_OtherMorphChangeID": "ID_BTL_MORPH_CHG_NONE"
+                }
+              }
+            ]
+          },
+          {
+            "_SkillGuid": "12893fe7-e06d-4595-ab9d-ef6a10b2c573",
+            "_Category": "COMMON",
+            "_Name": "4f427c5d-a7e7-4598-8ea8-19ab5b8274c5",
+            "_Explain": "4e39dd16-13e0-455a-9750-ff3255cfe196",
+            "_IsDispSkillBanner": true,
+            "_IsIgnoreCountSkill": false,
+            "_StaminaCost": 0.0,
+            "_KinshipGainGauge": 0.0,
+            "_Target": "SKL_TARGET_SINGLE_OPPONENT",
+            "_PermissionThreeWayInfo": {
+              "_PermissionType": "NONE"
+            },
+            "_SkillIconType": "THREEWAY",
+            "_SkillSpeed": "SKILL_SPEED_CHARA",
+            "_AccuracyRate": 100,
+            "_IsSureHit": false,
+            "_IsCritical": true,
+            "_CriticalAddRate": 0,
+            "_ItemCutType": "NONE",
+            "_NeedChargeLevel": 0,
+            "_NeedUnderChargeLevel": 0,
+            "_UseCondFlagBit": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[0]",
+            "_MainCategoryForAI": "DAMAGE",
+            "_SubCategoryBit": {
+              "_Value": "DAMAGE"
+            },
+            "_EffectTypeForAI": "INVALID",
+            "_IsBreath": false,
+            "_SkillKindParamList": [
+              {
+                "_KindType": "SKL_KIND_DAMAGE",
+                "_DamageType": "SKL_DAMAGE_NORMAL",
+                "_DamageSubTypeBit": {
+                  "_Value": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[0]"
+                },
+                "_HealType": "INVALID",
+                "_SetStatusType": "INVALID",
+                "_SetStatusSubTypeBit": {
+                  "_Value": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[0]"
+                },
+                "_ResetStatusType": "INVALID",
+                "_TargetType": "SKL_TARGET_SINGLE_OPPONENT",
+                "_HpDamageRate": 50,
+                "_StaminaDamageRate": 0,
+                "_StaminaHealRate": 0.0,
+                "_ElementType": {
+                  "_Value": "ELEM_ATTR_TYPE_GOOD"
+                },
+                "_IsIgnoreDef": false,
+                "_GeneralParam_Overlaid": {
+                  "_Type": "NormalAtk",
+                  "_GenParam01": 0,
+                  "_GenParam02": 0
+                },
+                "_GeneralParam_StatusKiller": {
+                  "_GenParam01": 0,
+                  "_GenParam02": "Param02_01",
+                  "_GenParam03": "Param03_01",
+                  "_TargetStatus": [
+                    {
+                      "_OnStatusType": {
+                        "_Value": "SKL_STATUS_NONE"
+                      },
+                      "_ActProb": 0,
+                      "_Rank": 1,
+                      "_ActAddTurn": 0,
+                      "_IsAddRank": false,
+                      "_OffStatusType": {
+                        "_Value": "SKL_STATUS_NONE"
+                      }
+                    },
+                    {
+                      "_OnStatusType": {
+                        "_Value": "SKL_STATUS_NONE"
+                      },
+                      "_ActProb": 0,
+                      "_Rank": 1,
+                      "_ActAddTurn": 0,
+                      "_IsAddRank": false,
+                      "_OffStatusType": {
+                        "_Value": "SKL_STATUS_NONE"
+                      }
+                    },
+                    {
+                      "_OnStatusType": {
+                        "_Value": "SKL_STATUS_NONE"
+                      },
+                      "_ActProb": 0,
+                      "_Rank": 1,
+                      "_ActAddTurn": 0,
+                      "_IsAddRank": false,
+                      "_OffStatusType": {
+                        "_Value": "SKL_STATUS_NONE"
+                      }
+                    }
+                  ]
+                },
+                "_GeneralParam_PartsKiller": {
+                  "_GenParam01": 0
+                },
+                "_GeneralParam_WeaponGauge": {
+                  "DamageRateList": [
+                    {
+                      "HpDamageRate": 100,
+                      "StaminaDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100,
+                      "StaminaDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100,
+                      "StaminaDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100,
+                      "StaminaDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100,
+                      "StaminaDamageRate": 100
+                    }
+                  ]
+                },
+                "_GeneralParam_SelfDamage": {
+                  "_GenParam01": 0
+                },
+                "_GeneralParam_Revenge": [],
+                "_GeneralParamInfo_Absorp": {
+                  "_GenParam01": 0
+                },
+                "_GeneralParam_PartsCount": {
+                  "DamageRateList": [
+                    {
+                      "HpDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100
+                    }
+                  ]
+                },
+                "_GeneralParamInfo_FriendNum": {
+                  "_GenParam01": 100,
+                  "_GenParam02": 100,
+                  "_GenParam03": 100
+                },
+                "_SetStatusInfo": [
+                  {
+                    "_OnStatusType": {
+                      "_Value": "SKL_STATUS_NONE"
+                    },
+                    "_ActProb": 0,
+                    "_Rank": 1,
+                    "_ActAddTurn": 0,
+                    "_IsAddRank": false,
+                    "_OffStatusType": {
+                      "_Value": "SKL_STATUS_NONE"
+                    }
+                  },
+                  {
+                    "_OnStatusType": {
+                      "_Value": "SKL_STATUS_NONE"
+                    },
+                    "_ActProb": 0,
+                    "_Rank": 1,
+                    "_ActAddTurn": 0,
+                    "_IsAddRank": false,
+                    "_OffStatusType": {
+                      "_Value": "SKL_STATUS_NONE"
+                    }
+                  },
+                  {
+                    "_OnStatusType": {
+                      "_Value": "SKL_STATUS_NONE"
+                    },
+                    "_ActProb": 0,
+                    "_Rank": 1,
+                    "_ActAddTurn": 0,
+                    "_IsAddRank": false,
+                    "_OffStatusType": {
+                      "_Value": "SKL_STATUS_NONE"
+                    }
+                  }
+                ],
+                "_SetStatusLotCount": -1,
+                "_ResetStatusAllProb": 0,
+                "_IsReaction": false,
+                "_SetStatusInfoEx": [],
+                "_GeneralParam_Detonation": {
+                  "_GenParam01": 0,
+                  "_GenParam02": "Param02_01"
+                },
+                "_GeneralParam_GaugeCtrl": [],
+                "_MorphChangeInfo": {
+                  "_MorphChangeID": "ID_BTL_MORPH_CHG_NONE",
+                  "_MorphVisualID": "ID_MORPH_VISUAL_NONE"
+                },
+                "_CounterSkillInfo": {
+                  "_CounterSkill": []
+                },
+                "_AddPerformSkillInfo": {
+                  "_PerformType": "PrePerform",
+                  "_SkillKind": "NONE",
+                  "_SkillInfo": []
+                },
+                "_SetBottleInfo": {
+                  "_BottleType": "INVALID"
+                },
+                "_GeneralParam_ChangeStatusLevel": {
+                  "_GenParam01": "Param01_01",
+                  "_GenParam02": "Param02_01",
+                  "_GenParam03": 1
+                },
+                "_GeneralParam_StatusExtension": {
+                  "_GenParam01": "Param01_01",
+                  "_GenParam02": 0
+                },
+                "_PartsRevivalInfo": [],
+                "_ResonanceKindInfo": {
+                  "_SelfMorphChangeID": "ID_BTL_MORPH_CHG_NONE",
+                  "_OtherMorphChangeID": "ID_BTL_MORPH_CHG_NONE"
+                }
+              }
+            ]
+          },
+          {
+            "_SkillGuid": "a4ac248d-643c-4990-9887-10d5f5e5e788",
+            "_Category": "COMMON",
+            "_Name": "06c7e6aa-b348-403c-b524-5da7a8a90404",
+            "_Explain": "5bc04555-bff1-4738-a316-6559babeecac",
+            "_IsDispSkillBanner": true,
+            "_IsIgnoreCountSkill": false,
+            "_StaminaCost": 0.0,
+            "_KinshipGainGauge": 0.0,
+            "_Target": "SKL_TARGET_SINGLE_OPPONENT",
+            "_PermissionThreeWayInfo": {
+              "_PermissionType": "NONE"
+            },
+            "_SkillIconType": "THREEWAY",
+            "_SkillSpeed": "SKILL_SPEED_CHARA",
+            "_AccuracyRate": 100,
+            "_IsSureHit": false,
+            "_IsCritical": true,
+            "_CriticalAddRate": 0,
+            "_ItemCutType": "NONE",
+            "_NeedChargeLevel": 0,
+            "_NeedUnderChargeLevel": 0,
+            "_UseCondFlagBit": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[0]",
+            "_MainCategoryForAI": "DAMAGE",
+            "_SubCategoryBit": {
+              "_Value": "DAMAGE"
+            },
+            "_EffectTypeForAI": "INVALID",
+            "_IsBreath": false,
+            "_SkillKindParamList": [
+              {
+                "_KindType": "SKL_KIND_DAMAGE",
+                "_DamageType": "SKL_DAMAGE_NORMAL",
+                "_DamageSubTypeBit": {
+                  "_Value": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[0]"
+                },
+                "_HealType": "INVALID",
+                "_SetStatusType": "INVALID",
+                "_SetStatusSubTypeBit": {
+                  "_Value": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[0]"
+                },
+                "_ResetStatusType": "INVALID",
+                "_TargetType": "SKL_TARGET_SINGLE_OPPONENT",
+                "_HpDamageRate": 50,
+                "_StaminaDamageRate": 0,
+                "_StaminaHealRate": 0.0,
+                "_ElementType": {
+                  "_Value": "ELEM_ATTR_TYPE_GOOD"
+                },
+                "_IsIgnoreDef": false,
+                "_GeneralParam_Overlaid": {
+                  "_Type": "NormalAtk",
+                  "_GenParam01": 0,
+                  "_GenParam02": 0
+                },
+                "_GeneralParam_StatusKiller": {
+                  "_GenParam01": 0,
+                  "_GenParam02": "Param02_01",
+                  "_GenParam03": "Param03_01",
+                  "_TargetStatus": [
+                    {
+                      "_OnStatusType": {
+                        "_Value": "SKL_STATUS_NONE"
+                      },
+                      "_ActProb": 0,
+                      "_Rank": 1,
+                      "_ActAddTurn": 0,
+                      "_IsAddRank": false,
+                      "_OffStatusType": {
+                        "_Value": "SKL_STATUS_NONE"
+                      }
+                    },
+                    {
+                      "_OnStatusType": {
+                        "_Value": "SKL_STATUS_NONE"
+                      },
+                      "_ActProb": 0,
+                      "_Rank": 1,
+                      "_ActAddTurn": 0,
+                      "_IsAddRank": false,
+                      "_OffStatusType": {
+                        "_Value": "SKL_STATUS_NONE"
+                      }
+                    },
+                    {
+                      "_OnStatusType": {
+                        "_Value": "SKL_STATUS_NONE"
+                      },
+                      "_ActProb": 0,
+                      "_Rank": 1,
+                      "_ActAddTurn": 0,
+                      "_IsAddRank": false,
+                      "_OffStatusType": {
+                        "_Value": "SKL_STATUS_NONE"
+                      }
+                    }
+                  ]
+                },
+                "_GeneralParam_PartsKiller": {
+                  "_GenParam01": 0
+                },
+                "_GeneralParam_WeaponGauge": {
+                  "DamageRateList": [
+                    {
+                      "HpDamageRate": 100,
+                      "StaminaDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100,
+                      "StaminaDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100,
+                      "StaminaDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100,
+                      "StaminaDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100,
+                      "StaminaDamageRate": 100
+                    }
+                  ]
+                },
+                "_GeneralParam_SelfDamage": {
+                  "_GenParam01": 0
+                },
+                "_GeneralParam_Revenge": [],
+                "_GeneralParamInfo_Absorp": {
+                  "_GenParam01": 0
+                },
+                "_GeneralParam_PartsCount": {
+                  "DamageRateList": [
+                    {
+                      "HpDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100
+                    }
+                  ]
+                },
+                "_GeneralParamInfo_FriendNum": {
+                  "_GenParam01": 100,
+                  "_GenParam02": 100,
+                  "_GenParam03": 100
+                },
+                "_SetStatusInfo": [
+                  {
+                    "_OnStatusType": {
+                      "_Value": "SKL_STATUS_NONE"
+                    },
+                    "_ActProb": 0,
+                    "_Rank": 1,
+                    "_ActAddTurn": 0,
+                    "_IsAddRank": false,
+                    "_OffStatusType": {
+                      "_Value": "SKL_STATUS_NONE"
+                    }
+                  },
+                  {
+                    "_OnStatusType": {
+                      "_Value": "SKL_STATUS_NONE"
+                    },
+                    "_ActProb": 0,
+                    "_Rank": 1,
+                    "_ActAddTurn": 0,
+                    "_IsAddRank": false,
+                    "_OffStatusType": {
+                      "_Value": "SKL_STATUS_NONE"
+                    }
+                  },
+                  {
+                    "_OnStatusType": {
+                      "_Value": "SKL_STATUS_NONE"
+                    },
+                    "_ActProb": 0,
+                    "_Rank": 1,
+                    "_ActAddTurn": 0,
+                    "_IsAddRank": false,
+                    "_OffStatusType": {
+                      "_Value": "SKL_STATUS_NONE"
+                    }
+                  }
+                ],
+                "_SetStatusLotCount": -1,
+                "_ResetStatusAllProb": 0,
+                "_IsReaction": false,
+                "_SetStatusInfoEx": [],
+                "_GeneralParam_Detonation": {
+                  "_GenParam01": 0,
+                  "_GenParam02": "Param02_01"
+                },
+                "_GeneralParam_GaugeCtrl": [],
+                "_MorphChangeInfo": {
+                  "_MorphChangeID": "ID_BTL_MORPH_CHG_NONE",
+                  "_MorphVisualID": "ID_MORPH_VISUAL_NONE"
+                },
+                "_CounterSkillInfo": {
+                  "_CounterSkill": []
+                },
+                "_AddPerformSkillInfo": {
+                  "_PerformType": "PrePerform",
+                  "_SkillKind": "NONE",
+                  "_SkillInfo": []
+                },
+                "_SetBottleInfo": {
+                  "_BottleType": "INVALID"
+                },
+                "_GeneralParam_ChangeStatusLevel": {
+                  "_GenParam01": "Param01_01",
+                  "_GenParam02": "Param02_01",
+                  "_GenParam03": 1
+                },
+                "_GeneralParam_StatusExtension": {
+                  "_GenParam01": "Param01_01",
+                  "_GenParam02": 0
+                },
+                "_PartsRevivalInfo": [],
+                "_ResonanceKindInfo": {
+                  "_SelfMorphChangeID": "ID_BTL_MORPH_CHG_NONE",
+                  "_OtherMorphChangeID": "ID_BTL_MORPH_CHG_NONE"
+                }
+              }
+            ]
+          },
+          {
+            "_SkillGuid": "50d98a70-a243-4ca1-bf3c-17731de534da",
+            "_Category": "COMMON",
+            "_Name": "3c7f02b9-2a33-4c1b-858e-cf4b857cd7a6",
+            "_Explain": "0b5b53e9-1cf8-47cc-8ee5-75842f3df057",
+            "_IsDispSkillBanner": true,
+            "_IsIgnoreCountSkill": false,
+            "_StaminaCost": 0.0,
+            "_KinshipGainGauge": 0.0,
+            "_Target": "SKL_TARGET_SINGLE_OPPONENT",
+            "_PermissionThreeWayInfo": {
+              "_PermissionType": "NONE"
+            },
+            "_SkillIconType": "THREEWAY",
+            "_SkillSpeed": "SKILL_SPEED_CHARA",
+            "_AccuracyRate": 100,
+            "_IsSureHit": false,
+            "_IsCritical": true,
+            "_CriticalAddRate": 0,
+            "_ItemCutType": "NONE",
+            "_NeedChargeLevel": 0,
+            "_NeedUnderChargeLevel": 0,
+            "_UseCondFlagBit": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[0]",
+            "_MainCategoryForAI": "DAMAGE",
+            "_SubCategoryBit": {
+              "_Value": "DAMAGE"
+            },
+            "_EffectTypeForAI": "INVALID",
+            "_IsBreath": false,
+            "_SkillKindParamList": [
+              {
+                "_KindType": "SKL_KIND_DAMAGE",
+                "_DamageType": "SKL_DAMAGE_NORMAL",
+                "_DamageSubTypeBit": {
+                  "_Value": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[0]"
+                },
+                "_HealType": "INVALID",
+                "_SetStatusType": "INVALID",
+                "_SetStatusSubTypeBit": {
+                  "_Value": "NULL_BIT_ENUM_OR_COULD_NOT_FIND[0]"
+                },
+                "_ResetStatusType": "INVALID",
+                "_TargetType": "SKL_TARGET_SINGLE_OPPONENT",
+                "_HpDamageRate": 50,
+                "_StaminaDamageRate": 0,
+                "_StaminaHealRate": 0.0,
+                "_ElementType": {
+                  "_Value": "ELEM_ATTR_TYPE_GOOD"
+                },
+                "_IsIgnoreDef": false,
+                "_GeneralParam_Overlaid": {
+                  "_Type": "NormalAtk",
+                  "_GenParam01": 0,
+                  "_GenParam02": 0
+                },
+                "_GeneralParam_StatusKiller": {
+                  "_GenParam01": 0,
+                  "_GenParam02": "Param02_01",
+                  "_GenParam03": "Param03_01",
+                  "_TargetStatus": [
+                    {
+                      "_OnStatusType": {
+                        "_Value": "SKL_STATUS_NONE"
+                      },
+                      "_ActProb": 0,
+                      "_Rank": 1,
+                      "_ActAddTurn": 0,
+                      "_IsAddRank": false,
+                      "_OffStatusType": {
+                        "_Value": "SKL_STATUS_NONE"
+                      }
+                    },
+                    {
+                      "_OnStatusType": {
+                        "_Value": "SKL_STATUS_NONE"
+                      },
+                      "_ActProb": 0,
+                      "_Rank": 1,
+                      "_ActAddTurn": 0,
+                      "_IsAddRank": false,
+                      "_OffStatusType": {
+                        "_Value": "SKL_STATUS_NONE"
+                      }
+                    },
+                    {
+                      "_OnStatusType": {
+                        "_Value": "SKL_STATUS_NONE"
+                      },
+                      "_ActProb": 0,
+                      "_Rank": 1,
+                      "_ActAddTurn": 0,
+                      "_IsAddRank": false,
+                      "_OffStatusType": {
+                        "_Value": "SKL_STATUS_NONE"
+                      }
+                    }
+                  ]
+                },
+                "_GeneralParam_PartsKiller": {
+                  "_GenParam01": 0
+                },
+                "_GeneralParam_WeaponGauge": {
+                  "DamageRateList": [
+                    {
+                      "HpDamageRate": 100,
+                      "StaminaDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100,
+                      "StaminaDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100,
+                      "StaminaDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100,
+                      "StaminaDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100,
+                      "StaminaDamageRate": 100
+                    }
+                  ]
+                },
+                "_GeneralParam_SelfDamage": {
+                  "_GenParam01": 0
+                },
+                "_GeneralParam_Revenge": [],
+                "_GeneralParamInfo_Absorp": {
+                  "_GenParam01": 0
+                },
+                "_GeneralParam_PartsCount": {
+                  "DamageRateList": [
+                    {
+                      "HpDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100
+                    },
+                    {
+                      "HpDamageRate": 100
+                    }
+                  ]
+                },
+                "_GeneralParamInfo_FriendNum": {
+                  "_GenParam01": 100,
+                  "_GenParam02": 100,
+                  "_GenParam03": 100
+                },
+                "_SetStatusInfo": [
+                  {
+                    "_OnStatusType": {
+                      "_Value": "SKL_STATUS_NONE"
+                    },
+                    "_ActProb": 0,
+                    "_Rank": 1,
+                    "_ActAddTurn": 0,
+                    "_IsAddRank": false,
+                    "_OffStatusType": {
+                      "_Value": "SKL_STATUS_NONE"
+                    }
+                  },
+                  {
+                    "_OnStatusType": {
+                      "_Value": "SKL_STATUS_NONE"
+                    },
+                    "_ActProb": 0,
+                    "_Rank": 1,
+                    "_ActAddTurn": 0,
+                    "_IsAddRank": false,
+                    "_OffStatusType": {
+                      "_Value": "SKL_STATUS_NONE"
+                    }
+                  },
+                  {
+                    "_OnStatusType": {
+                      "_Value": "SKL_STATUS_NONE"
+                    },
+                    "_ActProb": 0,
+                    "_Rank": 1,
+                    "_ActAddTurn": 0,
+                    "_IsAddRank": false,
+                    "_OffStatusType": {
+                      "_Value": "SKL_STATUS_NONE"
+                    }
+                  }
+                ],
+                "_SetStatusLotCount": -1,
+                "_ResetStatusAllProb": 0,
+                "_IsReaction": false,
+                "_SetStatusInfoEx": [],
+                "_GeneralParam_Detonation": {
+                  "_GenParam01": 0,
+                  "_GenParam02": "Param02_01"
+                },
+                "_GeneralParam_GaugeCtrl": [],
+                "_MorphChangeInfo": {
+                  "_MorphChangeID": "ID_BTL_MORPH_CHG_NONE",
+                  "_MorphVisualID": "ID_MORPH_VISUAL_NONE"
+                },
+                "_CounterSkillInfo": {
+                  "_CounterSkill": []
+                },
+                "_AddPerformSkillInfo": {
+                  "_PerformType": "PrePerform",
+                  "_SkillKind": "NONE",
+                  "_SkillInfo": []
+                },
+                "_SetBottleInfo": {
+                  "_BottleType": "INVALID"
+                },
+                "_GeneralParam_ChangeStatusLevel": {
+                  "_GenParam01": "Param01_01",
+                  "_GenParam02": "Param02_01",
+                  "_GenParam03": 1
+                },
+                "_GeneralParam_StatusExtension": {
+                  "_GenParam01": "Param01_01",
+                  "_GenParam02": 0
+                },
+                "_PartsRevivalInfo": [],
+                "_ResonanceKindInfo": {
+                  "_SelfMorphChangeID": "ID_BTL_MORPH_CHG_NONE",
+                  "_OtherMorphChangeID": "ID_BTL_MORPH_CHG_NONE"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

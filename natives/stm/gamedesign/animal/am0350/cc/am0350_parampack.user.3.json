@@ -1,0 +1,81 @@
+{
+  "resource_names": [
+    "Art/Motion/04_EnvironmentCreature/ec350/ec350_f_bank.motbank"
+  ],
+  "children": [
+    {
+      "hash": 4121874154,
+      "name": "Art/Motion/04_EnvironmentCreature/ec350/ec350_f_bank_meb.user"
+    },
+    {
+      "hash": 3607999196,
+      "name": "Art/Motion/04_EnvironmentCreature/ec350/ec350_f_bank_mcb.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Animal/Am0350/CC/ActionData/Am0350_ActionParam_General.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Animal/Am0350/CC/ActionData/Am0350ActionID_General.user"
+    },
+    {
+      "hash": 4035315441,
+      "name": "GameDesign/Animal/CommonData/AnimationLOD/WorldAnimalAnimationLod.user"
+    },
+    {
+      "hash": 598983579,
+      "name": "GameDesign/Animal/Am0350/CC/Am0350_BasicParam.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.WorldAnimalParamPack"
+    ],
+    "rsz": [
+      {
+        "_MotionBankAssetsList": [
+          {
+            "_MotionBank": "Art/Motion/04_EnvironmentCreature/ec350/ec350_f_bank.motbank\u0000",
+            "_MotionExtendBank": {
+              "extern_path": "Art/Motion/04_EnvironmentCreature/ec350/ec350_f_bank_meb.user"
+            },
+            "_MotionConnectBank": {
+              "extern_path": "Art/Motion/04_EnvironmentCreature/ec350/ec350_f_bank_mcb.user"
+            },
+            "_Order": 0
+          }
+        ],
+        "_JointGroup": {},
+        "_ActionDataSetHolder": {
+          "_DataSet_Base": [
+            {
+              "_Param": {
+                "extern_path": "GameDesign/Animal/Am0350/CC/ActionData/Am0350_ActionParam_General.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "extern_path": "GameDesign/Animal/Am0350/CC/ActionData/Am0350ActionID_General.user"
+                },
+                "_ExportGuid": "d39022ce-6a53-4bba-8d79-f79a431e0739"
+              }
+            }
+          ],
+          "_DataSet_Sub": []
+        },
+        "_DetectTerrainParam": {},
+        "_InertiaFbik": {},
+        "_FbikRigInfo": {},
+        "_SpeedTreeCollision": {},
+        "_WorldCharacterAnimationLodParam": {
+          "extern_path": "GameDesign/Animal/CommonData/AnimationLOD/WorldAnimalAnimationLod.user"
+        },
+        "_WorldAnimalBasicParam": {
+          "extern_path": "GameDesign/Animal/Am0350/CC/Am0350_BasicParam.user"
+        },
+        "_WorldAnimalRareParam": {}
+      }
+    ]
+  }
+}

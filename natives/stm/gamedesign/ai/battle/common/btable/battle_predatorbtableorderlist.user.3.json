@@ -1,0 +1,56 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "ace.btable.user_data.BTableOrderList"
+    ],
+    "rsz": [
+      {
+        "_OperatorFactories": [],
+        "_CommandFactories": [
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cSetPredatorHintMsg\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cSetPredatorHintMsgArg\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cSetSkillID_PredatorTrigger\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cSetSkillID_PredatorTriggerArg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil.cSelectSkillIDArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cChackPredatorTriggerSkillCount\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cChackPredatorTriggerSkillCountArg\u0000",
+            "_ArgumentSettingType": "ace.btable.cArgumentSettingNone\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cSetChargeSkillID_PredatorTrigger\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cSetChargeSkillID_PredatorTriggerArg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil.cSelectSkillIDArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cCheckPredatorHoneyNum\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cFloatValueArg\u0000",
+            "_ArgumentSettingType": "ace.btable.VariableArgSetting\u0000"
+          },
+          {
+            "_OrderType": "app.btable.Battle_CommonBTableCommand.cSetSkillID_2003v2\u0000",
+            "_ArgumentType": "app.btable.Battle_CommonBTableCommand.cSetSkillID_2003Arg\u0000",
+            "_ArgumentSettingType": "app.btable.AppBTableUtil.cSelectSkillIDArgSetting\u0000"
+          }
+        ],
+        "_OperatorHashList": [],
+        "_CommandHashList": [
+          6192611228917304229,
+          4302807466954480264,
+          5796061928666799108,
+          4553121580290791611,
+          5181877045197524468,
+          15292307095758345406
+        ]
+      }
+    ]
+  }
+}

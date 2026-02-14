@@ -1,0 +1,96 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.BattleCutMotionData"
+    ],
+    "rsz": [
+      {
+        "_MotionTrackList": [
+          {
+            "_CutId": 0,
+            "_Frame": 0.0,
+            "_SkipMotionFrame": 0,
+            "_MotionTypeFixedID": -471206400,
+            "_MotionBankID": 1,
+            "_MotionID": 36,
+            "_LoopMotionTypeFixedID": 465426592,
+            "_InitPos": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_InitRotY": 0.0,
+            "_IsLoop": false,
+            "_LoopStartFrame": 0,
+            "_LoopEndFrame": 0
+          },
+          {
+            "_CutId": 0,
+            "_Frame": 1.0,
+            "_SkipMotionFrame": 0,
+            "_MotionTypeFixedID": -471206400,
+            "_MotionBankID": 1,
+            "_MotionID": 36,
+            "_LoopMotionTypeFixedID": 465426592,
+            "_InitPos": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_InitRotY": 0.0,
+            "_IsLoop": false,
+            "_LoopStartFrame": 0,
+            "_LoopEndFrame": 0
+          }
+        ],
+        "_NpcCreateInfoList": [
+          {
+            "_CharaType": "CHARACTER_TYPE_PLAYER",
+            "_IsDummy": false,
+            "_PnID_Fixed": "INVALID",
+            "_WpType_Fixed": "GreatSword",
+            "_OtID_Fixed": "INVALID",
+            "_Party": "PARTY_UNKNOWN",
+            "_EnemyIndex": "CHARACTER_IDX_0",
+            "_SetType": "BBOX_OTHERS",
+            "_MotionBankID": 0,
+            "_MotionID": 120,
+            "_IsDirectTransform": true,
+            "_DirectPos": [
+              -2.0910239219665527,
+              0.0,
+              -2.765242099761963,
+              0.0
+            ],
+            "_DirectRotY": 0.0
+          },
+          {
+            "_CharaType": "CHARACTER_TYPE_PARTNER",
+            "_IsDummy": true,
+            "_PnID_Fixed": "PN101_20_002",
+            "_WpType_Fixed": "LongSword",
+            "_OtID_Fixed": "INVALID",
+            "_Party": "PARTY_UNKNOWN",
+            "_EnemyIndex": "CHARACTER_IDX_0",
+            "_SetType": "NONE",
+            "_MotionBankID": 0,
+            "_MotionID": 120,
+            "_IsDirectTransform": true,
+            "_DirectPos": [
+              -5.37385368347168,
+              0.0,
+              -3.576833724975586,
+              0.0
+            ],
+            "_DirectRotY": 40.0
+          }
+        ]
+      }
+    ]
+  }
+}

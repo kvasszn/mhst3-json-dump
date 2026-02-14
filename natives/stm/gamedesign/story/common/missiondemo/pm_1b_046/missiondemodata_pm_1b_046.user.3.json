@@ -1,0 +1,108 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1321977096,
+      "name": "GameDesign/Story/Common/MissionDemo/PM_1B_046/MissionCameraWorkData_PM_1B_046.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.MissionDemoData"
+    ],
+    "rsz": [
+      {
+        "_MissionDemoID": "PM_1B_046",
+        "_IsCreateAnimal": false,
+        "_PlayerSetting": {
+          "_Position": [
+            177.06678771972656,
+            206.4923858642578,
+            -162.20281982421875,
+            0.0
+          ],
+          "_Rotation": [
+            0.0,
+            -0.8637079000473022,
+            0.0,
+            -0.503993570804596
+          ],
+          "_IsKeepPosRot": false,
+          "_DisableLookAt": false
+        },
+        "_NpcSettings": [],
+        "_EnemySettings": [],
+        "_CameraWorkData": {
+          "extern_path": "GameDesign/Story/Common/MissionDemo/PM_1B_046/MissionCameraWorkData_PM_1B_046.user"
+        },
+        "_FirstCameraGroupGuid": "9616eda5-43ca-00d1-32e2-edf8d0c11275",
+        "_ActionSettings": [
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_WaitSecound": 2.0
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_MessageTextId": "8d9ed90b-a568-40e8-886a-cd4721688ace"
+                }
+              }
+            ]
+          },
+          {
+            "_DemoActionList": [
+              {
+                "_Action": {
+                  "_WaitSecound": 0.5
+                }
+              }
+            ]
+          }
+        ],
+        "_HighQualityGraphicsOBBs": [
+          {
+            "center": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "half_extents": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "orientation": [
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                189.08934020996094,
+                207.26950073242188,
+                -169.88052368164062,
+                1.0
+              ],
+              [
+                0.3499999940395355,
+                0.3499999940395355,
+                0.3499999940395355,
+                0.0
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,564 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Otomon/CommonData/ActionData/WorldOtomonActionID_General.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "ace.user_data.ActionParam"
+    ],
+    "rsz": [
+      {
+        "_ActionClassList": [
+          {
+            "v0": -1.0,
+            "v1": "NONE",
+            "v2": "NONE",
+            "v3": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
+            "v4": false,
+            "v5": "NONE"
+          },
+          {
+            "v0": -1.0,
+            "v1": "IDLE",
+            "v2": "IDLE",
+            "v3": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
+            "v4": false,
+            "v5": "NONE",
+            "_MoveToIdleRequireTime": {
+              "_RideValue": 0.07999999821186066,
+              "_AloneValue": 0.07999999821186066
+            }
+          },
+          {
+            "v0": -1.0,
+            "v1": "WALK",
+            "v2": "WALK",
+            "v3": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
+            "v4": true,
+            "v5": "MOVE",
+            "_Speed": {
+              "_RideValue": {
+                "_Type": "ACTUAL_SPEED",
+                "_KilometerPerHourParam": 6.0,
+                "_MotionSpeed": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "ACTUAL_SPEED",
+                "_KilometerPerHourParam": 6.0,
+                "_MotionSpeed": 1.0
+              }
+            },
+            "_RotWeightOnLoop": {
+              "_RideValue": 1.0,
+              "_AloneValue": 1.0
+            },
+            "_TurnDegreeThreshold": {
+              "_RideValue": 120.0,
+              "_AloneValue": 120.0
+            },
+            "_UseInitialSpeed": false,
+            "_InitialSpeed": {
+              "_RideValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              }
+            },
+            "_AccelerationTime": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_AccelerationEaseType": {
+              "_RideValue": "Linear",
+              "_AloneValue": "Linear"
+            }
+          },
+          {
+            "v0": -1.0,
+            "v1": "RUN",
+            "v2": "RUN",
+            "v3": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
+            "v4": true,
+            "v5": "MOVE",
+            "_Speed": {
+              "_RideValue": {
+                "_Type": "ACTUAL_SPEED",
+                "_KilometerPerHourParam": 58.0,
+                "_MotionSpeed": 0.75
+              },
+              "_AloneValue": {
+                "_Type": "ACTUAL_SPEED",
+                "_KilometerPerHourParam": 58.0,
+                "_MotionSpeed": 1.0
+              }
+            },
+            "_RotWeightOnLoop": {
+              "_RideValue": 8.0,
+              "_AloneValue": 5.0
+            },
+            "_TurnDegreeThreshold": {
+              "_RideValue": 160.0,
+              "_AloneValue": 225.0
+            },
+            "_UseInitialSpeed": false,
+            "_InitialSpeed": {
+              "_RideValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              }
+            },
+            "_AccelerationTime": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_AccelerationEaseType": {
+              "_RideValue": "Linear",
+              "_AloneValue": "Linear"
+            }
+          },
+          {
+            "v0": -1.0,
+            "v1": "DASH",
+            "v2": "DASH",
+            "v3": "59329d57-528a-4af7-90c2-75bf5fdc3f93",
+            "v4": true,
+            "v5": "MOVE",
+            "_Speed": {
+              "_RideValue": {
+                "_Type": "ACTUAL_SPEED",
+                "_KilometerPerHourParam": 78.0,
+                "_MotionSpeed": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "ACTUAL_SPEED",
+                "_KilometerPerHourParam": 78.0,
+                "_MotionSpeed": 1.0
+              }
+            },
+            "_RotWeightOnLoop": {
+              "_RideValue": 10.0,
+              "_AloneValue": 10.0
+            },
+            "_TurnDegreeThreshold": {
+              "_RideValue": 165.0,
+              "_AloneValue": 120.0
+            },
+            "_UseInitialSpeed": false,
+            "_InitialSpeed": {
+              "_RideValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              }
+            },
+            "_AccelerationTime": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_AccelerationEaseType": {
+              "_RideValue": "Linear",
+              "_AloneValue": "Linear"
+            },
+            "_EffectRequestDelay": {
+              "_RideValue": 0.10000000149011612,
+              "_AloneValue": -1.0
+            },
+            "_SSizeDashEffect": false
+          },
+          {
+            "v0": -1.0,
+            "v1": "DASH",
+            "v2": "DASH",
+            "v3": "59329d57-528a-4af7-90c2-75bf5fdc3f93",
+            "v4": true,
+            "v5": "MOVE",
+            "_Speed": {
+              "_RideValue": {
+                "_Type": "ACTUAL_SPEED",
+                "_KilometerPerHourParam": 70.0,
+                "_MotionSpeed": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "ACTUAL_SPEED",
+                "_KilometerPerHourParam": 70.0,
+                "_MotionSpeed": 1.0
+              }
+            },
+            "_RotWeightOnLoop": {
+              "_RideValue": 10.0,
+              "_AloneValue": 10.0
+            },
+            "_TurnDegreeThreshold": {
+              "_RideValue": 120.0,
+              "_AloneValue": 225.0
+            },
+            "_UseInitialSpeed": false,
+            "_InitialSpeed": {
+              "_RideValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              },
+              "_AloneValue": {
+                "_Type": "MOT_SPEED_RATE",
+                "_KilometerPerHourParam": 0.0,
+                "_MotionSpeed": 1.0
+              }
+            },
+            "_AccelerationTime": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_AccelerationEaseType": {
+              "_RideValue": "Linear",
+              "_AloneValue": "Linear"
+            },
+            "_EffectRequestDelay": {
+              "_RideValue": -1.0,
+              "_AloneValue": -1.0
+            },
+            "_SSizeDashEffect": false,
+            "_TransRate": {
+              "_RideValue": 1.5,
+              "_AloneValue": 1.5
+            }
+          },
+          {
+            "v0": -1.0,
+            "v1": "WALK",
+            "v2": "WALK",
+            "_CameraParamDataGuid": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
+            "_IsEnableCameraAutoCentering": true,
+            "_ActionAttr": "MOVE",
+            "_TurnSpeed": {
+              "_RideValue": 2.0,
+              "_AloneValue": 3.0
+            },
+            "_TurnableAngle": {
+              "_RideValue": 10.0,
+              "_AloneValue": 10.0
+            },
+            "_TurnFinishAngle": {
+              "_RideValue": 5.0,
+              "_AloneValue": 12.0
+            }
+          },
+          {
+            "v0": -1.0,
+            "v1": "BLESS_CHARGE",
+            "v2": "BLESS_CHARGE",
+            "_CameraParamDataGuid": "6f2be214-9b8d-4480-833d-b06e5da35471",
+            "_IsEnableCameraAutoCentering": false,
+            "_ActionAttr": "NONE",
+            "_BlessUpdater": {
+              "_ShootJointName": "Head_00\u0000",
+              "_EffectGroupName": "A01_Fire\u0000",
+              "_RotWeightOnStart": {
+                "_RideValue": 30.0,
+                "_AloneValue": 30.0
+              },
+              "_RotWeightOnLoop": {
+                "_RideValue": 12.0,
+                "_AloneValue": 12.0
+              },
+              "_TurnCompletedDegree": {
+                "_RideValue": 5.0,
+                "_AloneValue": 5.0
+              },
+              "_ChargeMotionSpeed": {
+                "_RideValue": 1.0,
+                "_AloneValue": 1.0
+              },
+              "_ShellID": {
+                "_RideValue": 0,
+                "_AloneValue": 0
+              },
+              "_EffectScale": [
+                3.4028234663852886e+38,
+                3.4028234663852886e+38,
+                3.4028234663852886e+38,
+                0.0
+              ],
+              "_ChargeEffectJoint": "breath\u0000"
+            }
+          },
+          {
+            "v0": -1.0,
+            "v1": "ATTACK",
+            "v2": "ATTACK",
+            "_CameraParamDataGuid": "511010a8-1457-4361-8d19-ed50191bc978",
+            "_IsEnableCameraAutoCentering": false,
+            "_ActionAttr": "NONE",
+            "_TransScale": {
+              "_RideValue": [
+                1.0,
+                1.0,
+                1.0,
+                0.0
+              ],
+              "_AloneValue": [
+                1.0,
+                1.0,
+                1.0,
+                0.0
+              ]
+            },
+            "_TargetDetectDistance": {
+              "_RideValue": 20.0,
+              "_AloneValue": 20.0
+            },
+            "_TargetDetectAngle": {
+              "_RideValue": 100.0,
+              "_AloneValue": 100.0
+            },
+            "_TurnSpeed": {
+              "_RideValue": 10.0,
+              "_AloneValue": 10.0
+            },
+            "_TurnCompletedDegree": {
+              "_RideValue": 5.0,
+              "_AloneValue": 5.0
+            }
+          },
+          {
+            "v0": -1.0,
+            "v1": "NO_ORDER",
+            "v2": "FALL",
+            "v3": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
+            "v4": true,
+            "v5": "NONE",
+            "_CancelRestrictTime": {
+              "_RideValue": 1.0,
+              "_AloneValue": 1.0
+            },
+            "_LandDisableTime": {
+              "_RideValue": 0.20000000298023224,
+              "_AloneValue": 0.20000000298023224
+            }
+          },
+          {
+            "v0": -1.0,
+            "v1": "IDLE",
+            "v2": "IDLE",
+            "v3": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
+            "v4": false,
+            "v5": "NONE",
+            "_MoveToIdleRequireTime": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_IsValid": true
+          },
+          {
+            "v0": -1.0,
+            "v1": "NONE",
+            "v2": "IDLE",
+            "v3": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
+            "v4": false,
+            "v5": "NONE"
+          },
+          {
+            "v0": -1.0,
+            "v1": "NONE",
+            "v2": "RUN",
+            "v3": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
+            "v4": false,
+            "v5": "MOVE"
+          },
+          {
+            "v0": -1.0,
+            "v1": "NONE",
+            "v2": "NONE",
+            "v3": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
+            "v4": false,
+            "v5": "NONE"
+          },
+          {
+            "v0": -1.0,
+            "v1": "POP_ACCESS",
+            "v2": "POP_ACCESS",
+            "_CameraParamDataGuid": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
+            "_IsEnableCameraAutoCentering": false,
+            "_ActionAttr": "NONE"
+          },
+          {
+            "v0": -1.0,
+            "v1": "NO_ORDER",
+            "v2": "FALL",
+            "v3": "58735bc7-ba4a-45bc-b4b3-11aae2ebe044",
+            "v4": true,
+            "v5": "NONE",
+            "_CancelRestrictTime": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            },
+            "_LandDisableTime": {
+              "_RideValue": 0.0,
+              "_AloneValue": 0.0
+            }
+          }
+        ],
+        "_BranchedParamsList": [],
+        "_ActionInfoList": [
+          {
+            "_Guid": "8cc23758-d1c3-05d1-1cb8-b3956fa8823d",
+            "_ActionGuid": "76dd73f4-c924-40d2-8f34-508389f9c178",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "5232f84a-e7c4-0f94-1134-3227a6289b96",
+            "_ActionGuid": "9d6da462-b2e0-4a6a-b28d-4ffb7d7e0bc9",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "47155cd5-e6c4-09c4-1a6d-b2ec1d41efd0",
+            "_ActionGuid": "a3a94420-d063-4b3f-b8ed-0c6ef5d1d885",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "5a78c3f6-4a1e-058e-1a5f-cf79541dbc06",
+            "_ActionGuid": "a25b29bb-c2fb-431d-8c88-7703176bb274",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "028f848e-c763-0319-1d14-3b1b406d242b",
+            "_ActionGuid": "d3e2dc3d-b769-42d0-a1b5-f91f2182f02f",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "8451fb90-1f76-024d-00e2-472aaf74ded2",
+            "_ActionGuid": "6b913724-8c01-41a4-b7b9-b0dc7db80b6b",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "3cb72b61-8f32-0c7e-2a76-90170ae6f89d",
+            "_ActionGuid": "f97d64e3-f624-489c-ade1-79a3b2821754",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "c9332236-d1fe-02da-37e8-c29f36a3984c",
+            "_ActionGuid": "08f68b45-9167-447d-a652-c2edddfbd4ea",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "d5cc3b36-ca03-0198-387b-0c29a1ff7223",
+            "_ActionGuid": "9471c136-cd19-4940-a41d-530d03f02daf",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "a8948ea2-0c2f-08e8-1c4b-b724bc655b7e",
+            "_ActionGuid": "c4fc3aa2-1498-436e-af15-67f1cabe06d4",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "cf44b019-7c91-0d0b-14fa-01744f8fbcbe",
+            "_ActionGuid": "f5da627e-56d1-46c1-9aea-9f0a36c07c17",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "1b43b135-b3a2-0cd3-0464-a38b96e3f93a",
+            "_ActionGuid": "e64d6f26-6b53-4635-b4c7-89296767d8d9",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "b20bd24a-7d43-01b3-339b-dc877817aab7",
+            "_ActionGuid": "9b150377-46d1-48bc-aa47-032d6ffc1427",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "4ea7e616-2e64-0a49-3a06-170bbe6bd57e",
+            "_ActionGuid": "b65263be-d112-40a0-bb6a-3324f6056161",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "6f5d7e0d-1ec6-01df-2e54-decba761c76e",
+            "_ActionGuid": "affa5cef-a974-4364-8ef4-b465099b1563",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          },
+          {
+            "_Guid": "651351a7-fcdc-0c84-25e6-9a2b098c1eef",
+            "_ActionGuid": "85aca400-7a46-41d3-be4f-7d76b22d70c1",
+            "_OverrideSourceActionParamGuid": "00000000-0000-0000-0000-000000000000",
+            "_OverrideParamNameArray": [],
+            "_OverrideOwnerAction": false,
+            "_IsBaseAction": false
+          }
+        ],
+        "_ActionIDHolder": {
+          "_ActionID": {
+            "extern_path": "GameDesign/Otomon/CommonData/ActionData/WorldOtomonActionID_General.user"
+          },
+          "_ExportGuid": "08c022f1-fa2b-4bd9-b1dc-ed317692d28b"
+        },
+        "_IsUseBranchedParam": false,
+        "_BaseActionParam": {}
+      }
+    ]
+  }
+}

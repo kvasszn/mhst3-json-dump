@@ -1,0 +1,47 @@
+{
+  "resource_names": [
+    "Art/Motion/02_Enemy_Otomon/em109/em109_f_bank.motbank"
+  ],
+  "children": [
+    {
+      "hash": 4121874154,
+      "name": "Art/Motion/02_Enemy_Otomon/em109/em109_f_bank_meb.user"
+    },
+    {
+      "hash": 3607999196,
+      "name": "Art/Motion/02_Enemy_Otomon/em109/em109_f_bank_mcb.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.NpcBaseMotionBankPack"
+    ],
+    "rsz": [
+      {
+        "_StandMotBank": {
+          "_MotionBank": "Art/Motion/02_Enemy_Otomon/em109/em109_f_bank.motbank\u0000",
+          "_MotionExtendBank": {
+            "extern_path": "Art/Motion/02_Enemy_Otomon/em109/em109_f_bank_meb.user"
+          },
+          "_MotionConnectBank": {
+            "extern_path": "Art/Motion/02_Enemy_Otomon/em109/em109_f_bank_mcb.user"
+          },
+          "_Order": 0
+        },
+        "_SitMotBank": {
+          "_MotionBank": "",
+          "_MotionExtendBank": {},
+          "_MotionConnectBank": {},
+          "_Order": 0
+        },
+        "_GroundMotBank": {
+          "_MotionBank": "",
+          "_MotionExtendBank": {},
+          "_MotionConnectBank": {},
+          "_Order": 0
+        }
+      }
+    ]
+  }
+}

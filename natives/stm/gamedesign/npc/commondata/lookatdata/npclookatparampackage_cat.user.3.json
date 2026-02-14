@@ -1,0 +1,99 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3238596883,
+      "name": "GameDesign/NPC/CommonData/LookAtData/NpcCatHeadControlParam_Ingame.user"
+    },
+    {
+      "hash": 3238596883,
+      "name": "GameDesign/NPC/CommonData/LookAtData/NpcCatHeadControlParam_TalkDemo.user"
+    },
+    {
+      "hash": 3442734940,
+      "name": "GameDesign/NPC/CommonData/LookAtData/NpcLookAtBodyAdjustParam_Head.user"
+    },
+    {
+      "hash": 3442734940,
+      "name": "GameDesign/NPC/CommonData/LookAtData/NpcLookAtBodyAdjustParam_Cat_Chest.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.NpcLookAtParamPackage"
+    ],
+    "rsz": [
+      {
+        "_ParamList": {
+          "_ParamList": [
+            {
+              "_EnumValue": "HEAD",
+              "_HeadParam": {
+                "extern_path": "GameDesign/NPC/CommonData/LookAtData/NpcCatHeadControlParam_Ingame.user"
+              },
+              "_TalkDemoHeadParam": {
+                "extern_path": "GameDesign/NPC/CommonData/LookAtData/NpcCatHeadControlParam_TalkDemo.user"
+              },
+              "_BodyParam": {
+                "extern_path": "GameDesign/NPC/CommonData/LookAtData/NpcLookAtBodyAdjustParam_Head.user"
+              },
+              "_LookAt_EnableRange": 5.0,
+              "_IsLookAt_NotEnable": false,
+              "_LookAt_TargetChangeInterval": 1.0,
+              "_LookAt_ReleaseTime": 5.0
+            },
+            {
+              "_EnumValue": "CHEST",
+              "_HeadParam": {
+                "extern_path": "GameDesign/NPC/CommonData/LookAtData/NpcCatHeadControlParam_Ingame.user"
+              },
+              "_TalkDemoHeadParam": {
+                "extern_path": "GameDesign/NPC/CommonData/LookAtData/NpcCatHeadControlParam_TalkDemo.user"
+              },
+              "_BodyParam": {
+                "extern_path": "GameDesign/NPC/CommonData/LookAtData/NpcLookAtBodyAdjustParam_Cat_Chest.user"
+              },
+              "_LookAt_EnableRange": 5.0,
+              "_IsLookAt_NotEnable": false,
+              "_LookAt_TargetChangeInterval": 1.0,
+              "_LookAt_ReleaseTime": 5.0
+            },
+            {
+              "_EnumValue": "CHEST_ARM_LOCK",
+              "_HeadParam": {
+                "extern_path": "GameDesign/NPC/CommonData/LookAtData/NpcCatHeadControlParam_Ingame.user"
+              },
+              "_TalkDemoHeadParam": {
+                "extern_path": "GameDesign/NPC/CommonData/LookAtData/NpcCatHeadControlParam_TalkDemo.user"
+              },
+              "_BodyParam": {
+                "extern_path": "GameDesign/NPC/CommonData/LookAtData/NpcLookAtBodyAdjustParam_Cat_Chest.user"
+              },
+              "_LookAt_EnableRange": 5.0,
+              "_IsLookAt_NotEnable": false,
+              "_LookAt_TargetChangeInterval": 1.0,
+              "_LookAt_ReleaseTime": 5.0
+            },
+            {
+              "_EnumValue": "ALL",
+              "_HeadParam": {
+                "extern_path": "GameDesign/NPC/CommonData/LookAtData/NpcCatHeadControlParam_Ingame.user"
+              },
+              "_TalkDemoHeadParam": {
+                "extern_path": "GameDesign/NPC/CommonData/LookAtData/NpcCatHeadControlParam_TalkDemo.user"
+              },
+              "_BodyParam": {
+                "extern_path": "GameDesign/NPC/CommonData/LookAtData/NpcLookAtBodyAdjustParam_Head.user"
+              },
+              "_LookAt_EnableRange": 5.0,
+              "_IsLookAt_NotEnable": false,
+              "_LookAt_TargetChangeInterval": 1.0,
+              "_LookAt_ReleaseTime": 5.0
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

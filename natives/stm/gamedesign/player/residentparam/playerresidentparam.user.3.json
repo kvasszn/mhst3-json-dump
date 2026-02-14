@@ -1,0 +1,565 @@
+{
+  "resource_names": [
+    "Art/Model/character/ch02/000_0000/ch02_000_0000.fbxskel",
+    "Art/Motion/01_Player/plm_FieldBase.motbank",
+    "Art/Motion/01_Player/plm_Ride_Item_Bank.motbank",
+    "Art/Motion/01_Player/00_Decorate/00_JointMap/PL_JointMap.jmap",
+    "GameDesign/Player/ActionData/Common/Collision/PlCommonColliderBank.ccbk",
+    "System/Collision/Filter/Terrain_Character/Terrain_Character_Player.cfil",
+    "Art/Model/character/ch02/000_0000/ch02_000_0000_drv.jcns",
+    "Art/Motion/01_Player/00_Decorate/02_IkLeg/PlIkLeg_Default.ikleg2"
+  ],
+  "children": [
+    {
+      "hash": 4121874154,
+      "name": "Art/Motion/01_Player/plm_FieldBase_meb.user"
+    },
+    {
+      "hash": 3607999196,
+      "name": "Art/Motion/01_Player/plm_FieldBase_mcb.user"
+    },
+    {
+      "hash": 4121874154,
+      "name": "Art/Motion/01_Player/plm_Ride_Item_Bank_meb.user"
+    },
+    {
+      "hash": 3607999196,
+      "name": "Art/Motion/01_Player/plm_Ride_Item_Bank_mcb.user"
+    },
+    {
+      "hash": 1579081934,
+      "name": "Art/Motion/01_Player/00_Decorate/01_JointGroup/PlJointGroup.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Player/ActionData/NonRide/NonRide_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Player/ActionData/NonRide/NonRide_ActionID.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Player/ActionData/NonRideField/NonRideField_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Player/ActionData/NonRideField/NonRideField_ActionID.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Player/ActionData/NonRideVillage/NonRideVillage_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Player/ActionData/NonRideVillage/NonRideVillage_ActionID.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Player/ActionData/RideGround/RideGround_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Player/ActionData/RideGround/RideGround_ActionID.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Player/ActionData/RideAir/RideAir_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Player/ActionData/RideAir/RideAir_ActionID.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Player/ActionData/NonRide/NonRideSub_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Player/ActionData/NonRide/NonRideSub_ActionID.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Player/ActionData/RideGround/RideGroundSub_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Player/ActionData/RideGround/RideGroundSub_ActionID.user"
+    },
+    {
+      "hash": 1220375138,
+      "name": "GameDesign/Player/ActionData/Common/PlayerDetectTerrainParam.user"
+    },
+    {
+      "hash": 1353874836,
+      "name": "GameDesign/Character/Humanoid/AnimationData/IK/RiderFbikParam.user"
+    },
+    {
+      "hash": 1558326945,
+      "name": "GameDesign/Character/Humanoid/AnimationData/IK/RiderRigInfo.user"
+    },
+    {
+      "hash": 3552660267,
+      "name": "GameDesign/Player/ActionData/Common/PlayerSpeedTreePusherCollision.user"
+    },
+    {
+      "hash": 3083631360,
+      "name": "GameDesign/Character/Humanoid/AnimationData/IK/RiderIkCtrlSetup.user"
+    },
+    {
+      "hash": 2626563350,
+      "name": "GameDesign/Player/ActionData/Common/PlayerActionBasicParam.user"
+    },
+    {
+      "hash": 3238596883,
+      "name": "GameDesign/Player/CommonData/LookAtData/PlayerHeadControlParam.user"
+    },
+    {
+      "hash": 3442734940,
+      "name": "GameDesign/NPC/CommonData/LookAtData/NpcLookAtBodyAdjustParam_Chest.user"
+    },
+    {
+      "hash": 1764263532,
+      "name": "GameDesign/Player/Transition/Main/WorldPlayer_NonRide.user"
+    },
+    {
+      "hash": 1764263532,
+      "name": "GameDesign/Player/Transition/Sub/WorldPlayer_NoRide_Sub.user"
+    }
+  ],
+  "rsz": {
+    "offset": 0,
+    "roots": [
+      "app.user_data.PlayerResidentParam"
+    ],
+    "rsz": [
+      {
+        "_IgnoreEncountTimeAfterBattle": 5.0,
+        "_LookAtParams": [
+          {
+            "_StageType": "VILLAGE",
+            "_Target": "NPC",
+            "_PLAction": "IDLE",
+            "_LookAt_EnableRange": 10.0,
+            "_LookAt_TargetChangeInterval": 2.0,
+            "_LookAt_ReleaseTime": 3.0
+          },
+          {
+            "_StageType": "VILLAGE",
+            "_Target": "NPC",
+            "_PLAction": "WALK",
+            "_LookAt_EnableRange": 5.0,
+            "_LookAt_TargetChangeInterval": 3.0,
+            "_LookAt_ReleaseTime": 1.5
+          },
+          {
+            "_StageType": "VILLAGE",
+            "_Target": "NPC",
+            "_PLAction": "RUN",
+            "_LookAt_EnableRange": 5.0,
+            "_LookAt_TargetChangeInterval": 5.0,
+            "_LookAt_ReleaseTime": 0.5
+          },
+          {
+            "_StageType": "VILLAGE",
+            "_Target": "NPC",
+            "_PLAction": "DASH",
+            "_LookAt_EnableRange": 3.0,
+            "_LookAt_TargetChangeInterval": 5.0,
+            "_LookAt_ReleaseTime": 0.30000001192092896
+          },
+          {
+            "_StageType": "FIELD",
+            "_Target": "ENEMY",
+            "_PLAction": "IDLE",
+            "_LookAt_EnableRange": 200.0,
+            "_LookAt_TargetChangeInterval": 7.0,
+            "_LookAt_ReleaseTime": 3.0
+          },
+          {
+            "_StageType": "FIELD",
+            "_Target": "ENEMY",
+            "_PLAction": "WALK",
+            "_LookAt_EnableRange": 200.0,
+            "_LookAt_TargetChangeInterval": 5.0,
+            "_LookAt_ReleaseTime": 3.0
+          },
+          {
+            "_StageType": "FIELD",
+            "_Target": "ENEMY",
+            "_PLAction": "RUN",
+            "_LookAt_EnableRange": 200.0,
+            "_LookAt_TargetChangeInterval": 5.0,
+            "_LookAt_ReleaseTime": 3.0
+          },
+          {
+            "_StageType": "FIELD",
+            "_Target": "ENEMY",
+            "_PLAction": "DASH",
+            "_LookAt_EnableRange": 200.0,
+            "_LookAt_TargetChangeInterval": 5.0,
+            "_LookAt_ReleaseTime": 3.0
+          },
+          {
+            "_StageType": "FIELD",
+            "_Target": "GIMMICK",
+            "_PLAction": "IDLE",
+            "_LookAt_EnableRange": 10.0,
+            "_LookAt_TargetChangeInterval": 10.0,
+            "_LookAt_ReleaseTime": 3.0
+          },
+          {
+            "_StageType": "FIELD",
+            "_Target": "GIMMICK",
+            "_PLAction": "WALK",
+            "_LookAt_EnableRange": 10.0,
+            "_LookAt_TargetChangeInterval": 5.0,
+            "_LookAt_ReleaseTime": 1.5
+          },
+          {
+            "_StageType": "FIELD",
+            "_Target": "GIMMICK",
+            "_PLAction": "RUN",
+            "_LookAt_EnableRange": 10.0,
+            "_LookAt_TargetChangeInterval": 3.0,
+            "_LookAt_ReleaseTime": 0.5
+          },
+          {
+            "_StageType": "FIELD",
+            "_Target": "GIMMICK",
+            "_PLAction": "DASH",
+            "_LookAt_EnableRange": 10.0,
+            "_LookAt_TargetChangeInterval": 3.0,
+            "_LookAt_ReleaseTime": 0.30000001192092896
+          }
+        ],
+        "_LookAt_RideFrontPosZ": 4.0,
+        "_LookAtGmIds": [
+          "GM000_000_00",
+          "GM000_000_01",
+          "GM000_001_00",
+          "GM000_001_01",
+          "GM000_002_00",
+          "GM000_002_01",
+          "GM000_003_00",
+          "GM000_003_01",
+          "GM000_004_00",
+          "GM000_004_01",
+          "GM000_005_00",
+          "GM000_005_01",
+          "GM000_006_00",
+          "GM000_006_01",
+          "GM000_007_00",
+          "GM000_007_01",
+          "GM000_008_00",
+          "GM000_008_01",
+          "GM000_009_00",
+          "GM001_000_00",
+          "GM001_001_00",
+          "GM002_000_00",
+          "GM002_000_01",
+          "GM002_001_00",
+          "GM002_001_01",
+          "GM002_002_00",
+          "GM002_002_01",
+          "GM003_000_00",
+          "GM003_001_00"
+        ],
+        "_AdjustLegToSaddle_SaddleMaxLimit": 10.0,
+        "_AdjustLegToSaddle_Idle": {
+          "_L_Leg_00": [
+            0.22132520377635956,
+            -0.03181735426187515,
+            0.11477286368608475,
+            0.0
+          ],
+          "_R_Leg_00": [
+            0.22132520377635956,
+            0.03181735426187515,
+            -0.11475540697574615,
+            0.0
+          ]
+        },
+        "_AdjustLegToSaddle_Run": {
+          "_L_Leg_00": [
+            0.17474237084388733,
+            0.2675415277481079,
+            -0.12938126921653748,
+            0.0
+          ],
+          "_R_Leg_00": [
+            0.17495182156562805,
+            -0.2670179307460785,
+            0.12894493341445923,
+            0.0
+          ]
+        },
+        "_AdjustLegToSaddle_Dash": {
+          "_L_Leg_00": [
+            0.0921533927321434,
+            -0.10451032221317291,
+            0.1442689299583435,
+            0.0
+          ],
+          "_R_Leg_00": [
+            0.0921533927321434,
+            0.10451032221317291,
+            -0.1442863792181015,
+            0.0
+          ]
+        },
+        "_AdjustLegToSaddle_Wall": {
+          "_L_Leg_00": [
+            0.18420206010341644,
+            0.2612059712409973,
+            -0.12946853041648865,
+            0.0
+          ],
+          "_R_Leg_00": [
+            0.18420206010341644,
+            -0.2612059712409973,
+            0.12946853041648865,
+            0.0
+          ]
+        },
+        "_IkSpineRide_Idle": {
+          "_CogPos_F": [
+            0.0,
+            -0.0009800000116229057,
+            0.0,
+            0.0
+          ],
+          "_CogPos_B": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "_CogRotX_F": 0.0,
+          "_CogRotX_B": 0.0,
+          "_Waist00RotX_F": 0.0,
+          "_Waist00RotX_B": 0.0,
+          "_Spine00RotX_F": -0.10965904593467712,
+          "_Spine00RotX_B": 0.1745329350233078,
+          "_Spine01RotX_F": 0.0,
+          "_Spine01RotX_B": 0.0872664675116539
+        },
+        "_IkSpineRide_Run": {
+          "_CogPos_F": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "_CogPos_B": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "_CogRotX_F": 0.0,
+          "_CogRotX_B": 0.0,
+          "_Waist00RotX_F": 0.0,
+          "_Waist00RotX_B": 0.0,
+          "_Spine00RotX_F": -0.22689281404018402,
+          "_Spine00RotX_B": 0.1745329350233078,
+          "_Spine01RotX_F": 0.0,
+          "_Spine01RotX_B": 0.0872664675116539
+        },
+        "_IkSpineRide_Dash": {
+          "_CogPos_F": [
+            0.0,
+            -0.09195999801158905,
+            0.0,
+            0.0
+          ],
+          "_CogPos_B": [
+            0.0,
+            0.008349999785423279,
+            0.0,
+            0.0
+          ],
+          "_CogRotX_F": 0.0,
+          "_CogRotX_B": 0.0,
+          "_Waist00RotX_F": 0.5235987901687622,
+          "_Waist00RotX_B": 0.0,
+          "_Spine00RotX_F": -0.4625122547149658,
+          "_Spine00RotX_B": 0.1745329350233078,
+          "_Spine01RotX_F": -0.4625122547149658,
+          "_Spine01RotX_B": 0.0872664675116539
+        },
+        "_IkSpineRide_Wall": {
+          "_CogPos_F": [
+            0.0,
+            -0.028300000354647636,
+            0.0,
+            0.0
+          ],
+          "_CogPos_B": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "_CogRotX_F": 0.0,
+          "_CogRotX_B": 0.0,
+          "_Waist00RotX_F": 0.0,
+          "_Waist00RotX_B": 0.0,
+          "_Spine00RotX_F": 0.05235988274216652,
+          "_Spine00RotX_B": 0.0,
+          "_Spine01RotX_F": -0.4014257490634918,
+          "_Spine01RotX_B": 0.0
+        },
+        "_StealthUseSpeed": 10.0,
+        "_StealthRecoverSpeed": 5.0,
+        "_StealthMinValue": 10.0,
+        "_Skeleton": "Art/Model/character/ch02/000_0000/ch02_000_0000.fbxskel\u0000",
+        "_MotionBankAssetsList": [
+          {
+            "_MotionBank": "Art/Motion/01_Player/plm_FieldBase.motbank\u0000",
+            "_MotionExtendBank": {
+              "extern_path": "Art/Motion/01_Player/plm_FieldBase_meb.user"
+            },
+            "_MotionConnectBank": {
+              "extern_path": "Art/Motion/01_Player/plm_FieldBase_mcb.user"
+            },
+            "_Order": 0
+          },
+          {
+            "_MotionBank": "Art/Motion/01_Player/plm_Ride_Item_Bank.motbank\u0000",
+            "_MotionExtendBank": {
+              "extern_path": "Art/Motion/01_Player/plm_Ride_Item_Bank_meb.user"
+            },
+            "_MotionConnectBank": {
+              "extern_path": "Art/Motion/01_Player/plm_Ride_Item_Bank_mcb.user"
+            },
+            "_Order": 0
+          }
+        ],
+        "_JointGroup": {
+          "extern_path": "Art/Motion/01_Player/00_Decorate/01_JointGroup/PlJointGroup.user"
+        },
+        "_JointMap": "Art/Motion/01_Player/00_Decorate/00_JointMap/PL_JointMap.jmap\u0000",
+        "_ActionDataSetHolder": {
+          "_DataSet_Base": [
+            {
+              "_Param": {
+                "extern_path": "GameDesign/Player/ActionData/NonRide/NonRide_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "extern_path": "GameDesign/Player/ActionData/NonRide/NonRide_ActionID.user"
+                },
+                "_ExportGuid": "66a6f955-f7d0-4ef4-964e-253c3643780a"
+              }
+            },
+            {
+              "_Param": {
+                "extern_path": "GameDesign/Player/ActionData/NonRideField/NonRideField_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "extern_path": "GameDesign/Player/ActionData/NonRideField/NonRideField_ActionID.user"
+                },
+                "_ExportGuid": "35e9eabd-6c5c-4c58-8f36-e44e461c81f9"
+              }
+            },
+            {
+              "_Param": {
+                "extern_path": "GameDesign/Player/ActionData/NonRideVillage/NonRideVillage_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "extern_path": "GameDesign/Player/ActionData/NonRideVillage/NonRideVillage_ActionID.user"
+                },
+                "_ExportGuid": "457adc38-6954-4760-9a73-f4cd1e07a677"
+              }
+            },
+            {
+              "_Param": {
+                "extern_path": "GameDesign/Player/ActionData/RideGround/RideGround_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "extern_path": "GameDesign/Player/ActionData/RideGround/RideGround_ActionID.user"
+                },
+                "_ExportGuid": "14902fe7-658f-4301-b37d-0d9d5559cb66"
+              }
+            },
+            {
+              "_Param": {
+                "extern_path": "GameDesign/Player/ActionData/RideAir/RideAir_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "extern_path": "GameDesign/Player/ActionData/RideAir/RideAir_ActionID.user"
+                },
+                "_ExportGuid": "7b1572aa-5ccc-424d-a82c-f3b619c0a540"
+              }
+            }
+          ],
+          "_DataSet_Sub": [
+            {
+              "_Param": {
+                "extern_path": "GameDesign/Player/ActionData/NonRide/NonRideSub_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "extern_path": "GameDesign/Player/ActionData/NonRide/NonRideSub_ActionID.user"
+                },
+                "_ExportGuid": "f7f54fb6-1b19-48f7-b32c-f95398fc13c5"
+              }
+            },
+            {
+              "_Param": {
+                "extern_path": "GameDesign/Player/ActionData/RideGround/RideGroundSub_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "extern_path": "GameDesign/Player/ActionData/RideGround/RideGroundSub_ActionID.user"
+                },
+                "_ExportGuid": "5e7a5f52-f18d-4287-88d4-ffd5815047af"
+              }
+            }
+          ]
+        },
+        "_DetectTerrainParam": {
+          "extern_path": "GameDesign/Player/ActionData/Common/PlayerDetectTerrainParam.user"
+        },
+        "_HumanoidFbikInertialSimulateParam": {
+          "extern_path": "GameDesign/Character/Humanoid/AnimationData/IK/RiderFbikParam.user"
+        },
+        "_HumanoidFbikInfo": {
+          "extern_path": "GameDesign/Character/Humanoid/AnimationData/IK/RiderRigInfo.user"
+        },
+        "_SpeedTreePusherCollision": {
+          "extern_path": "GameDesign/Player/ActionData/Common/PlayerSpeedTreePusherCollision.user"
+        },
+        "_IkCtrlSetupParam": {
+          "extern_path": "GameDesign/Character/Humanoid/AnimationData/IK/RiderIkCtrlSetup.user"
+        },
+        "_ActionBasicParam": {
+          "extern_path": "GameDesign/Player/ActionData/Common/PlayerActionBasicParam.user"
+        },
+        "_HeadControlParam": {
+          "extern_path": "GameDesign/Player/CommonData/LookAtData/PlayerHeadControlParam.user"
+        },
+        "_LookAtBodyAdjustParam": {
+          "extern_path": "GameDesign/NPC/CommonData/LookAtData/NpcLookAtBodyAdjustParam_Chest.user"
+        },
+        "_ActionTransitionTables": [
+          {
+            "extern_path": "GameDesign/Player/Transition/Main/WorldPlayer_NonRide.user"
+          },
+          {
+            "extern_path": "GameDesign/Player/Transition/Sub/WorldPlayer_NoRide_Sub.user"
+          }
+        ],
+        "_CharacterCollider": "GameDesign/Player/ActionData/Common/Collision/PlCommonColliderBank.ccbk\u0000",
+        "_CollisionFilter": "System/Collision/Filter/Terrain_Character/Terrain_Character_Player.cfil\u0000",
+        "_JointConstraints": "Art/Model/character/ch02/000_0000/ch02_000_0000_drv.jcns\u0000",
+        "_IKLeg2": "Art/Motion/01_Player/00_Decorate/02_IkLeg/PlIkLeg_Default.ikleg2\u0000"
+      }
+    ]
+  }
+}
